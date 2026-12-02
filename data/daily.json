@@ -1,57 +1,57 @@
 {
-  "generated": "2026-12-01T23:16:45+05:30",
-  "date": "2026-12-01",
+  "generated": "2026-12-02T19:33:40+05:30",
+  "date": "2026-12-02",
   "options": [
     {
       "why": [
-        "Futures rose 7.73% while open interest grew 8.6%: new buyers are entering (long build-up).",
-        "SWIGGY closed at \u20b9192.37 and above 20-day avg \u20b9184, so the move is with the trend, not against it.",
-        "Strike 195 is near the money (delta +0.50): it moves about \u20b90.50 for each \u20b91 in SWIGGY.",
-        "Liquid: 10,337 contracts traded, open interest 1,969,175 shares, so you can get in and out.",
-        "28 days to expiry, so time decay is slower than for an expiry-week option."
+        "Futures rose 2.83% while open interest grew 140.2%: new buyers are entering (long build-up).",
+        "APARINDS closed at \u20b915,009.95 and above 20-day avg \u20b914,541, so the move is with the trend, not against it.",
+        "Strike 15250 is near the money (delta +0.50): it moves about \u20b90.50 for each \u20b91 in APARINDS.",
+        "Liquid: 1,943 contracts traded, open interest 7,200 shares, so you can get in and out.",
+        "27 days to expiry, so time decay is slower than for an expiry-week option."
       ],
       "scenarios": [
         {
           "move": -3,
-          "price": 6.16,
-          "pct": -31.1,
-          "pnl_lot": -5160
+          "price": 538.9,
+          "pct": -28.9,
+          "pnl_lot": -11088
         },
         {
           "move": -2,
-          "price": 6.96,
-          "pct": -22.2,
-          "pnl_lot": -3703
+          "price": 602.14,
+          "pct": -20.6,
+          "pnl_lot": -7933
         },
         {
           "move": -1,
-          "price": 7.83,
-          "pct": -12.5,
-          "pnl_lot": -2132
+          "price": 669.79,
+          "pct": -11.7,
+          "pnl_lot": -4557
         },
         {
           "move": 0,
-          "price": 8.75,
+          "price": 741.83,
           "pct": -2.2,
-          "pnl_lot": -448
+          "pnl_lot": -962
         },
         {
           "move": 1,
-          "price": 9.74,
-          "pct": 8.8,
-          "pnl_lot": 1348
+          "price": 818.24,
+          "pct": 7.9,
+          "pnl_lot": 2852
         },
         {
           "move": 2,
-          "price": 10.78,
-          "pct": 20.5,
-          "pnl_lot": 3256
+          "price": 898.98,
+          "pct": 18.5,
+          "pnl_lot": 6881
         },
         {
           "move": 3,
-          "price": 11.89,
-          "pct": 32.9,
-          "pnl_lot": 5272
+          "price": 983.96,
+          "pct": 29.8,
+          "pnl_lot": 11122
         }
       ],
       "chart": {
@@ -64,10 +64,10 @@
           },
           {
             "name": "Speed",
-            "ok": false,
-            "text": "Not much buying energy yet",
-            "tech": "RSI 50",
-            "value": 50.0
+            "ok": true,
+            "text": "Rising at a healthy pace, not overheated",
+            "tech": "RSI 52",
+            "value": 51.6
           },
           {
             "name": "Who's winning",
@@ -85,101 +85,101 @@
           {
             "name": "Room to move",
             "ok": true,
-            "text": "There's room to rise before \u20b9201.3, where it stopped before (4.6% away)",
+            "text": "There's room to rise before \u20b916,199.0, where it stopped before (7.9% away)",
             "tech": "support/resistance"
           }
         ],
-        "passed": 4,
+        "passed": 5,
         "verdict": "strong",
-        "rsi": 50.0,
+        "rsi": 51.6,
         "pattern": "green candle",
-        "resistance": 201.3,
-        "support": 174.5
+        "resistance": 16199.0,
+        "support": 13780.0
       },
-      "days": 28,
-      "gamma": 0.01637,
-      "vega_lot": 388,
-      "opt_oi_chg": 917975,
-      "opt_chg": 139.9,
-      "fut_oi": 104455700,
-      "breakeven": 203.95,
-      "max_loss_lot": 16334,
-      "need_move": 1.79,
-      "need_move_pct": 0.93,
-      "symbol": "SWIGGY",
+      "days": 27,
+      "gamma": 0.00019,
+      "vega_lot": 814,
+      "opt_oi_chg": 6950,
+      "opt_chg": 26.1,
+      "fut_oi": 112300,
+      "breakeven": 16008.35,
+      "max_loss_lot": 37918,
+      "need_move": 151.67,
+      "need_move_pct": 1.01,
+      "symbol": "APARINDS",
       "side": "CE",
-      "contract": "SWIGGY 29 Dec 195 CE",
+      "contract": "APARINDS 29 Dec 15250 CE",
       "expiry": "2026-12-29",
-      "strike": 195.0,
-      "entry": 8.95,
-      "target": 9.85,
-      "stop": 8.5,
-      "lot": 1825,
-      "cost_per_lot": 16334,
-      "profit_per_lot": 1544,
-      "loss_per_lot": -901,
+      "strike": 15250.0,
+      "entry": 758.35,
+      "target": 834.19,
+      "stop": 720.43,
+      "lot": 50,
+      "cost_per_lot": 37918,
+      "profit_per_lot": 3647,
+      "loss_per_lot": -2029,
       "delta": 0.5,
-      "theta_lot": -345,
-      "iv": 45.7,
-      "oi": 1969175,
-      "volume": 10337,
-      "spot": 192.37,
-      "price_chg": 7.73,
-      "oi_chg": 8.6,
+      "theta_lot": -833,
+      "iv": 51.3,
+      "oi": 7200,
+      "volume": 1943,
+      "spot": 15009.95,
+      "price_chg": 2.83,
+      "oi_chg": 140.2,
       "buildup": "Long build-up",
-      "trend": "above 20-day avg \u20b9184",
-      "affordable": true
+      "trend": "above 20-day avg \u20b914,541",
+      "affordable": false
     },
     {
       "why": [
-        "Futures fell 5.11% while open interest grew 11.2%: new sellers are entering (short build-up).",
-        "ADANIGREEN closed at \u20b91,215.00 and below 20-day avg \u20b91,380, so the move is with the trend, not against it.",
-        "Strike 1220 is near the money (delta -0.48): it moves about \u20b90.48 for each \u20b91 in ADANIGREEN.",
-        "Liquid: 3,049 contracts traded, open interest 311,400 shares, so you can get in and out.",
-        "28 days to expiry, so time decay is slower than for an expiry-week option."
+        "Futures fell 4.91% while open interest grew 11.5%: new sellers are entering (short build-up).",
+        "GODFRYPHLP closed at \u20b91,785.19 and below 20-day avg \u20b91,792, so the move is with the trend, not against it.",
+        "Strike 1800 is near the money (delta -0.49): it moves about \u20b90.49 for each \u20b91 in GODFRYPHLP.",
+        "Liquid: 3,547 contracts traded, open interest 149,325 shares, so you can get in and out.",
+        "27 days to expiry, so time decay is slower than for an expiry-week option."
       ],
       "scenarios": [
         {
           "move": -3,
-          "price": 69.51,
-          "pct": 36.7,
-          "pnl_lot": 11052
+          "price": 109.16,
+          "pct": 34.5,
+          "pnl_lot": 7589
         },
         {
           "move": -2,
-          "price": 62.54,
-          "pct": 23.0,
-          "pnl_lot": 6882
+          "price": 98.71,
+          "pct": 21.6,
+          "pnl_lot": 4719
         },
         {
           "move": -1,
-          "price": 56.05,
-          "pct": 10.2,
-          "pnl_lot": 2994
+          "price": 88.92,
+          "pct": 9.6,
+          "pnl_lot": 2033
         },
         {
           "move": 0,
-          "price": 50.03,
-          "pct": -1.6,
-          "pnl_lot": -613
+          "price": 79.81,
+          "pct": -1.7,
+          "pnl_lot": -469
         },
         {
           "move": 1,
-          "price": 44.47,
-          "pct": -12.6,
-          "pnl_lot": -3942
+          "price": 71.35,
+          "pct": -12.1,
+          "pnl_lot": -2790
         },
         {
           "move": 2,
-          "price": 39.36,
-          "pct": -22.6,
-          "pnl_lot": -6999
+          "price": 63.55,
+          "pct": -21.7,
+          "pnl_lot": -4931
         },
         {
           "move": 3,
-          "price": 34.7,
-          "pct": -31.8,
-          "pnl_lot": -9790
+          "price": 56.38,
+          "pct": -30.5,
+          "pnl_lot": -6898
         }
       ],
       "chart": {
@@ -194,376 +194,120 @@
             "name": "Speed",
             "ok": true,
             "text": "Falling at a steady pace, not overdone",
-            "tech": "RSI 32",
-            "value": 32.4
+            "tech": "RSI 48",
+            "value": 48.5
           },
           {
             "name": "Who's winning",
-            "ok": true,
-            "tech": "MACD",
-            "text": "Sellers are winning and getting stronger"
-          },
-          {
-            "name": "Last move",
-            "ok": true,
-            "text": "In the last day, the price closed a bit lower",
-            "tech": "candle: red candle",
-            "pattern": "red candle"
-          },
-          {
-            "name": "Room to move",
-            "ok": true,
-            "text": "It just fell below \u20b91,274.8, a level where it kept bouncing before. Often a sign of more fall",
-            "tech": "support/resistance"
-          }
-        ],
-        "passed": 5,
-        "verdict": "strong",
-        "rsi": 32.4,
-        "pattern": "red candle",
-        "resistance": 1479.0,
-        "support": 1274.8
-      },
-      "days": 28,
-      "gamma": 0.00309,
-      "vega_lot": 804,
-      "opt_oi_chg": 157800,
-      "opt_chg": 86.6,
-      "fut_oi": 23722800,
-      "breakeven": 1169.15,
-      "max_loss_lot": 30510,
-      "need_move": 10.59,
-      "need_move_pct": 0.87,
-      "symbol": "ADANIGREEN",
-      "side": "PE",
-      "contract": "ADANIGREEN 29 Dec 1220 PE",
-      "expiry": "2026-12-29",
-      "strike": 1220.0,
-      "entry": 50.85,
-      "target": 55.94,
-      "stop": 48.31,
-      "lot": 600,
-      "cost_per_lot": 30510,
-      "profit_per_lot": 2926,
-      "loss_per_lot": -1642,
-      "delta": -0.48,
-      "theta_lot": -483,
-      "iv": 38.3,
-      "oi": 311400,
-      "volume": 3049,
-      "spot": 1215.0,
-      "price_chg": -5.11,
-      "oi_chg": 11.2,
-      "buildup": "Short build-up",
-      "trend": "below 20-day avg \u20b91,380",
-      "affordable": false
-    },
-    {
-      "why": [
-        "Futures rose 2.70% while open interest grew 13.9%: new buyers are entering (long build-up).",
-        "DATAPATTNS closed at \u20b94,419.09 and above 20-day avg \u20b94,129, so the move is with the trend, not against it.",
-        "Strike 4500 is near the money (delta +0.49): it moves about \u20b90.49 for each \u20b91 in DATAPATTNS.",
-        "Liquid: 8,316 contracts traded, open interest 123,125 shares, so you can get in and out.",
-        "28 days to expiry, so time decay is slower than for an expiry-week option."
-      ],
-      "scenarios": [
-        {
-          "move": -3,
-          "price": 158.33,
-          "pct": -28.8,
-          "pnl_lot": -8113
-        },
-        {
-          "move": -2,
-          "price": 176.76,
-          "pct": -20.5,
-          "pnl_lot": -5814
-        },
-        {
-          "move": -1,
-          "price": 196.47,
-          "pct": -11.7,
-          "pnl_lot": -3355
-        },
-        {
-          "move": 0,
-          "price": 217.46,
-          "pct": -2.2,
-          "pnl_lot": -736
-        },
-        {
-          "move": 1,
-          "price": 239.71,
-          "pct": 7.8,
-          "pnl_lot": 2040
-        },
-        {
-          "move": 2,
-          "price": 263.22,
-          "pct": 18.3,
-          "pnl_lot": 4974
-        },
-        {
-          "move": 3,
-          "price": 287.98,
-          "pct": 29.5,
-          "pnl_lot": 8062
-        }
-      ],
-      "chart": {
-        "checks": [
-          {
-            "name": "Direction",
-            "ok": true,
-            "tech": "trend",
-            "text": "Overall the price is moving up, the same way as this idea"
-          },
-          {
-            "name": "Speed",
-            "ok": true,
-            "text": "Rising at a healthy pace, not overheated",
-            "tech": "RSI 61",
-            "value": 61.0
-          },
-          {
-            "name": "Who's winning",
-            "ok": true,
-            "tech": "MACD",
-            "text": "Buyers are winning and getting stronger"
-          },
-          {
-            "name": "Last move",
-            "ok": true,
-            "text": "In the last day, the price closed a bit higher",
-            "tech": "candle: green candle",
-            "pattern": "green candle"
-          },
-          {
-            "name": "Room to move",
             "ok": false,
-            "text": "It's close to \u20b94,422.0, where it stopped before (only 0.0% away), so little room to rise",
+            "tech": "MACD",
+            "text": "Buyers are winning but getting tired"
+          },
+          {
+            "name": "Last move",
+            "ok": true,
+            "text": "In the last day, sellers were firmly in charge",
+            "tech": "candle: strong red candle",
+            "pattern": "strong red candle"
+          },
+          {
+            "name": "Room to move",
+            "ok": true,
+            "text": "There's room to fall before \u20b91,673.3, where it bounced before (6.3% away)",
             "tech": "support/resistance"
           }
         ],
         "passed": 4,
         "verdict": "strong",
-        "rsi": 61.0,
-        "pattern": "green candle",
-        "resistance": 4422.0,
-        "support": 3630.5
+        "rsi": 48.5,
+        "pattern": "strong red candle",
+        "resistance": 1964.7,
+        "support": 1673.26
       },
-      "days": 28,
-      "gamma": 0.00064,
-      "vega_lot": 610,
-      "opt_oi_chg": 39000,
-      "opt_chg": 36.1,
-      "fut_oi": 565875,
-      "breakeven": 4722.45,
-      "max_loss_lot": 27806,
-      "need_move": 45.4,
-      "need_move_pct": 1.03,
-      "symbol": "DATAPATTNS",
-      "side": "CE",
-      "contract": "DATAPATTNS 29 Dec 4500 CE",
+      "days": 27,
+      "gamma": 0.00204,
+      "vega_lot": 533,
+      "opt_oi_chg": 32450,
+      "opt_chg": 87.6,
+      "fut_oi": 2094950,
+      "breakeven": 1718.85,
+      "max_loss_lot": 22316,
+      "need_move": 16.56,
+      "need_move_pct": 0.93,
+      "symbol": "GODFRYPHLP",
+      "side": "PE",
+      "contract": "GODFRYPHLP 29 Dec 1800 PE",
       "expiry": "2026-12-29",
-      "strike": 4500.0,
-      "entry": 222.45,
-      "target": 244.69,
-      "stop": 211.33,
-      "lot": 125,
-      "cost_per_lot": 27806,
-      "profit_per_lot": 2662,
-      "loss_per_lot": -1501,
-      "delta": 0.49,
-      "theta_lot": -599,
-      "iv": 51.0,
-      "oi": 123125,
-      "volume": 8316,
-      "spot": 4419.09,
-      "price_chg": 2.7,
-      "oi_chg": 13.9,
-      "buildup": "Long build-up",
-      "trend": "above 20-day avg \u20b94,129",
+      "strike": 1800.0,
+      "entry": 81.15,
+      "target": 89.27,
+      "stop": 77.09,
+      "lot": 275,
+      "cost_per_lot": 22316,
+      "profit_per_lot": 2127,
+      "loss_per_lot": -1214,
+      "delta": -0.49,
+      "theta_lot": -350,
+      "iv": 40.2,
+      "oi": 149325,
+      "volume": 3547,
+      "spot": 1785.19,
+      "price_chg": -4.91,
+      "oi_chg": 11.5,
+      "buildup": "Short build-up",
+      "trend": "below 20-day avg \u20b91,792",
       "affordable": false
     },
     {
       "why": [
-        "Futures rose 4.48% while open interest grew 3.5%: new buyers are entering (long build-up).",
-        "POWERINDIA closed at \u20b933,148.55 and above 20-day avg \u20b929,878, so the move is with the trend, not against it.",
-        "Strike 33500 is near the money (delta +0.50): it moves about \u20b90.50 for each \u20b91 in POWERINDIA.",
-        "Liquid: 1,967 contracts traded, open interest 11,850 shares, so you can get in and out.",
-        "28 days to expiry, so time decay is slower than for an expiry-week option."
+        "Futures fell 4.77% while open interest grew 8.7%: new sellers are entering (short build-up).",
+        "PAYTM closed at \u20b91,747.00 and below 20-day avg \u20b91,799, so the move is with the trend, not against it.",
+        "Strike 1760 is near the money (delta -0.49): it moves about \u20b90.49 for each \u20b91 in PAYTM.",
+        "Liquid: 2,735 contracts traded, open interest 192,125 shares, so you can get in and out.",
+        "27 days to expiry, so time decay is slower than for an expiry-week option."
       ],
       "scenarios": [
         {
           "move": -3,
-          "price": 868.91,
-          "pct": -35.0,
-          "pnl_lot": -11779
+          "price": 110.25,
+          "pct": 32.4,
+          "pnl_lot": 19346
         },
         {
           "move": -2,
-          "price": 1003.14,
-          "pct": -24.9,
-          "pnl_lot": -8429
+          "price": 100.2,
+          "pct": 20.4,
+          "pnl_lot": 12075
         },
         {
           "move": -1,
-          "price": 1149.89,
-          "pct": -13.9,
-          "pnl_lot": -4768
+          "price": 90.77,
+          "pct": 9.0,
+          "pnl_lot": 5250
         },
         {
           "move": 0,
-          "price": 1309.19,
-          "pct": -2.0,
-          "pnl_lot": -793
+          "price": 81.95,
+          "pct": -1.6,
+          "pnl_lot": -1128
         },
         {
           "move": 1,
-          "price": 1480.98,
-          "pct": 10.9,
-          "pnl_lot": 3494
+          "price": 73.75,
+          "pct": -11.4,
+          "pnl_lot": -7065
         },
         {
           "move": 2,
-          "price": 1665.08,
-          "pct": 24.6,
-          "pnl_lot": 8087
+          "price": 66.15,
+          "pct": -20.5,
+          "pnl_lot": -12566
         },
         {
           "move": 3,
-          "price": 1861.22,
-          "pct": 39.3,
-          "pnl_lot": 12981
-        }
-      ],
-      "chart": {
-        "checks": [
-          {
-            "name": "Direction",
-            "ok": true,
-            "tech": "trend",
-            "text": "Overall the price is moving up, the same way as this idea"
-          },
-          {
-            "name": "Speed",
-            "ok": true,
-            "text": "Rising at a healthy pace, not overheated",
-            "tech": "RSI 66",
-            "value": 65.9
-          },
-          {
-            "name": "Who's winning",
-            "ok": true,
-            "tech": "MACD",
-            "text": "Buyers are winning and getting stronger"
-          },
-          {
-            "name": "Last move",
-            "ok": true,
-            "text": "In the last day, the price closed a bit higher",
-            "tech": "candle: green candle",
-            "pattern": "green candle"
-          },
-          {
-            "name": "Room to move",
-            "ok": true,
-            "text": "It just went above \u20b932,250.0, a level where it kept stopping before. Often a good sign",
-            "tech": "support/resistance"
-          }
-        ],
-        "passed": 5,
-        "verdict": "strong",
-        "rsi": 65.9,
-        "pattern": "green candle",
-        "resistance": 32250.0,
-        "support": 26715.0
-      },
-      "days": 28,
-      "gamma": 0.00011,
-      "vega_lot": 916,
-      "opt_oi_chg": 7475,
-      "opt_chg": 97.6,
-      "fut_oi": 400450,
-      "breakeven": 34835.9,
-      "max_loss_lot": 33398,
-      "need_move": 267.18,
-      "need_move_pct": 0.81,
-      "symbol": "POWERINDIA",
-      "side": "CE",
-      "contract": "POWERINDIA 29 Dec 33500 CE",
-      "expiry": "2026-12-29",
-      "strike": 33500.0,
-      "entry": 1335.9,
-      "target": 1469.49,
-      "stop": 1269.11,
-      "lot": 25,
-      "cost_per_lot": 33398,
-      "profit_per_lot": 3207,
-      "loss_per_lot": -1793,
-      "delta": 0.5,
-      "theta_lot": -703,
-      "iv": 38.9,
-      "oi": 11850,
-      "volume": 1967,
-      "spot": 33148.55,
-      "price_chg": 4.48,
-      "oi_chg": 3.5,
-      "buildup": "Long build-up",
-      "trend": "above 20-day avg \u20b929,878",
-      "affordable": false
-    },
-    {
-      "why": [
-        "Futures fell 3.50% while open interest grew 3.2%: new sellers are entering (short build-up).",
-        "TVSMOTOR closed at \u20b94,371.04 and below 20-day avg \u20b94,476, so the move is with the trend, not against it.",
-        "Strike 4400 is near the money (delta -0.49): it moves about \u20b90.49 for each \u20b91 in TVSMOTOR.",
-        "Liquid: 6,099 contracts traded, open interest 169,575 shares, so you can get in and out.",
-        "28 days to expiry, so time decay is slower than for an expiry-week option."
-      ],
-      "scenarios": [
-        {
-          "move": -3,
-          "price": 213.23,
-          "pct": 52.1,
-          "pnl_lot": 12650
-        },
-        {
-          "move": -2,
-          "price": 185.99,
-          "pct": 32.7,
-          "pnl_lot": 7893
-        },
-        {
-          "move": -1,
-          "price": 161.0,
-          "pct": 14.8,
-          "pnl_lot": 3527
-        },
-        {
-          "move": 0,
-          "price": 138.27,
-          "pct": -1.4,
-          "pnl_lot": -442
-        },
-        {
-          "move": 1,
-          "price": 117.81,
-          "pct": -16.0,
-          "pnl_lot": -4017
-        },
-        {
-          "move": 2,
-          "price": 99.56,
+          "price": 59.13,
           "pct": -29.0,
-          "pnl_lot": -7204
-        },
-        {
-          "move": 3,
-          "price": 83.45,
-          "pct": -40.5,
-          "pnl_lot": -10018
+          "pnl_lot": -17644
         }
       ],
       "chart": {
@@ -597,7 +341,7 @@
           {
             "name": "Room to move",
             "ok": true,
-            "text": "There's room to fall before \u20b94,171.3, where it bounced before (4.6% away)",
+            "text": "There's room to fall before \u20b91,629.0, where it bounced before (6.8% away)",
             "tech": "support/resistance"
           }
         ],
@@ -605,221 +349,93 @@
         "verdict": "strong",
         "rsi": 48.3,
         "pattern": "red candle",
-        "resistance": 4636.1,
-        "support": 4171.3
+        "resistance": 1960.0,
+        "support": 1629.0
       },
-      "days": 28,
-      "gamma": 0.00117,
-      "vega_lot": 845,
-      "opt_oi_chg": -74900,
-      "opt_chg": 67.9,
-      "fut_oi": 6918975,
-      "breakeven": 4259.8,
-      "max_loss_lot": 24535,
-      "need_move": 28.61,
-      "need_move_pct": 0.65,
-      "symbol": "TVSMOTOR",
+      "days": 27,
+      "gamma": 0.00197,
+      "vega_lot": 1373,
+      "opt_oi_chg": -8700,
+      "opt_chg": 74.2,
+      "fut_oi": 15153225,
+      "breakeven": 1676.75,
+      "max_loss_lot": 60356,
+      "need_move": 16.99,
+      "need_move_pct": 0.97,
+      "symbol": "PAYTM",
       "side": "PE",
-      "contract": "TVSMOTOR 29 Dec 4400 PE",
+      "contract": "PAYTM 29 Dec 1760 PE",
       "expiry": "2026-12-29",
-      "strike": 4400.0,
-      "entry": 140.2,
-      "target": 154.22,
-      "stop": 133.19,
-      "lot": 175,
-      "cost_per_lot": 24535,
-      "profit_per_lot": 2343,
-      "loss_per_lot": -1330,
+      "strike": 1760.0,
+      "entry": 83.25,
+      "target": 91.58,
+      "stop": 79.09,
+      "lot": 725,
+      "cost_per_lot": 60356,
+      "profit_per_lot": 5834,
+      "loss_per_lot": -3202,
       "delta": -0.49,
-      "theta_lot": -355,
-      "iv": 28.3,
-      "oi": 169575,
-      "volume": 6099,
-      "spot": 4371.04,
-      "price_chg": -3.5,
-      "oi_chg": 3.2,
+      "theta_lot": -965,
+      "iv": 42.7,
+      "oi": 192125,
+      "volume": 2735,
+      "spot": 1747.0,
+      "price_chg": -4.77,
+      "oi_chg": 8.7,
       "buildup": "Short build-up",
-      "trend": "below 20-day avg \u20b94,476",
+      "trend": "below 20-day avg \u20b91,799",
       "affordable": false
     },
     {
       "why": [
-        "Futures rose 1.88% while open interest grew 3.6%: new buyers are entering (long build-up).",
-        "SYRMA closed at \u20b91,615.43 and above 20-day avg \u20b91,500, so the move is with the trend, not against it.",
-        "Strike 1620 is near the money (delta +0.53): it moves about \u20b90.53 for each \u20b91 in SYRMA.",
-        "Liquid: 210 contracts traded, open interest 25,025 shares, so you can get in and out.",
-        "28 days to expiry, so time decay is slower than for an expiry-week option."
+        "Futures rose 3.06% while open interest grew 8.2%: new buyers are entering (long build-up).",
+        "CUB closed at \u20b9236.70 and above 20-day avg \u20b9231, so the move is with the trend, not against it.",
+        "Strike 240 is near the money (delta +0.49): it moves about \u20b90.49 for each \u20b91 in CUB.",
+        "Liquid: 2,100 contracts traded, open interest 1,748,400 shares, so you can get in and out.",
+        "27 days to expiry, so time decay is slower than for an expiry-week option."
       ],
       "scenarios": [
         {
           "move": -3,
-          "price": 49.17,
-          "pct": -33.1,
-          "pnl_lot": -7995
+          "price": 5.87,
+          "pct": -35.7,
+          "pnl_lot": -7648
         },
         {
           "move": -2,
-          "price": 56.23,
-          "pct": -23.5,
-          "pnl_lot": -5704
+          "price": 6.79,
+          "pct": -25.5,
+          "pnl_lot": -5498
         },
         {
           "move": -1,
-          "price": 63.89,
-          "pct": -13.1,
-          "pnl_lot": -3220
+          "price": 7.81,
+          "pct": -14.4,
+          "pnl_lot": -3141
         },
         {
           "move": 0,
-          "price": 72.14,
-          "pct": -1.8,
-          "pnl_lot": -543
-        },
-        {
-          "move": 1,
-          "price": 80.98,
-          "pct": 10.2,
-          "pnl_lot": 2323
-        },
-        {
-          "move": 2,
-          "price": 90.39,
-          "pct": 23.0,
-          "pnl_lot": 5376
-        },
-        {
-          "move": 3,
-          "price": 100.36,
-          "pct": 36.6,
-          "pnl_lot": 8610
-        }
-      ],
-      "chart": {
-        "checks": [
-          {
-            "name": "Direction",
-            "ok": true,
-            "tech": "trend",
-            "text": "Overall the price is moving up, the same way as this idea"
-          },
-          {
-            "name": "Speed",
-            "ok": true,
-            "text": "Rising at a healthy pace, not overheated",
-            "tech": "RSI 59",
-            "value": 58.7
-          },
-          {
-            "name": "Who's winning",
-            "ok": true,
-            "tech": "MACD",
-            "text": "Buyers are winning and getting stronger"
-          },
-          {
-            "name": "Last move",
-            "ok": true,
-            "text": "In the last day, the price dipped but buyers pushed it back up",
-            "tech": "candle: hammer",
-            "pattern": "hammer (buyers stepped in)"
-          },
-          {
-            "name": "Room to move",
-            "ok": true,
-            "text": "There's room to rise before \u20b91,686.0, where it stopped before (4.3% away)",
-            "tech": "support/resistance"
-          }
-        ],
-        "passed": 5,
-        "verdict": "strong",
-        "rsi": 58.7,
-        "pattern": "hammer (buyers stepped in)",
-        "resistance": 1686.0,
-        "support": 1404.1
-      },
-      "days": 28,
-      "gamma": 0.00221,
-      "vega_lot": 578,
-      "opt_oi_chg": 16250,
-      "opt_chg": 11.1,
-      "fut_oi": 1993550,
-      "breakeven": 1693.5,
-      "max_loss_lot": 23888,
-      "need_move": 13.87,
-      "need_move_pct": 0.86,
-      "symbol": "SYRMA",
-      "side": "CE",
-      "contract": "SYRMA 29 Dec 1620 CE",
-      "expiry": "2026-12-29",
-      "strike": 1620.0,
-      "entry": 73.5,
-      "target": 80.85,
-      "stop": 69.83,
-      "lot": 325,
-      "cost_per_lot": 23888,
-      "profit_per_lot": 2280,
-      "loss_per_lot": -1296,
-      "delta": 0.53,
-      "theta_lot": -461,
-      "iv": 40.3,
-      "oi": 25025,
-      "volume": 210,
-      "spot": 1615.43,
-      "price_chg": 1.88,
-      "oi_chg": 3.6,
-      "buildup": "Long build-up",
-      "trend": "above 20-day avg \u20b91,500",
-      "affordable": false
-    },
-    {
-      "why": [
-        "Futures rose 1.31% while open interest grew 3.6%: new buyers are entering (long build-up).",
-        "PNBHOUSING closed at \u20b91,180.01 and above 20-day avg \u20b91,134, so the move is with the trend, not against it.",
-        "Strike 1200 is near the money (delta +0.47): it moves about \u20b90.47 for each \u20b91 in PNBHOUSING.",
-        "Liquid: 859 contracts traded, open interest 335,400 shares, so you can get in and out.",
-        "28 days to expiry, so time decay is slower than for an expiry-week option."
-      ],
-      "scenarios": [
-        {
-          "move": -3,
-          "price": 22.89,
-          "pct": -39.9,
-          "pnl_lot": -9944
-        },
-        {
-          "move": -2,
-          "price": 27.15,
-          "pct": -28.7,
-          "pnl_lot": -7180
-        },
-        {
-          "move": -1,
-          "price": 31.9,
-          "pct": -16.2,
-          "pnl_lot": -4096
-        },
-        {
-          "move": 0,
-          "price": 37.16,
+          "price": 8.91,
           "pct": -2.3,
-          "pnl_lot": -685
+          "pnl_lot": -576
         },
         {
           "move": 1,
-          "price": 42.92,
-          "pct": 12.8,
-          "pnl_lot": 3053
+          "price": 10.11,
+          "pct": 10.8,
+          "pnl_lot": 2197
         },
         {
           "move": 2,
-          "price": 49.18,
-          "pct": 29.3,
-          "pnl_lot": 7118
+          "price": 11.39,
+          "pct": 24.9,
+          "pnl_lot": 5177
         },
         {
           "move": 3,
-          "price": 55.94,
-          "pct": 47.0,
-          "pnl_lot": 11502
+          "price": 12.76,
+          "pct": 40.0,
+          "pnl_lot": 8358
         }
       ],
       "chart": {
@@ -834,14 +450,14 @@
             "name": "Speed",
             "ok": true,
             "text": "Rising at a healthy pace, not overheated",
-            "tech": "RSI 60",
-            "value": 59.7
+            "tech": "RSI 55",
+            "value": 54.8
           },
           {
             "name": "Who's winning",
             "ok": false,
             "tech": "MACD",
-            "text": "Buyers are winning but getting tired"
+            "text": "Sellers are winning but getting tired"
           },
           {
             "name": "Last move",
@@ -853,101 +469,101 @@
           {
             "name": "Room to move",
             "ok": true,
-            "text": "There's room to rise before \u20b91,226.3, where it stopped before (4.0% away)",
+            "text": "There's room to rise before \u20b9254.0, where it stopped before (7.3% away)",
             "tech": "support/resistance"
           }
         ],
         "passed": 4,
         "verdict": "strong",
-        "rsi": 59.7,
+        "rsi": 54.8,
         "pattern": "green candle",
-        "resistance": 1226.3,
-        "support": 1052.7
+        "resistance": 253.99,
+        "support": 206.41
       },
-      "days": 28,
-      "gamma": 0.00357,
-      "vega_lot": 845,
-      "opt_oi_chg": 37700,
-      "opt_chg": 20.6,
-      "fut_oi": 10951200,
-      "breakeven": 1238.05,
-      "max_loss_lot": 24732,
-      "need_move": 8.1,
-      "need_move_pct": 0.69,
-      "symbol": "PNBHOUSING",
+      "days": 27,
+      "gamma": 0.01572,
+      "vega_lot": 597,
+      "opt_oi_chg": 1046250,
+      "opt_chg": 44.8,
+      "fut_oi": 13945350,
+      "breakeven": 249.12,
+      "max_loss_lot": 21204,
+      "need_move": 1.86,
+      "need_move_pct": 0.79,
+      "symbol": "CUB",
       "side": "CE",
-      "contract": "PNBHOUSING 29 Dec 1200 CE",
+      "contract": "CUB 29 Dec 240 CE",
       "expiry": "2026-12-29",
-      "strike": 1200.0,
-      "entry": 38.05,
-      "target": 41.85,
-      "stop": 36.15,
-      "lot": 650,
-      "cost_per_lot": 24732,
-      "profit_per_lot": 2363,
-      "loss_per_lot": -1340,
-      "delta": 0.47,
-      "theta_lot": -574,
-      "iv": 34.1,
-      "oi": 335400,
-      "volume": 859,
-      "spot": 1180.01,
-      "price_chg": 1.31,
-      "oi_chg": 3.6,
+      "strike": 240.0,
+      "entry": 9.12,
+      "target": 10.03,
+      "stop": 8.66,
+      "lot": 2325,
+      "cost_per_lot": 21204,
+      "profit_per_lot": 2019,
+      "loss_per_lot": -1156,
+      "delta": 0.49,
+      "theta_lot": -479,
+      "iv": 39.4,
+      "oi": 1748400,
+      "volume": 2100,
+      "spot": 236.7,
+      "price_chg": 3.06,
+      "oi_chg": 8.2,
       "buildup": "Long build-up",
-      "trend": "above 20-day avg \u20b91,134",
+      "trend": "above 20-day avg \u20b9231",
       "affordable": false
     },
     {
       "why": [
-        "Futures fell 1.18% while open interest grew 3.7%: new sellers are entering (short build-up).",
-        "SHRIRAMFIN closed at \u20b9920.61 and below 20-day avg \u20b9955, so the move is with the trend, not against it.",
-        "Strike 920 is near the money (delta -0.46): it moves about \u20b90.46 for each \u20b91 in SHRIRAMFIN.",
-        "Liquid: 2,044 contracts traded, open interest 1,230,900 shares, so you can get in and out.",
-        "28 days to expiry, so time decay is slower than for an expiry-week option."
+        "Futures fell 3.17% while open interest grew 3.6%: new sellers are entering (short build-up).",
+        "IRFC closed at \u20b980.24 and below 20-day avg \u20b982, so the move is with the trend, not against it.",
+        "Strike 80 is near the money (delta -0.45): it moves about \u20b90.45 for each \u20b91 in IRFC.",
+        "Liquid: 508 contracts traded, open interest 4,312,875 shares, so you can get in and out.",
+        "27 days to expiry, so time decay is slower than for an expiry-week option."
       ],
       "scenarios": [
         {
           "move": -3,
-          "price": 45.95,
-          "pct": 43.4,
-          "pnl_lot": 11336
+          "price": 4.22,
+          "pct": 38.4,
+          "pnl_lot": 6251
         },
         {
           "move": -2,
-          "price": 40.73,
-          "pct": 27.1,
-          "pnl_lot": 7041
+          "price": 3.78,
+          "pct": 24.0,
+          "pnl_lot": 3872
         },
         {
           "move": -1,
-          "price": 35.92,
-          "pct": 12.1,
-          "pnl_lot": 3077
+          "price": 3.37,
+          "pct": 10.6,
+          "pnl_lot": 1663
         },
         {
           "move": 0,
-          "price": 31.5,
-          "pct": -1.7,
-          "pnl_lot": -559
+          "price": 3.0,
+          "pct": -1.8,
+          "pnl_lot": -376
         },
         {
           "move": 1,
-          "price": 27.48,
-          "pct": -14.2,
-          "pnl_lot": -3870
+          "price": 2.65,
+          "pct": -13.1,
+          "pnl_lot": -2249
         },
         {
           "move": 2,
-          "price": 23.84,
-          "pct": -25.6,
-          "pnl_lot": -6866
+          "price": 2.33,
+          "pct": -23.5,
+          "pnl_lot": -3960
         },
         {
           "move": 3,
-          "price": 20.58,
-          "pct": -35.8,
-          "pnl_lot": -9558
+          "price": 2.05,
+          "pct": -32.9,
+          "pnl_lot": -5514
         }
       ],
       "chart": {
@@ -962,14 +578,142 @@
             "name": "Speed",
             "ok": true,
             "text": "Falling at a steady pace, not overdone",
-            "tech": "RSI 44",
-            "value": 44.3
+            "tech": "RSI 48",
+            "value": 48.2
           },
           {
             "name": "Who's winning",
             "ok": true,
             "tech": "MACD",
             "text": "Sellers are winning and getting stronger"
+          },
+          {
+            "name": "Last move",
+            "ok": true,
+            "text": "In the last day, sellers were firmly in charge",
+            "tech": "candle: strong red candle",
+            "pattern": "strong red candle"
+          },
+          {
+            "name": "Room to move",
+            "ok": true,
+            "text": "There's room to fall before \u20b973.4, where it bounced before (8.5% away)",
+            "tech": "support/resistance"
+          }
+        ],
+        "passed": 5,
+        "verdict": "strong",
+        "rsi": 48.2,
+        "pattern": "strong red candle",
+        "resistance": 89.93,
+        "support": 73.4
+      },
+      "days": 27,
+      "gamma": 0.04689,
+      "vega_lot": 469,
+      "opt_oi_chg": -537075,
+      "opt_chg": 54.8,
+      "fut_oi": 102179875,
+      "breakeven": 76.95,
+      "max_loss_lot": 16546,
+      "need_move": 0.68,
+      "need_move_pct": 0.84,
+      "symbol": "IRFC",
+      "side": "PE",
+      "contract": "IRFC 29 Dec 80 PE",
+      "expiry": "2026-12-29",
+      "strike": 80.0,
+      "entry": 3.05,
+      "target": 3.35,
+      "stop": 2.9,
+      "lot": 5425,
+      "cost_per_lot": 16546,
+      "profit_per_lot": 1565,
+      "loss_per_lot": -912,
+      "delta": -0.45,
+      "theta_lot": -298,
+      "iv": 38.7,
+      "oi": 4312875,
+      "volume": 508,
+      "spot": 80.24,
+      "price_chg": -3.17,
+      "oi_chg": 3.6,
+      "buildup": "Short build-up",
+      "trend": "below 20-day avg \u20b982",
+      "affordable": true
+    },
+    {
+      "why": [
+        "Futures fell 3.06% while open interest grew 3.5%: new sellers are entering (short build-up).",
+        "PIIND closed at \u20b91,620.52 and below 20-day avg \u20b91,714, so the move is with the trend, not against it.",
+        "Strike 1640 is near the money (delta -0.52): it moves about \u20b90.52 for each \u20b91 in PIIND.",
+        "Liquid: 542 contracts traded, open interest 77,700 shares, so you can get in and out.",
+        "27 days to expiry, so time decay is slower than for an expiry-week option."
+      ],
+      "scenarios": [
+        {
+          "move": -3,
+          "price": 87.78,
+          "pct": 46.8,
+          "pnl_lot": 4814
+        },
+        {
+          "move": -2,
+          "price": 77.39,
+          "pct": 29.4,
+          "pnl_lot": 3001
+        },
+        {
+          "move": -1,
+          "price": 67.79,
+          "pct": 13.4,
+          "pnl_lot": 1323
+        },
+        {
+          "move": 0,
+          "price": 58.97,
+          "pct": -1.4,
+          "pnl_lot": -217
+        },
+        {
+          "move": 1,
+          "price": 50.95,
+          "pct": -14.8,
+          "pnl_lot": -1619
+        },
+        {
+          "move": 2,
+          "price": 43.7,
+          "pct": -26.9,
+          "pnl_lot": -2883
+        },
+        {
+          "move": 3,
+          "price": 37.23,
+          "pct": -37.8,
+          "pnl_lot": -4015
+        }
+      ],
+      "chart": {
+        "checks": [
+          {
+            "name": "Direction",
+            "ok": true,
+            "tech": "trend",
+            "text": "Overall the price is moving down, the same way as this idea"
+          },
+          {
+            "name": "Speed",
+            "ok": true,
+            "text": "Falling at a steady pace, not overdone",
+            "tech": "RSI 33",
+            "value": 32.8
+          },
+          {
+            "name": "Who's winning",
+            "ok": false,
+            "tech": "MACD",
+            "text": "Buyers are winning and getting stronger"
           },
           {
             "name": "Last move",
@@ -981,101 +725,101 @@
           {
             "name": "Room to move",
             "ok": true,
-            "text": "There's room to fall before \u20b9822.0, where it bounced before (10.7% away)",
+            "text": "There's room to fall before \u20b91,568.4, where it bounced before (3.2% away)",
             "tech": "support/resistance"
           }
         ],
-        "passed": 5,
+        "passed": 4,
         "verdict": "strong",
-        "rsi": 44.3,
+        "rsi": 32.8,
         "pattern": "red candle",
-        "resistance": 1024.8,
-        "support": 822.0
+        "resistance": 2215.0,
+        "support": 1568.4
       },
-      "days": 28,
-      "gamma": 0.00456,
-      "vega_lot": 834,
-      "opt_oi_chg": 132000,
-      "opt_chg": 15.1,
-      "fut_oi": 28831275,
-      "breakeven": 887.95,
-      "max_loss_lot": 26441,
-      "need_move": 6.97,
-      "need_move_pct": 0.76,
-      "symbol": "SHRIRAMFIN",
+      "days": 27,
+      "gamma": 0.00297,
+      "vega_lot": 307,
+      "opt_oi_chg": 6125,
+      "opt_chg": 50.8,
+      "fut_oi": 6762700,
+      "breakeven": 1580.2,
+      "max_loss_lot": 10465,
+      "need_move": 11.5,
+      "need_move_pct": 0.71,
+      "symbol": "PIIND",
       "side": "PE",
-      "contract": "SHRIRAMFIN 29 Dec 920 PE",
+      "contract": "PIIND 29 Dec 1640 PE",
       "expiry": "2026-12-29",
-      "strike": 920.0,
-      "entry": 32.05,
-      "target": 35.26,
-      "stop": 30.45,
-      "lot": 825,
-      "cost_per_lot": 26441,
-      "profit_per_lot": 2529,
-      "loss_per_lot": -1429,
-      "delta": -0.46,
-      "theta_lot": -442,
-      "iv": 34.1,
-      "oi": 1230900,
-      "volume": 2044,
-      "spot": 920.61,
-      "price_chg": -1.18,
-      "oi_chg": 3.7,
+      "strike": 1640.0,
+      "entry": 59.8,
+      "target": 65.78,
+      "stop": 56.81,
+      "lot": 175,
+      "cost_per_lot": 10465,
+      "profit_per_lot": 972,
+      "loss_per_lot": -594,
+      "delta": -0.52,
+      "theta_lot": -146,
+      "iv": 30.5,
+      "oi": 77700,
+      "volume": 542,
+      "spot": 1620.52,
+      "price_chg": -3.06,
+      "oi_chg": 3.5,
       "buildup": "Short build-up",
-      "trend": "below 20-day avg \u20b9955",
-      "affordable": false
+      "trend": "below 20-day avg \u20b91,714",
+      "affordable": true
     },
     {
       "why": [
-        "Futures fell 1.05% while open interest grew 3.8%: new sellers are entering (short build-up).",
-        "BAJAJ-AUTO closed at \u20b910,234.15 and below 20-day avg \u20b910,712, so the move is with the trend, not against it.",
-        "Strike 10300 is near the money (delta -0.49): it moves about \u20b90.49 for each \u20b91 in BAJAJ-AUTO.",
-        "Liquid: 3,270 contracts traded, open interest 43,050 shares, so you can get in and out.",
-        "28 days to expiry, so time decay is slower than for an expiry-week option."
+        "Futures fell 2.06% while open interest grew 7.0%: new sellers are entering (short build-up).",
+        "HYUNDAI closed at \u20b91,958.00 and below 20-day avg \u20b92,091, so the move is with the trend, not against it.",
+        "Strike 1980 is near the money (delta -0.51): it moves about \u20b90.51 for each \u20b91 in HYUNDAI.",
+        "Liquid: 267 contracts traded, open interest 59,675 shares, so you can get in and out.",
+        "27 days to expiry, so time decay is slower than for an expiry-week option."
       ],
       "scenarios": [
         {
           "move": -3,
-          "price": 462.28,
-          "pct": 61.0,
-          "pnl_lot": 13015
+          "price": 115.75,
+          "pct": 38.5,
+          "pnl_lot": 8723
         },
         {
           "move": -2,
-          "price": 396.46,
-          "pct": 38.1,
-          "pnl_lot": 8088
+          "price": 103.79,
+          "pct": 24.2,
+          "pnl_lot": 5440
         },
         {
           "move": -1,
-          "price": 336.57,
-          "pct": 17.2,
-          "pnl_lot": 3605
+          "price": 92.63,
+          "pct": 10.8,
+          "pnl_lot": 2378
         },
         {
           "move": 0,
-          "price": 282.75,
-          "pct": -1.5,
-          "pnl_lot": -424
+          "price": 82.29,
+          "pct": -1.6,
+          "pnl_lot": -462
         },
         {
           "move": 1,
-          "price": 235.0,
-          "pct": -18.1,
-          "pnl_lot": -3999
+          "price": 72.75,
+          "pct": -13.0,
+          "pnl_lot": -3080
         },
         {
           "move": 2,
-          "price": 193.18,
-          "pct": -32.7,
-          "pnl_lot": -7129
+          "price": 64.01,
+          "pct": -23.4,
+          "pnl_lot": -5479
         },
         {
           "move": 3,
-          "price": 157.03,
-          "pct": -45.3,
-          "pnl_lot": -9834
+          "price": 56.04,
+          "pct": -33.0,
+          "pnl_lot": -7665
         }
       ],
       "chart": {
@@ -1091,7 +835,7 @@
             "ok": true,
             "text": "Falling at a steady pace, not overdone",
             "tech": "RSI 39",
-            "value": 39.3
+            "value": 39.4
           },
           {
             "name": "Who's winning",
@@ -1108,54 +852,183 @@
           },
           {
             "name": "Room to move",
-            "ok": false,
-            "text": "It's close to \u20b910,227.0, where it bounced before (only 0.1% away), so little room to fall",
+            "ok": true,
+            "text": "There's room to fall before \u20b91,937.8, where it bounced before (1.0% away)",
             "tech": "support/resistance"
           }
         ],
-        "passed": 4,
+        "passed": 5,
         "verdict": "strong",
-        "rsi": 39.3,
+        "rsi": 39.4,
         "pattern": "red candle",
-        "resistance": 11173.0,
-        "support": 10227.0
+        "resistance": 2247.7,
+        "support": 1937.8
       },
-      "days": 28,
-      "gamma": 0.00057,
-      "vega_lot": 848,
-      "opt_oi_chg": -18000,
-      "opt_chg": 8.8,
-      "fut_oi": 2143125,
-      "breakeven": 10012.9,
-      "max_loss_lot": 21532,
-      "need_move": 58.59,
-      "need_move_pct": 0.57,
-      "symbol": "BAJAJ-AUTO",
+      "days": 27,
+      "gamma": 0.00207,
+      "vega_lot": 584,
+      "opt_oi_chg": 7975,
+      "opt_chg": 26.6,
+      "fut_oi": 5705150,
+      "breakeven": 1896.4,
+      "max_loss_lot": 22990,
+      "need_move": 16.39,
+      "need_move_pct": 0.84,
+      "symbol": "HYUNDAI",
       "side": "PE",
-      "contract": "BAJAJ-AUTO 29 Dec 10300 PE",
+      "contract": "HYUNDAI 29 Dec 1980 PE",
       "expiry": "2026-12-29",
-      "strike": 10300.0,
-      "entry": 287.1,
-      "target": 315.81,
-      "stop": 272.75,
-      "lot": 75,
-      "cost_per_lot": 21532,
-      "profit_per_lot": 2051,
-      "loss_per_lot": -1173,
-      "delta": -0.49,
-      "theta_lot": -303,
-      "iv": 24.7,
-      "oi": 43050,
-      "volume": 3270,
-      "spot": 10234.15,
-      "price_chg": -1.05,
-      "oi_chg": 3.8,
+      "strike": 1980.0,
+      "entry": 83.6,
+      "target": 91.96,
+      "stop": 79.42,
+      "lot": 275,
+      "cost_per_lot": 22990,
+      "profit_per_lot": 2193,
+      "loss_per_lot": -1249,
+      "delta": -0.51,
+      "theta_lot": -339,
+      "iv": 36.2,
+      "oi": 59675,
+      "volume": 267,
+      "spot": 1958.0,
+      "price_chg": -2.06,
+      "oi_chg": 7.0,
       "buildup": "Short build-up",
-      "trend": "below 20-day avg \u20b910,712",
+      "trend": "below 20-day avg \u20b92,091",
+      "affordable": false
+    },
+    {
+      "why": [
+        "Futures rose 1.44% while open interest grew 6.9%: new buyers are entering (long build-up).",
+        "ACUTAAS closed at \u20b94,134.76 and above 20-day avg \u20b93,956, so the move is with the trend, not against it.",
+        "Strike 4200 is near the money (delta +0.49): it moves about \u20b90.49 for each \u20b91 in ACUTAAS.",
+        "Liquid: 360 contracts traded, open interest 37,950 shares, so you can get in and out.",
+        "27 days to expiry, so time decay is slower than for an expiry-week option."
+      ],
+      "scenarios": [
+        {
+          "move": -3,
+          "price": 135.51,
+          "pct": -30.5,
+          "pnl_lot": -9001
+        },
+        {
+          "move": -2,
+          "price": 152.6,
+          "pct": -21.7,
+          "pnl_lot": -6442
+        },
+        {
+          "move": -1,
+          "price": 170.98,
+          "pct": -12.3,
+          "pnl_lot": -3690
+        },
+        {
+          "move": 0,
+          "price": 190.65,
+          "pct": -2.2,
+          "pnl_lot": -745
+        },
+        {
+          "move": 1,
+          "price": 211.61,
+          "pct": 8.6,
+          "pnl_lot": 2392
+        },
+        {
+          "move": 2,
+          "price": 233.83,
+          "pct": 20.0,
+          "pnl_lot": 5720
+        },
+        {
+          "move": 3,
+          "price": 257.31,
+          "pct": 32.1,
+          "pnl_lot": 9234
+        }
+      ],
+      "chart": {
+        "checks": [
+          {
+            "name": "Direction",
+            "ok": true,
+            "tech": "trend",
+            "text": "Overall the price is moving up, the same way as this idea"
+          },
+          {
+            "name": "Speed",
+            "ok": true,
+            "text": "Rising at a healthy pace, not overheated",
+            "tech": "RSI 67",
+            "value": 67.0
+          },
+          {
+            "name": "Who's winning",
+            "ok": false,
+            "tech": "MACD",
+            "text": "Sellers are winning but getting tired"
+          },
+          {
+            "name": "Last move",
+            "ok": true,
+            "text": "In the last day, the price closed a bit higher",
+            "tech": "candle: green candle",
+            "pattern": "green candle"
+          },
+          {
+            "name": "Room to move",
+            "ok": false,
+            "text": "It's close to \u20b94,165.5, where it stopped before (only 0.7% away), so little room to rise",
+            "tech": "support/resistance"
+          }
+        ],
+        "passed": 3,
+        "verdict": "ok",
+        "rsi": 67.0,
+        "pattern": "green candle",
+        "resistance": 4165.5,
+        "support": 3704.9
+      },
+      "days": 27,
+      "gamma": 0.00074,
+      "vega_lot": 673,
+      "opt_oi_chg": -4500,
+      "opt_chg": 13.9,
+      "fut_oi": 197100,
+      "breakeven": 4394.85,
+      "max_loss_lot": 29228,
+      "need_move": 39.77,
+      "need_move_pct": 0.96,
+      "symbol": "ACUTAAS",
+      "side": "CE",
+      "contract": "ACUTAAS 29 Dec 4200 CE",
+      "expiry": "2026-12-29",
+      "strike": 4200.0,
+      "entry": 194.85,
+      "target": 214.34,
+      "stop": 185.11,
+      "lot": 150,
+      "cost_per_lot": 29228,
+      "profit_per_lot": 2801,
+      "loss_per_lot": -1575,
+      "delta": 0.49,
+      "theta_lot": -648,
+      "iv": 48.1,
+      "oi": 37950,
+      "volume": 360,
+      "spot": 4134.76,
+      "price_chg": 1.44,
+      "oi_chg": 6.9,
+      "buildup": "Long build-up",
+      "trend": "above 20-day avg \u20b93,956",
       "affordable": false
     }
   ],
   "banned": [
+    "AMBUJACEM",
     "APLAPOLLO",
     "MANAPPURAM"
   ],
@@ -1165,51 +1038,51 @@
       "name": "Divi's Laboratories Ltd.",
       "index": "Large cap",
       "industry": "Healthcare",
-      "price": 12134.0,
-      "ma50": 10062.52,
-      "ma200": 7789.89,
-      "high52": 12158.5,
+      "price": 12450.0,
+      "ma50": 10125.06,
+      "ma200": 7822.14,
+      "high52": 12450.0,
       "low52": 5797.09,
-      "from_high": -0.2,
-      "ret6m": 85.9,
-      "ret12m": 91.6,
-      "cagr3": 49.6,
-      "cagr5": 22.1,
+      "from_high": 0.0,
+      "ret6m": 91.4,
+      "ret12m": 95.0,
+      "cagr3": 50.8,
+      "cagr5": 22.9,
       "dd1y": -12.4,
       "dd5y": -42.0,
-      "volatility": 27.4,
+      "volatility": 27.5,
       "spark": [
         [
           "Nov 25",
-          6446.92
+          6427.5
         ],
         [
           "Nov 25",
-          6385.67
+          6483.27
         ],
         [
           "Dec 25",
-          6391.15
+          6428.49
         ],
         [
           "Dec 25",
-          6268.15
+          6268.65
         ],
         [
           "Dec 25",
-          6309.48
+          6267.16
         ],
         [
           "Dec 25",
-          6449.9
-        ],
-        [
-          "Dec 25",
-          6366.25
+          6469.82
         ],
         [
           "Jan 26",
-          6615.22
+          6317.95
+        ],
+        [
+          "Jan 26",
+          6573.39
         ],
         [
           "Jan 26",
@@ -1217,31 +1090,31 @@
         ],
         [
           "Jan 26",
-          5985.32
+          6046.07
         ],
         [
           "Jan 26",
-          6016.19
+          6026.15
         ],
         [
           "Feb 26",
-          6116.28
+          5999.76
         ],
         [
           "Feb 26",
-          6159.6
+          6143.17
         ],
         [
           "Feb 26",
-          6271.64
+          6265.16
         ],
         [
           "Feb 26",
-          6447.41
+          6382.18
         ],
         [
           "Mar 26",
-          6303.01
+          6304.0
         ],
         [
           "Mar 26",
@@ -1249,149 +1122,149 @@
         ],
         [
           "Mar 26",
-          6074.95
-        ],
-        [
-          "Mar 26",
-          5922.58
+          5988.8
         ],
         [
           "Apr 26",
-          5857.84
+          5882.24
         ],
         [
           "Apr 26",
-          6267.65
+          5928.05
         ],
         [
           "Apr 26",
-          6352.31
+          6203.42
         ],
         [
           "Apr 26",
-          6475.8
+          6335.38
         ],
         [
           "May 26",
-          6682.94
+          6592.32
         ],
         [
           "May 26",
-          6732.74
+          6686.43
         ],
         [
           "May 26",
-          6858.72
+          6806.93
+        ],
+        [
+          "May 26",
+          6728.75
         ],
         [
           "Jun 26",
-          6526.59
+          6506.17
         ],
         [
           "Jun 26",
-          6494.22
+          6725.27
         ],
         [
           "Jun 26",
-          6581.36
+          6684.93
         ],
         [
           "Jun 26",
-          6759.63
-        ],
-        [
-          "Jun 26",
-          6551.98
+          6719.29
         ],
         [
           "Jul 26",
-          6743.69
+          6518.62
         ],
         [
           "Jul 26",
-          7158.98
+          6727.26
         ],
         [
           "Jul 26",
-          7299.9
+          7243.13
         ],
         [
           "Jul 26",
-          7425.0
+          7356.17
+        ],
+        [
+          "Jul 26",
+          7784.5
         ],
         [
           "Aug 26",
-          8378.0
+          8388.0
         ],
         [
           "Aug 26",
-          8578.5
+          8600.0
         ],
         [
           "Aug 26",
-          8588.0
+          8560.0
         ],
         [
           "Aug 26",
-          8744.5
+          9025.0
         ],
         [
           "Sep 26",
-          9165.0
+          9220.0
         ],
         [
           "Sep 26",
-          9575.0
+          9488.0
         ],
         [
           "Sep 26",
-          9158.0
+          9323.0
         ],
         [
           "Sep 26",
-          9624.0
-        ],
-        [
-          "Sep 26",
-          9291.5
+          9602.0
         ],
         [
           "Oct 26",
-          9361.0
+          9249.0
         ],
         [
           "Oct 26",
-          9030.0
+          9340.0
         ],
         [
           "Oct 26",
-          8950.0
+          9144.5
         ],
         [
           "Oct 26",
-          9780.0
+          9050.0
         ],
         [
           "Nov 26",
-          10320.5
+          9945.5
         ],
         [
           "Nov 26",
-          11080.0
+          11565.5
         ],
         [
           "Nov 26",
-          11203.0
+          11150.0
+        ],
+        [
+          "Nov 26",
+          11716.5
         ],
         [
           "Dec 26",
-          12134.0
+          12450.0
         ]
       ],
-      "score": 5.01,
+      "score": 5.27,
       "health": 88,
       "extended": true,
-      "zone": "Went up too fast recently: wait for a small dip, ideally near \u20b910,063",
+      "zone": "Went up too fast recently: wait for a small dip, ideally near \u20b910,125",
       "fund": {
         "health": 88,
         "grade": "Strong",
@@ -1457,8 +1330,8 @@
             "name": "Speed",
             "ok": false,
             "text": "It has gone up a lot very fast and may fall back a little first",
-            "tech": "RSI 76",
-            "value": 75.9
+            "tech": "RSI 79",
+            "value": 78.7
           },
           {
             "name": "Who's winning",
@@ -1469,23 +1342,23 @@
           {
             "name": "Last move",
             "ok": true,
-            "text": "In the last day, the price closed a bit higher",
-            "tech": "candle: green candle",
-            "pattern": "green candle"
+            "text": "In the last day, buyers were firmly in charge",
+            "tech": "candle: strong green candle",
+            "pattern": "strong green candle"
           },
           {
             "name": "Room to move",
-            "ok": false,
-            "text": "It's close to \u20b912,158.5, where it stopped before (only 0.2% away), so little room to rise",
+            "ok": true,
+            "text": "It just went above \u20b912,162.0, a level where it kept stopping before. Often a good sign",
             "tech": "support/resistance"
           }
         ],
-        "passed": 3,
-        "verdict": "ok",
-        "rsi": 75.9,
-        "pattern": "green candle",
-        "resistance": 12158.5,
-        "support": 9621.5
+        "passed": 4,
+        "verdict": "strong",
+        "rsi": 78.7,
+        "pattern": "strong green candle",
+        "resistance": 12162.0,
+        "support": 9863.0
       },
       "alloc_shares": 0,
       "alloc_amount": 0
@@ -1495,51 +1368,51 @@
       "name": "Punjab National Bank",
       "index": "Large cap",
       "industry": "Financial Services",
-      "price": 150.14,
-      "ma50": 126.77,
-      "ma200": 114.45,
+      "price": 149.83,
+      "ma50": 127.44,
+      "ma200": 114.6,
       "high52": 155.33,
       "low52": 96.68,
-      "from_high": -3.3,
-      "ret6m": 48.9,
-      "ret12m": 26.9,
+      "from_high": -3.5,
+      "ret6m": 48.1,
+      "ret12m": 25.3,
       "cagr3": 22.9,
-      "cagr5": 33.4,
+      "cagr5": 33.3,
       "dd1y": -24.8,
       "dd5y": -37.7,
       "volatility": 28.8,
       "spark": [
         [
           "Nov 25",
-          118.92
+          121.53
         ],
         [
           "Nov 25",
-          119.57
+          121.46
         ],
         [
           "Dec 25",
-          121.81
+          116.41
         ],
         [
           "Dec 25",
-          114.5
+          113.85
         ],
         [
           "Dec 25",
-          113.72
+          115.96
         ],
         [
           "Dec 25",
-          117.48
-        ],
-        [
-          "Dec 25",
-          120.09
+          117.51
         ],
         [
           "Jan 26",
-          122.13
+          120.44
+        ],
+        [
+          "Jan 26",
+          119.34
         ],
         [
           "Jan 26",
@@ -1547,178 +1420,178 @@
         ],
         [
           "Jan 26",
-          120.49
+          121.62
         ],
         [
           "Jan 26",
-          121.71
+          121.65
         ],
         [
           "Feb 26",
-          120.59
+          119.38
         ],
         [
           "Feb 26",
-          117.54
+          115.4
         ],
         [
           "Feb 26",
-          122.54
+          125.93
         ],
         [
           "Feb 26",
-          126.79
+          125.78
         ],
         [
           "Mar 26",
-          115.94
+          111.82
         ],
         [
           "Mar 26",
-          108.54
+          107.83
         ],
         [
           "Mar 26",
-          108.38
-        ],
-        [
-          "Mar 26",
-          97.72
+          102.57
         ],
         [
           "Apr 26",
-          108.0
+          101.06
         ],
         [
           "Apr 26",
-          110.35
+          106.49
         ],
         [
           "Apr 26",
-          109.53
+          111.25
         ],
         [
           "Apr 26",
-          106.27
+          109.89
         ],
         [
           "May 26",
-          104.21
+          105.61
         ],
         [
           "May 26",
-          99.17
+          101.66
         ],
         [
           "May 26",
-          99.76
+          96.68
+        ],
+        [
+          "May 26",
+          103.26
         ],
         [
           "Jun 26",
-          100.85
+          101.15
         ],
         [
           "Jun 26",
-          102.72
+          106.55
         ],
         [
           "Jun 26",
-          107.96
+          107.97
         ],
         [
           "Jun 26",
-          109.8
-        ],
-        [
-          "Jun 26",
-          106.69
+          107.43
         ],
         [
           "Jul 26",
-          103.79
+          107.54
         ],
         [
           "Jul 26",
-          105.0
+          100.95
         ],
         [
           "Jul 26",
-          112.08
+          105.71
         ],
         [
           "Jul 26",
-          111.65
+          110.73
+        ],
+        [
+          "Jul 26",
+          111.08
         ],
         [
           "Aug 26",
-          113.99
+          113.55
         ],
         [
           "Aug 26",
-          114.03
+          118.98
         ],
         [
           "Aug 26",
-          116.5
+          117.48
         ],
         [
           "Aug 26",
-          115.93
+          116.7
         ],
         [
           "Sep 26",
-          115.22
+          117.0
         ],
         [
           "Sep 26",
-          116.0
+          115.61
         ],
         [
           "Sep 26",
-          116.8
+          116.47
         ],
         [
           "Sep 26",
-          118.3
-        ],
-        [
-          "Sep 26",
-          113.06
+          117.12
         ],
         [
           "Oct 26",
-          115.29
+          109.57
         ],
         [
           "Oct 26",
-          115.05
+          116.98
         ],
         [
           "Oct 26",
-          120.37
+          116.3
         ],
         [
           "Oct 26",
-          122.85
+          120.89
         ],
         [
           "Nov 26",
-          126.55
+          123.06
         ],
         [
           "Nov 26",
-          144.59
+          132.17
         ],
         [
           "Nov 26",
-          149.75
+          150.0
+        ],
+        [
+          "Nov 26",
+          148.61
         ],
         [
           "Dec 26",
-          150.14
+          149.83
         ]
       ],
-      "score": 2.72,
+      "score": 2.7,
       "health": 92,
       "extended": true,
       "zone": "Price jumped 18% above its usual level recently: wait for it to come down near \u20b9127",
@@ -1728,7 +1601,7 @@
         "good": [
           "Earns \u20b91.1 profit a year on every \u20b9100 it lends and holds (good for a bank)",
           "Profit grew about 76% every year for the last 3 years",
-          "Share price is 7\u00d7 its yearly profit per share; similar companies are 20\u00d7 (cheaper than similar companies)",
+          "Share price is 7\u00d7 its yearly profit per share; similar companies are 15\u00d7 (cheaper than similar companies)",
           "Keeps about \u20b939 as profit from every \u20b9100 of sales (good)"
         ],
         "bad": [],
@@ -1742,7 +1615,7 @@
           "Margins": 20
         },
         "pe": 7.5,
-        "sector_pe": 20.1,
+        "sector_pe": 15.2,
         "pb": 1.1,
         "roe": 15.1,
         "debt_equity": null,
@@ -1785,8 +1658,8 @@
             "name": "Speed",
             "ok": true,
             "text": "Rising at a healthy pace, not overheated",
-            "tech": "RSI 70",
-            "value": 70.0
+            "tech": "RSI 69",
+            "value": 69.3
           },
           {
             "name": "Who's winning",
@@ -1797,368 +1670,40 @@
           {
             "name": "Last move",
             "ok": false,
-            "text": "In the last day, the price jumped but sellers pushed it back down",
-            "tech": "candle: shooting star",
-            "pattern": "shooting star (sellers stepped in)"
+            "text": "In the last day, buyers and sellers were evenly matched, no clear winner",
+            "tech": "candle: doji",
+            "pattern": "doji (indecision)"
           },
           {
             "name": "Room to move",
             "ok": true,
-            "text": "There's room to rise before \u20b9156.5, where it stopped before (4.2% away)",
+            "text": "There's room to rise before \u20b9156.5, where it stopped before (4.4% away)",
             "tech": "support/resistance"
           }
         ],
         "passed": 3,
-        "verdict": "against",
-        "rsi": 70.0,
-        "pattern": "shooting star (sellers stepped in)",
+        "verdict": "ok",
+        "rsi": 69.3,
+        "pattern": "doji (indecision)",
         "resistance": 156.49,
         "support": 120.09
       },
       "alloc_shares": 133,
-      "alloc_amount": 19969
-    },
-    {
-      "symbol": "UNIONBANK",
-      "name": "Union Bank of India",
-      "index": "Large cap",
-      "industry": "Financial Services",
-      "price": 215.85,
-      "ma50": 186.92,
-      "ma200": 176.74,
-      "high52": 218.85,
-      "low52": 143.81,
-      "from_high": -1.4,
-      "ret6m": 36.7,
-      "ret12m": 47.2,
-      "cagr3": 26.3,
-      "cagr5": 40.5,
-      "dd1y": -21.4,
-      "dd5y": -38.9,
-      "volatility": 33.5,
-      "spark": [
-        [
-          "Nov 25",
-          148.72
-        ],
-        [
-          "Nov 25",
-          148.47
-        ],
-        [
-          "Dec 25",
-          151.3
-        ],
-        [
-          "Dec 25",
-          146.12
-        ],
-        [
-          "Dec 25",
-          148.81
-        ],
-        [
-          "Dec 25",
-          147.99
-        ],
-        [
-          "Dec 25",
-          149.35
-        ],
-        [
-          "Jan 26",
-          161.56
-        ],
-        [
-          "Jan 26",
-          174.13
-        ],
-        [
-          "Jan 26",
-          167.52
-        ],
-        [
-          "Jan 26",
-          174.29
-        ],
-        [
-          "Feb 26",
-          172.82
-        ],
-        [
-          "Feb 26",
-          175.81
-        ],
-        [
-          "Feb 26",
-          184.08
-        ],
-        [
-          "Feb 26",
-          195.76
-        ],
-        [
-          "Mar 26",
-          183.24
-        ],
-        [
-          "Mar 26",
-          168.89
-        ],
-        [
-          "Mar 26",
-          172.54
-        ],
-        [
-          "Mar 26",
-          159.49
-        ],
-        [
-          "Apr 26",
-          180.34
-        ],
-        [
-          "Apr 26",
-          183.08
-        ],
-        [
-          "Apr 26",
-          174.56
-        ],
-        [
-          "Apr 26",
-          161.18
-        ],
-        [
-          "May 26",
-          161.47
-        ],
-        [
-          "May 26",
-          157.3
-        ],
-        [
-          "May 26",
-          156.11
-        ],
-        [
-          "Jun 26",
-          157.88
-        ],
-        [
-          "Jun 26",
-          160.44
-        ],
-        [
-          "Jun 26",
-          166.39
-        ],
-        [
-          "Jun 26",
-          171.55
-        ],
-        [
-          "Jun 26",
-          167.49
-        ],
-        [
-          "Jul 26",
-          161.08
-        ],
-        [
-          "Jul 26",
-          170.67
-        ],
-        [
-          "Jul 26",
-          176.11
-        ],
-        [
-          "Jul 26",
-          168.24
-        ],
-        [
-          "Aug 26",
-          174.0
-        ],
-        [
-          "Aug 26",
-          182.5
-        ],
-        [
-          "Aug 26",
-          185.5
-        ],
-        [
-          "Aug 26",
-          186.98
-        ],
-        [
-          "Sep 26",
-          184.9
-        ],
-        [
-          "Sep 26",
-          183.22
-        ],
-        [
-          "Sep 26",
-          178.2
-        ],
-        [
-          "Sep 26",
-          180.0
-        ],
-        [
-          "Sep 26",
-          171.0
-        ],
-        [
-          "Oct 26",
-          171.51
-        ],
-        [
-          "Oct 26",
-          172.68
-        ],
-        [
-          "Oct 26",
-          178.9
-        ],
-        [
-          "Oct 26",
-          186.0
-        ],
-        [
-          "Nov 26",
-          187.0
-        ],
-        [
-          "Nov 26",
-          205.6
-        ],
-        [
-          "Nov 26",
-          208.2
-        ],
-        [
-          "Dec 26",
-          215.85
-        ]
-      ],
-      "score": 2.34,
-      "health": 92,
-      "extended": true,
-      "zone": "Price jumped 15% above its usual level recently: wait for it to come down near \u20b9187",
-      "fund": {
-        "health": 92,
-        "grade": "Strong",
-        "good": [
-          "Earns \u20b91.4 profit a year on every \u20b9100 it lends and holds (good for a bank)",
-          "Profit grew about 32% every year for the last 3 years",
-          "Share price is 7\u00d7 its yearly profit per share; similar companies are 20\u00d7 (cheaper than similar companies)",
-          "Keeps about \u20b941 as profit from every \u20b9100 of sales (good)"
-        ],
-        "bad": [],
-        "info": [
-          "The founders/owner family hold 75% of the company"
-        ],
-        "parts": {
-          "Profitability": 14,
-          "Growth": 20,
-          "Valuation": 20,
-          "Margins": 20
-        },
-        "pe": 7.4,
-        "sector_pe": 20.1,
-        "pb": 1.1,
-        "roe": 16.3,
-        "debt_equity": null,
-        "profit_cagr": 31.7,
-        "revenue_cagr": 7.6,
-        "div_yield": 2.4,
-        "mcap_cr": 162977,
-        "profit_history": [
-          [
-            "2026-03-31",
-            194302105000.0
-          ],
-          [
-            "2025-03-31",
-            180269508000.0
-          ],
-          [
-            "2024-03-31",
-            137971187000.0
-          ],
-          [
-            "2023-03-31",
-            85116600000.0
-          ]
-        ]
-      },
-      "pe": 7.4,
-      "pb": 1.1,
-      "mcap_cr": 162977,
-      "div_yield": 2.4,
-      "chart": {
-        "checks": [
-          {
-            "name": "Direction",
-            "ok": true,
-            "tech": "trend",
-            "text": "Overall the price is moving up, the same way as this idea"
-          },
-          {
-            "name": "Speed",
-            "ok": true,
-            "text": "Rising at a healthy pace, not overheated",
-            "tech": "RSI 68",
-            "value": 68.1
-          },
-          {
-            "name": "Who's winning",
-            "ok": false,
-            "tech": "MACD",
-            "text": "Buyers are winning but getting tired"
-          },
-          {
-            "name": "Last move",
-            "ok": true,
-            "text": "In the last day, the price closed a bit higher",
-            "tech": "candle: green candle",
-            "pattern": "green candle"
-          },
-          {
-            "name": "Room to move",
-            "ok": true,
-            "text": "There's room to rise before \u20b9219.7, where it stopped before (1.8% away)",
-            "tech": "support/resistance"
-          }
-        ],
-        "passed": 4,
-        "verdict": "strong",
-        "rsi": 68.1,
-        "pattern": "green candle",
-        "resistance": 219.72,
-        "support": 180.88
-      },
-      "alloc_shares": 0,
-      "alloc_amount": 0
+      "alloc_amount": 19927
     },
     {
       "symbol": "BOSCHLTD",
       "name": "Bosch Ltd.",
       "index": "Large cap",
       "industry": "Automobile and Auto Components",
-      "price": 53800.0,
-      "ma50": 47543.0,
-      "ma200": 41012.85,
-      "high52": 53800.0,
+      "price": 53810.0,
+      "ma50": 47664.5,
+      "ma200": 41101.39,
+      "high52": 53810.0,
       "low52": 28557.08,
       "from_high": 0.0,
-      "ret6m": 47.5,
-      "ret12m": 49.6,
+      "ret6m": 45.5,
+      "ret12m": 51.4,
       "cagr3": 37.0,
       "cagr5": 28.2,
       "dd1y": -27.1,
@@ -2167,35 +1712,35 @@
       "spark": [
         [
           "Nov 25",
-          36802.82
+          36628.96
         ],
         [
           "Nov 25",
-          35536.15
+          36246.48
         ],
         [
           "Dec 25",
-          36420.33
+          36340.86
         ],
         [
           "Dec 25",
-          36539.55
+          36162.03
         ],
         [
           "Dec 25",
-          35993.14
+          35739.81
         ],
         [
           "Dec 25",
-          36067.65
-        ],
-        [
-          "Dec 25",
-          35804.39
+          35958.38
         ],
         [
           "Jan 26",
-          38889.09
+          35903.73
+        ],
+        [
+          "Jan 26",
+          38407.26
         ],
         [
           "Jan 26",
@@ -2203,181 +1748,181 @@
         ],
         [
           "Jan 26",
-          34900.34
+          35476.54
         ],
         [
           "Jan 26",
-          35779.55
+          36291.18
         ],
         [
           "Feb 26",
-          36037.85
+          36102.43
         ],
         [
           "Feb 26",
-          36256.41
+          35461.64
         ],
         [
           "Feb 26",
-          34786.09
+          34984.78
         ],
         [
           "Feb 26",
-          36499.81
+          36186.87
         ],
         [
           "Mar 26",
-          33117.07
+          31393.41
         ],
         [
           "Mar 26",
-          29987.66
+          30156.55
         ],
         [
           "Mar 26",
-          30191.32
-        ],
-        [
-          "Mar 26",
-          28557.08
+          28944.53
         ],
         [
           "Apr 26",
-          35700.07
+          30434.72
         ],
         [
           "Apr 26",
-          37195.23
+          36529.61
         ],
         [
           "Apr 26",
-          37135.62
+          37259.81
         ],
         [
           "Apr 26",
-          35759.68
+          36450.14
         ],
         [
           "May 26",
-          37895.62
+          35615.63
         ],
         [
           "May 26",
-          37493.27
+          37071.05
         ],
         [
           "May 26",
-          35829.22
+          36912.1
+        ],
+        [
+          "May 26",
+          36072.62
         ],
         [
           "Jun 26",
-          36465.04
+          36976.67
         ],
         [
           "Jun 26",
-          36370.66
+          37572.75
         ],
         [
           "Jun 26",
-          38814.58
+          38789.74
         ],
         [
           "Jun 26",
-          40036.54
-        ],
-        [
-          "Jun 26",
-          39639.15
+          39927.25
         ],
         [
           "Jul 26",
-          41660.85
+          40518.37
         ],
         [
           "Jul 26",
-          41188.95
+          41337.97
         ],
         [
           "Jul 26",
-          40602.81
+          41174.05
         ],
         [
           "Jul 26",
-          41039.93
+          41288.3
+        ],
+        [
+          "Jul 26",
+          40796.54
         ],
         [
           "Aug 26",
-          41200.0
+          42920.0
         ],
         [
           "Aug 26",
-          45185.0
+          46480.0
         ],
         [
           "Aug 26",
-          48730.0
+          48460.0
         ],
         [
           "Aug 26",
-          48680.0
+          48895.0
         ],
         [
           "Sep 26",
-          48550.0
+          47250.0
         ],
         [
           "Sep 26",
-          48785.0
+          49100.0
         ],
         [
           "Sep 26",
-          47555.0
+          47735.0
         ],
         [
           "Sep 26",
-          47955.0
-        ],
-        [
-          "Sep 26",
-          47100.0
+          47750.0
         ],
         [
           "Oct 26",
-          43155.0
+          45480.0
         ],
         [
           "Oct 26",
-          45035.0
+          43545.0
         ],
         [
           "Oct 26",
-          44085.0
+          45560.0
         ],
         [
           "Oct 26",
-          47200.0
+          44900.0
         ],
         [
           "Nov 26",
-          50700.0
+          48100.0
         ],
         [
           "Nov 26",
-          48795.0
+          49550.0
         ],
         [
           "Nov 26",
-          48800.0
+          49085.0
+        ],
+        [
+          "Nov 26",
+          49130.0
         ],
         [
           "Dec 26",
-          53800.0
+          53810.0
         ]
       ],
       "score": 2.25,
       "health": 82,
       "extended": true,
-      "zone": "Went up too fast recently: wait for a small dip, ideally near \u20b947,543",
+      "zone": "Went up too fast recently: wait for a small dip, ideally near \u20b947,664",
       "fund": {
         "health": 82,
         "grade": "Strong",
@@ -2455,311 +2000,311 @@
           },
           {
             "name": "Last move",
-            "ok": true,
-            "text": "In the last day, the price dipped but buyers pushed it back up",
-            "tech": "candle: hammer",
-            "pattern": "hammer (buyers stepped in)"
+            "ok": false,
+            "text": "In the last day, buyers and sellers were evenly matched, no clear winner",
+            "tech": "candle: doji",
+            "pattern": "doji (indecision)"
           },
           {
             "name": "Room to move",
-            "ok": true,
-            "text": "It just went above \u20b953,600.0, a level where it kept stopping before. Often a good sign",
+            "ok": false,
+            "text": "It's close to \u20b953,985.0, where it stopped before (only 0.3% away), so little room to rise",
             "tech": "support/resistance"
           }
         ],
-        "passed": 5,
-        "verdict": "strong",
+        "passed": 3,
+        "verdict": "ok",
         "rsi": 71.7,
-        "pattern": "hammer (buyers stepped in)",
-        "resistance": 53600.0,
-        "support": 46900.0
+        "pattern": "doji (indecision)",
+        "resistance": 53985.0,
+        "support": 47335.0
       },
       "alloc_shares": 0,
       "alloc_amount": 0
     },
     {
-      "symbol": "ICICIBANK",
-      "name": "ICICI Bank Ltd.",
+      "symbol": "UNIONBANK",
+      "name": "Union Bank of India",
       "index": "Large cap",
       "industry": "Financial Services",
-      "price": 1646.0,
-      "ma50": 1442.15,
-      "ma200": 1366.76,
-      "high52": 1685.1,
-      "low52": 1195.82,
-      "from_high": -2.3,
-      "ret6m": 33.9,
-      "ret12m": 21.3,
-      "cagr3": 18.6,
-      "cagr5": 17.8,
-      "dd1y": -16.1,
-      "dd5y": -20.7,
-      "volatility": 22.4,
+      "price": 212.15,
+      "ma50": 187.6,
+      "ma200": 176.94,
+      "high52": 218.85,
+      "low52": 143.81,
+      "from_high": -3.1,
+      "ret6m": 34.3,
+      "ret12m": 42.9,
+      "cagr3": 25.5,
+      "cagr5": 40.0,
+      "dd1y": -21.4,
+      "dd5y": -38.9,
+      "volatility": 33.6,
       "spark": [
         [
           "Nov 25",
-          1361.92
+          150.05
         ],
         [
           "Nov 25",
-          1346.45
+          150.94
         ],
         [
           "Dec 25",
-          1361.52
+          147.04
         ],
         [
           "Dec 25",
-          1363.7
+          143.81
         ],
         [
           "Dec 25",
-          1354.58
+          148.65
         ],
         [
           "Dec 25",
-          1351.61
-        ],
-        [
-          "Dec 25",
-          1331.67
+          146.44
         ],
         [
           "Jan 26",
-          1415.76
+          149.18
         ],
         [
           "Jan 26",
-          1406.54
+          156.83
         ],
         [
           "Jan 26",
-          1337.72
+          174.13
         ],
         [
           "Jan 26",
-          1372.03
+          169.77
+        ],
+        [
+          "Jan 26",
+          175.58
         ],
         [
           "Feb 26",
-          1384.83
+          173.02
         ],
         [
           "Feb 26",
-          1418.05
+          173.74
         ],
         [
           "Feb 26",
-          1377.19
+          188.42
         ],
         [
           "Feb 26",
-          1393.16
+          196.47
         ],
         [
           "Mar 26",
-          1302.42
+          173.92
         ],
         [
           "Mar 26",
-          1244.31
+          170.56
         ],
         [
           "Mar 26",
-          1234.99
-        ],
-        [
-          "Mar 26",
-          1195.82
+          163.75
         ],
         [
           "Apr 26",
-          1298.26
+          166.72
         ],
         [
           "Apr 26",
-          1334.25
+          179.39
         ],
         [
           "Apr 26",
-          1336.73
+          183.49
         ],
         [
           "Apr 26",
-          1252.84
+          171.92
         ],
         [
           "May 26",
-          1254.23
+          159.07
         ],
         [
           "May 26",
-          1234.1
+          159.11
         ],
         [
           "May 26",
-          1253.73
+          154.33
+        ],
+        [
+          "May 26",
+          164.03
         ],
         [
           "Jun 26",
-          1229.34
+          158.01
         ],
         [
           "Jun 26",
-          1239.75
+          165.55
         ],
         [
           "Jun 26",
-          1316.5
+          165.67
         ],
         [
           "Jun 26",
-          1341.09
-        ],
-        [
-          "Jun 26",
-          1363.7
+          170.1
         ],
         [
           "Jul 26",
-          1402.87
+          169.86
         ],
         [
           "Jul 26",
-          1395.93
+          154.39
         ],
         [
           "Jul 26",
-          1450.87
+          172.38
         ],
         [
           "Jul 26",
-          1418.84
+          170.64
+        ],
+        [
+          "Jul 26",
+          171.08
         ],
         [
           "Aug 26",
-          1454.6
+          175.8
         ],
         [
           "Aug 26",
-          1429.6
+          187.0
         ],
         [
           "Aug 26",
-          1412.0
+          186.9
         ],
         [
           "Aug 26",
-          1422.7
+          187.52
         ],
         [
           "Sep 26",
-          1438.0
+          186.86
         ],
         [
           "Sep 26",
-          1399.4
+          183.89
         ],
         [
           "Sep 26",
-          1358.8
+          178.09
         ],
         [
           "Sep 26",
-          1340.0
-        ],
-        [
-          "Sep 26",
-          1321.7
+          179.45
         ],
         [
           "Oct 26",
-          1349.0
+          167.59
         ],
         [
           "Oct 26",
-          1389.4
+          173.06
         ],
         [
           "Oct 26",
-          1394.2
+          171.68
         ],
         [
           "Oct 26",
-          1398.0
+          181.2
         ],
         [
           "Nov 26",
-          1571.2
+          186.0
         ],
         [
           "Nov 26",
-          1585.0
+          197.0
         ],
         [
           "Nov 26",
-          1585.5
+          207.9
+        ],
+        [
+          "Nov 26",
+          213.5
         ],
         [
           "Dec 26",
-          1646.0
+          212.15
         ]
       ],
-      "score": 2.02,
-      "health": 85,
+      "score": 2.21,
+      "health": 92,
       "extended": true,
-      "zone": "Price jumped 14% above its usual level recently: wait for it to come down near \u20b91,442",
+      "zone": "Price jumped 13% above its usual level recently: wait for it to come down near \u20b9188",
       "fund": {
-        "health": 85,
+        "health": 92,
         "grade": "Strong",
         "good": [
-          "Earns \u20b92.1 profit a year on every \u20b9100 it lends and holds (good for a bank)",
-          "Profit grew about 17% every year for the last 3 years",
-          "Share price is 20\u00d7 its yearly profit per share; similar companies are 20\u00d7 (fairly priced)",
-          "Keeps about \u20b928 as profit from every \u20b9100 of sales (good)"
+          "Earns \u20b91.4 profit a year on every \u20b9100 it lends and holds (good for a bank)",
+          "Profit grew about 32% every year for the last 3 years",
+          "Share price is 7\u00d7 its yearly profit per share; similar companies are 15\u00d7 (cheaper than similar companies)",
+          "Keeps about \u20b941 as profit from every \u20b9100 of sales (good)"
         ],
         "bad": [],
         "info": [
-          "The founders/owner family hold 4% of the company"
+          "The founders/owner family hold 75% of the company"
         ],
         "parts": {
-          "Profitability": 20,
-          "Growth": 14,
-          "Valuation": 14,
+          "Profitability": 14,
+          "Growth": 20,
+          "Valuation": 20,
           "Margins": 20
         },
-        "pe": 20.1,
-        "sector_pe": 20.1,
-        "pb": 3.0,
-        "roe": 16.5,
+        "pe": 7.4,
+        "sector_pe": 15.2,
+        "pb": 1.1,
+        "roe": 16.3,
         "debt_equity": null,
-        "profit_cagr": 16.8,
-        "revenue_cagr": 18.1,
-        "div_yield": 0.76,
-        "mcap_cr": 1178278,
+        "profit_cagr": 31.7,
+        "revenue_cagr": 7.6,
+        "div_yield": 2.4,
+        "mcap_cr": 162977,
         "profit_history": [
           [
             "2026-03-31",
-            542077028000.0
+            194302105000.0
           ],
           [
             "2025-03-31",
-            510291955000.0
+            180269508000.0
           ],
           [
             "2024-03-31",
-            442563735000.0
+            137971187000.0
           ],
           [
             "2023-03-31",
-            340366408000.0
+            85116600000.0
           ]
         ]
       },
-      "pe": 20.1,
-      "pb": 3.0,
-      "mcap_cr": 1178278,
-      "div_yield": 0.76,
+      "pe": 7.4,
+      "pb": 1.1,
+      "mcap_cr": 162977,
+      "div_yield": 2.4,
       "chart": {
         "checks": [
           {
@@ -2772,14 +2317,14 @@
             "name": "Speed",
             "ok": true,
             "text": "Rising at a healthy pace, not overheated",
-            "tech": "RSI 64",
-            "value": 63.6
+            "tech": "RSI 63",
+            "value": 62.7
           },
           {
             "name": "Who's winning",
             "ok": false,
             "tech": "MACD",
-            "text": "Buyers are winning but getting tired"
+            "text": "Sellers are winning and getting stronger"
           },
           {
             "name": "Last move",
@@ -2791,16 +2336,16 @@
           {
             "name": "Room to move",
             "ok": true,
-            "text": "There's room to rise before \u20b91,685.1, where it stopped before (2.4% away)",
+            "text": "There's room to rise before \u20b9219.7, where it stopped before (3.6% away)",
             "tech": "support/resistance"
           }
         ],
         "passed": 4,
         "verdict": "strong",
-        "rsi": 63.6,
+        "rsi": 62.7,
         "pattern": "red candle",
-        "resistance": 1685.1,
-        "support": 1375.2
+        "resistance": 219.72,
+        "support": 180.88
       },
       "alloc_shares": 0,
       "alloc_amount": 0
@@ -2810,51 +2355,51 @@
       "name": "Hindustan Aeronautics Ltd.",
       "index": "Large cap",
       "industry": "Capital Goods",
-      "price": 5410.0,
-      "ma50": 4849.3,
-      "ma200": 4496.22,
-      "high52": 5410.0,
+      "price": 5460.0,
+      "ma50": 4862.74,
+      "ma200": 4503.39,
+      "high52": 5460.0,
       "low52": 3480.15,
       "from_high": 0.0,
-      "ret6m": 27.4,
-      "ret12m": 23.0,
-      "cagr3": 26.9,
-      "cagr5": 55.2,
+      "ret6m": 27.9,
+      "ret12m": 24.2,
+      "cagr3": 27.2,
+      "cagr5": 55.5,
       "dd1y": -24.0,
       "dd5y": -44.5,
-      "volatility": 28.9,
+      "volatility": 28.7,
       "spark": [
         [
           "Nov 25",
-          4758.64
+          4695.59
         ],
         [
           "Nov 25",
-          4396.09
+          4471.51
         ],
         [
           "Dec 25",
-          4462.31
+          4390.85
         ],
         [
           "Dec 25",
-          4258.91
+          4250.1
         ],
         [
           "Dec 25",
-          4217.74
+          4185.08
         ],
         [
           "Dec 25",
-          4362.24
-        ],
-        [
-          "Dec 25",
-          4343.74
+          4376.0
         ],
         [
           "Jan 26",
-          4478.74
+          4352.84
+        ],
+        [
+          "Jan 26",
+          4433.9
         ],
         [
           "Jan 26",
@@ -2862,181 +2407,181 @@
         ],
         [
           "Jan 26",
-          4215.76
+          4308.6
         ],
         [
           "Jan 26",
-          4553.86
+          4572.07
         ],
         [
           "Feb 26",
-          3994.15
+          4025.83
         ],
         [
           "Feb 26",
-          4116.29
+          4169.24
         ],
         [
           "Feb 26",
-          4124.24
+          4161.57
         ],
         [
           "Feb 26",
-          4000.79
+          3905.29
         ],
         [
           "Mar 26",
-          4015.56
+          3981.83
         ],
         [
           "Mar 26",
-          3906.48
+          3905.19
         ],
         [
           "Mar 26",
-          3774.75
-        ],
-        [
-          "Mar 26",
-          3480.15
+          3627.25
         ],
         [
           "Apr 26",
-          3899.6
+          3663.38
         ],
         [
           "Apr 26",
-          4354.58
+          4024.74
         ],
         [
           "Apr 26",
-          4343.7
+          4379.23
         ],
         [
           "Apr 26",
-          4330.03
+          4257.17
         ],
         [
           "May 26",
-          4778.42
+          4550.28
         ],
         [
           "May 26",
-          4377.33
+          4746.68
         ],
         [
           "May 26",
-          4359.57
+          4317.75
+        ],
+        [
+          "May 26",
+          4416.95
         ],
         [
           "Jun 26",
-          4245.5
+          4269.85
         ],
         [
           "Jun 26",
-          4229.43
+          4255.18
         ],
         [
           "Jun 26",
-          4276.04
+          4247.19
         ],
         [
           "Jun 26",
-          4506.07
-        ],
-        [
-          "Jun 26",
-          4372.34
+          4491.1
         ],
         [
           "Jul 26",
-          4391.4
+          4425.43
         ],
         [
           "Jul 26",
-          4433.42
+          4355.87
         ],
         [
           "Jul 26",
-          4572.43
+          4411.56
         ],
         [
           "Jul 26",
-          4590.8
+          4565.55
+        ],
+        [
+          "Jul 26",
+          4582.71
         ],
         [
           "Aug 26",
-          4625.63
+          4635.61
         ],
         [
           "Aug 26",
-          4899.07
+          4984.9
         ],
         [
           "Aug 26",
-          5099.0
+          5017.0
         ],
         [
           "Aug 26",
-          4900.0
+          4865.5
         ],
         [
           "Sep 26",
-          4807.6
-        ],
-        [
-          "Sep 26",
-          5031.1
-        ],
-        [
-          "Sep 26",
-          4695.6
-        ],
-        [
-          "Sep 26",
-          4836.0
-        ],
-        [
-          "Sep 26",
-          4668.0
-        ],
-        [
-          "Oct 26",
-          4647.4
-        ],
-        [
-          "Oct 26",
-          4910.0
-        ],
-        [
-          "Oct 26",
-          4725.0
-        ],
-        [
-          "Oct 26",
-          4853.7
-        ],
-        [
-          "Nov 26",
-          4980.0
-        ],
-        [
-          "Nov 26",
-          4789.0
-        ],
-        [
-          "Nov 26",
           4780.0
         ],
         [
+          "Sep 26",
+          5000.5
+        ],
+        [
+          "Sep 26",
+          4788.0
+        ],
+        [
+          "Sep 26",
+          4774.2
+        ],
+        [
+          "Oct 26",
+          4601.0
+        ],
+        [
+          "Oct 26",
+          4655.6
+        ],
+        [
+          "Oct 26",
+          4989.0
+        ],
+        [
+          "Oct 26",
+          4775.0
+        ],
+        [
+          "Nov 26",
+          4855.0
+        ],
+        [
+          "Nov 26",
+          4999.0
+        ],
+        [
+          "Nov 26",
+          4727.0
+        ],
+        [
+          "Nov 26",
+          4936.0
+        ],
+        [
           "Dec 26",
-          5410.0
+          5460.0
         ]
       ],
-      "score": 2.0,
+      "score": 2.1,
       "health": 94,
       "extended": true,
-      "zone": "Went up too fast recently: wait for a small dip, ideally near \u20b94,849",
+      "zone": "Went up too fast recently: wait for a small dip, ideally near \u20b94,863",
       "fund": {
         "health": 94,
         "grade": "Strong",
@@ -3102,8 +2647,8 @@
             "name": "Speed",
             "ok": false,
             "text": "It has gone up a lot very fast and may fall back a little first",
-            "tech": "RSI 73",
-            "value": 72.7
+            "tech": "RSI 74",
+            "value": 73.9
           },
           {
             "name": "Who's winning",
@@ -3121,304 +2666,304 @@
           {
             "name": "Room to move",
             "ok": true,
-            "text": "It just went above \u20b95,306.0, a level where it kept stopping before. Often a good sign",
+            "text": "It just went above \u20b95,430.5, a level where it kept stopping before. Often a good sign",
             "tech": "support/resistance"
           }
         ],
         "passed": 4,
         "verdict": "strong",
-        "rsi": 72.7,
+        "rsi": 73.9,
         "pattern": "green candle",
-        "resistance": 5306.0,
+        "resistance": 5430.5,
         "support": 4644.1
       },
       "alloc_shares": 0,
       "alloc_amount": 0
     },
     {
-      "symbol": "KOTAKBANK",
-      "name": "Kotak Mahindra Bank Ltd.",
+      "symbol": "ICICIBANK",
+      "name": "ICICI Bank Ltd.",
       "index": "Large cap",
       "industry": "Financial Services",
-      "price": 519.7,
-      "ma50": 454.53,
-      "ma200": 407.56,
-      "high52": 519.7,
-      "low52": 352.79,
-      "from_high": 0.0,
-      "ret6m": 37.9,
-      "ret12m": 24.7,
-      "cagr3": 12.4,
-      "cagr5": 6.3,
-      "dd1y": -20.3,
-      "dd5y": -23.2,
-      "volatility": 22.5,
+      "price": 1650.0,
+      "ma50": 1448.2,
+      "ma200": 1368.04,
+      "high52": 1685.1,
+      "low52": 1195.82,
+      "from_high": -2.1,
+      "ret6m": 35.7,
+      "ret12m": 22.5,
+      "cagr3": 18.7,
+      "cagr5": 17.8,
+      "dd1y": -16.1,
+      "dd5y": -20.7,
+      "volatility": 22.4,
       "spark": [
         [
           "Nov 25",
-          417.9
+          1371.54
         ],
         [
           "Nov 25",
-          413.27
+          1363.51
         ],
         [
           "Dec 25",
-          427.74
+          1379.87
         ],
         [
           "Dec 25",
-          424.81
+          1352.2
         ],
         [
           "Dec 25",
-          435.73
+          1341.09
         ],
         [
           "Dec 25",
-          431.79
-        ],
-        [
-          "Dec 25",
-          439.46
+          1348.43
         ],
         [
           "Jan 26",
-          428.06
+          1326.81
         ],
         [
           "Jan 26",
-          420.27
+          1423.0
         ],
         [
           "Jan 26",
-          420.87
+          1406.54
         ],
         [
           "Jan 26",
-          411.69
+          1334.25
+        ],
+        [
+          "Jan 26",
+          1343.67
         ],
         [
           "Feb 26",
-          408.05
+          1394.34
         ],
         [
           "Feb 26",
-          425.52
+          1402.77
         ],
         [
           "Feb 26",
-          415.68
+          1382.84
         ],
         [
           "Feb 26",
-          423.82
+          1367.37
         ],
         [
           "Mar 26",
-          399.11
+          1267.71
         ],
         [
           "Mar 26",
-          366.22
+          1262.26
         ],
         [
           "Mar 26",
-          366.12
-        ],
-        [
-          "Mar 26",
-          352.79
+          1212.48
         ],
         [
           "Apr 26",
-          379.49
+          1202.56
         ],
         [
           "Apr 26",
-          378.5
+          1270.59
         ],
         [
           "Apr 26",
-          369.76
+          1335.54
         ],
         [
           "Apr 26",
-          382.64
+          1315.11
         ],
         [
           "May 26",
-          380.14
+          1260.18
         ],
         [
           "May 26",
-          386.38
+          1255.81
         ],
         [
           "May 26",
-          383.49
+          1240.64
+        ],
+        [
+          "May 26",
+          1281.0
         ],
         [
           "Jun 26",
-          376.75
+          1216.35
         ],
         [
           "Jun 26",
-          376.45
+          1264.34
         ],
         [
           "Jun 26",
-          405.05
+          1323.15
         ],
         [
           "Jun 26",
-          401.46
-        ],
-        [
-          "Jun 26",
-          391.57
+          1327.11
         ],
         [
           "Jul 26",
-          381.04
+          1368.26
         ],
         [
           "Jul 26",
-          378.0
+          1369.06
         ],
         [
           "Jul 26",
-          385.95
+          1404.36
         ],
         [
           "Jul 26",
-          385.3
+          1428.66
+        ],
+        [
+          "Jul 26",
+          1425.88
         ],
         [
           "Aug 26",
-          398.0
+          1450.1
         ],
         [
           "Aug 26",
-          392.9
+          1431.7
         ],
         [
           "Aug 26",
-          387.65
+          1402.0
         ],
         [
           "Aug 26",
-          401.6
+          1430.0
         ],
         [
           "Sep 26",
-          425.0
+          1426.5
         ],
         [
           "Sep 26",
-          419.25
+          1389.1
         ],
         [
           "Sep 26",
-          415.0
+          1347.6
         ],
         [
           "Sep 26",
-          413.25
-        ],
-        [
-          "Sep 26",
-          417.0
+          1334.5
         ],
         [
           "Oct 26",
-          435.0
+          1310.6
         ],
         [
           "Oct 26",
-          447.95
+          1355.0
         ],
         [
           "Oct 26",
-          430.5
+          1397.0
         ],
         [
           "Oct 26",
-          461.6
+          1403.0
         ],
         [
           "Nov 26",
-          480.0
+          1387.4
         ],
         [
           "Nov 26",
-          494.2
+          1589.0
         ],
         [
           "Nov 26",
-          502.85
+          1598.7
+        ],
+        [
+          "Nov 26",
+          1640.0
         ],
         [
           "Dec 26",
-          519.7
+          1650.0
         ]
       ],
-      "score": 1.75,
+      "score": 1.68,
       "health": 78,
       "extended": true,
-      "zone": "Went up too fast recently: wait for a small dip, ideally near \u20b9455",
+      "zone": "Price jumped 14% above its usual level recently: wait for it to come down near \u20b91,448",
       "fund": {
         "health": 78,
         "grade": "Strong",
         "good": [
           "Earns \u20b92.1 profit a year on every \u20b9100 it lends and holds (good for a bank)",
-          "Share price is 24\u00d7 its yearly profit per share; similar companies are 20\u00d7 (fairly priced)",
-          "Keeps about \u20b929 as profit from every \u20b9100 of sales (good)"
+          "Profit grew about 17% every year for the last 3 years",
+          "Keeps about \u20b928 as profit from every \u20b9100 of sales (good)"
         ],
         "bad": [
-          "Profit grew about 9% every year for the last 3 years"
+          "Share price is 20\u00d7 its yearly profit per share; similar companies are 15\u00d7 (expensive compared with similar companies)"
         ],
         "info": [
-          "The founders/owner family hold 28% of the company"
+          "The founders/owner family hold 4% of the company"
         ],
         "parts": {
           "Profitability": 20,
-          "Growth": 8,
-          "Valuation": 14,
+          "Growth": 14,
+          "Valuation": 8,
           "Margins": 20
         },
-        "pe": 23.6,
-        "sector_pe": 20.1,
-        "pb": 2.6,
-        "roe": 11.8,
+        "pe": 20.1,
+        "sector_pe": 15.2,
+        "pb": 3.0,
+        "roe": 16.5,
         "debt_equity": null,
-        "profit_cagr": 8.9,
-        "revenue_cagr": 14.1,
-        "div_yield": 0.13,
-        "mcap_cr": 506399,
+        "profit_cagr": 16.8,
+        "revenue_cagr": 18.1,
+        "div_yield": 0.76,
+        "mcap_cr": 1178278,
         "profit_history": [
           [
             "2026-03-31",
-            192878925000.0
+            542077028000.0
           ],
           [
             "2025-03-31",
-            221259890000.0
+            510291955000.0
           ],
           [
             "2024-03-31",
-            182132075000.0
+            442563735000.0
           ],
           [
             "2023-03-31",
-            149250096000.0
+            340366408000.0
           ]
         ]
       },
-      "pe": 23.6,
-      "pb": 2.6,
-      "mcap_cr": 506399,
-      "div_yield": 0.13,
+      "pe": 20.1,
+      "pb": 3.0,
+      "mcap_cr": 1178278,
+      "div_yield": 0.76,
       "chart": {
         "checks": [
           {
@@ -3431,35 +2976,35 @@
             "name": "Speed",
             "ok": true,
             "text": "Rising at a healthy pace, not overheated",
-            "tech": "RSI 71",
-            "value": 70.6
+            "tech": "RSI 64",
+            "value": 64.0
           },
           {
             "name": "Who's winning",
-            "ok": true,
+            "ok": false,
             "tech": "MACD",
-            "text": "Buyers are winning and getting stronger"
+            "text": "Buyers are winning but getting tired"
           },
           {
             "name": "Last move",
             "ok": true,
-            "text": "In the last day, the price closed a bit higher",
-            "tech": "candle: green candle",
-            "pattern": "green candle"
+            "text": "In the last day, buyers took over from sellers",
+            "tech": "candle: bullish engulfing",
+            "pattern": "bullish engulfing"
           },
           {
             "name": "Room to move",
-            "ok": false,
-            "text": "It's close to \u20b9521.5, where it stopped before (only 0.3% away), so little room to rise",
+            "ok": true,
+            "text": "There's room to rise before \u20b91,685.1, where it stopped before (2.1% away)",
             "tech": "support/resistance"
           }
         ],
         "passed": 4,
         "verdict": "strong",
-        "rsi": 70.6,
-        "pattern": "green candle",
-        "resistance": 521.5,
-        "support": 455.4
+        "rsi": 64.0,
+        "pattern": "bullish engulfing",
+        "resistance": 1685.1,
+        "support": 1375.2
       },
       "alloc_shares": 0,
       "alloc_amount": 0
@@ -3469,51 +3014,51 @@
       "name": "Apollo Hospitals Enterprise Ltd.",
       "index": "Large cap",
       "industry": "Healthcare",
-      "price": 9110.0,
-      "ma50": 8436.07,
-      "ma200": 8263.54,
+      "price": 9108.0,
+      "ma50": 8442.86,
+      "ma200": 8273.4,
       "high52": 9300.0,
       "low52": 6776.6,
-      "from_high": -2.0,
-      "ret6m": 12.5,
-      "ret12m": 24.2,
+      "from_high": -2.1,
+      "ret6m": 12.7,
+      "ret12m": 24.6,
       "cagr3": 18.2,
-      "cagr5": 11.6,
+      "cagr5": 12.0,
       "dd1y": -16.2,
       "dd5y": -37.0,
-      "volatility": 22.0,
+      "volatility": 21.9,
       "spark": [
         [
           "Nov 25",
-          7367.13
+          7440.45
         ],
         [
           "Nov 25",
-          7312.27
+          7374.61
         ],
         [
           "Dec 25",
-          7223.99
+          7166.13
         ],
         [
           "Dec 25",
-          7073.36
+          7001.04
         ],
         [
           "Dec 25",
-          7033.96
+          6904.29
         ],
         [
           "Dec 25",
-          7055.91
-        ],
-        [
-          "Dec 25",
-          7024.98
+          7154.16
         ],
         [
           "Jan 26",
-          7428.98
+          7093.81
+        ],
+        [
+          "Jan 26",
+          7346.18
         ],
         [
           "Jan 26",
@@ -3521,181 +3066,181 @@
         ],
         [
           "Jan 26",
-          6809.52
+          6780.1
         ],
         [
           "Jan 26",
-          6784.09
+          6943.19
         ],
         [
           "Feb 26",
-          7104.29
+          7134.71
         ],
         [
           "Feb 26",
-          7520.25
+          7523.74
         ],
         [
           "Feb 26",
-          7583.67
+          7606.65
         ],
         [
           "Feb 26",
-          7765.96
+          7812.41
         ],
         [
           "Mar 26",
-          7715.52
+          7769.95
         ],
         [
           "Mar 26",
-          7541.22
+          7481.29
         ],
         [
           "Mar 26",
-          7355.94
-        ],
-        [
-          "Mar 26",
-          7410.37
+          7136.69
         ],
         [
           "Apr 26",
-          7392.89
+          7297.01
         ],
         [
           "Apr 26",
-          7544.22
+          7472.8
         ],
         [
           "Apr 26",
-          7771.95
+          7690.05
         ],
         [
           "Apr 26",
-          7627.62
+          7723.51
         ],
         [
           "May 26",
-          8087.58
+          7728.5
         ],
         [
           "May 26",
-          8073.1
+          8072.6
         ],
         [
           "May 26",
-          8352.78
+          8011.17
+        ],
+        [
+          "May 26",
+          8394.23
         ],
         [
           "Jun 26",
-          8099.07
+          8080.09
         ],
         [
           "Jun 26",
-          8348.78
+          8514.09
         ],
         [
           "Jun 26",
-          8458.65
+          8380.74
         ],
         [
           "Jun 26",
-          8459.15
-        ],
-        [
-          "Jun 26",
-          8671.91
+          8477.63
         ],
         [
           "Jul 26",
-          8826.72
+          8608.48
         ],
         [
           "Jul 26",
-          8890.15
+          8743.32
         ],
         [
           "Jul 26",
-          8916.12
+          8923.61
         ],
         [
           "Jul 26",
-          8892.65
+          8927.61
+        ],
+        [
+          "Jul 26",
+          8924.61
         ],
         [
           "Aug 26",
-          9039.48
+          8899.64
         ],
         [
           "Aug 26",
-          8740.33
+          8587.0
         ],
         [
           "Aug 26",
-          8817.0
+          8750.0
         ],
         [
           "Aug 26",
-          8889.0
+          8766.5
         ],
         [
           "Sep 26",
-          8755.0
+          8719.0
         ],
         [
           "Sep 26",
-          8837.5
+          8967.0
         ],
         [
           "Sep 26",
-          8696.5
+          8768.5
         ],
         [
           "Sep 26",
-          9069.0
-        ],
-        [
-          "Sep 26",
-          8165.5
+          8888.5
         ],
         [
           "Oct 26",
-          7666.0
+          8133.5
         ],
         [
           "Oct 26",
-          7889.5
+          8027.5
         ],
         [
           "Oct 26",
-          7730.0
+          7890.0
         ],
         [
           "Oct 26",
-          8448.0
+          7844.0
         ],
         [
           "Nov 26",
-          8446.0
+          8459.0
         ],
         [
           "Nov 26",
-          8771.0
+          8549.5
         ],
         [
           "Nov 26",
-          9257.0
+          8712.5
+        ],
+        [
+          "Nov 26",
+          9300.0
         ],
         [
           "Dec 26",
-          9110.0
+          9108.0
         ]
       ],
-      "score": 1.53,
+      "score": 1.59,
       "health": 88,
       "extended": false,
-      "zone": "Price is close to its usual level (\u20b98,436): a reasonable time to buy",
+      "zone": "Price is close to its usual level (\u20b98,443): a reasonable time to buy",
       "fund": {
         "health": 88,
         "grade": "Strong",
@@ -3762,7 +3307,7 @@
             "ok": true,
             "text": "Rising at a healthy pace, not overheated",
             "tech": "RSI 64",
-            "value": 63.9
+            "value": 63.8
           },
           {
             "name": "Who's winning",
@@ -3786,64 +3331,64 @@
         ],
         "passed": 4,
         "verdict": "strong",
-        "rsi": 63.9,
+        "rsi": 63.8,
         "pattern": "red candle",
         "resistance": 9410.0,
-        "support": 8176.0
+        "support": 8252.0
       },
       "alloc_shares": 2,
-      "alloc_amount": 18220
+      "alloc_amount": 18216
     },
     {
       "symbol": "TORNTPHARM",
       "name": "Torrent Pharmaceuticals Ltd.",
       "index": "Large cap",
       "industry": "Healthcare",
-      "price": 5070.0,
-      "ma50": 4744.48,
-      "ma200": 4585.72,
+      "price": 5075.0,
+      "ma50": 4748.48,
+      "ma200": 4591.57,
       "high52": 5176.6,
-      "low52": 3685.75,
-      "from_high": -2.1,
-      "ret6m": 16.5,
-      "ret12m": 37.6,
+      "low52": 3687.93,
+      "from_high": -2.0,
+      "ret6m": 17.5,
+      "ret12m": 36.7,
       "cagr3": 36.5,
-      "cagr5": 28.0,
+      "cagr5": 28.2,
       "dd1y": -11.7,
       "dd5y": -22.9,
       "volatility": 22.0,
       "spark": [
         [
           "Nov 25",
-          3757.52
+          3698.64
         ],
         [
           "Nov 25",
-          3712.32
+          3722.82
         ],
         [
           "Dec 25",
-          3695.27
+          3688.23
         ],
         [
           "Dec 25",
-          3730.85
+          3761.09
         ],
         [
           "Dec 25",
-          3732.04
+          3737.69
         ],
         [
           "Dec 25",
-          3786.56
-        ],
-        [
-          "Dec 25",
-          3816.2
+          3800.64
         ],
         [
           "Jan 26",
-          4056.27
+          3814.61
+        ],
+        [
+          "Jan 26",
+          3991.05
         ],
         [
           "Jan 26",
@@ -3851,181 +3396,181 @@
         ],
         [
           "Jan 26",
-          3946.84
+          3985.2
         ],
         [
           "Jan 26",
-          3895.59
+          3926.02
         ],
         [
           "Feb 26",
-          3941.49
+          3904.42
         ],
         [
           "Feb 26",
-          4041.4
+          4042.2
         ],
         [
           "Feb 26",
-          4218.02
+          4233.29
         ],
         [
           "Feb 26",
-          4391.07
+          4324.71
         ],
         [
           "Mar 26",
-          4309.24
+          4365.03
         ],
         [
           "Mar 26",
-          4381.29
+          4258.14
         ],
         [
           "Mar 26",
-          4261.73
-        ],
-        [
-          "Mar 26",
-          4211.83
+          4205.54
         ],
         [
           "Apr 26",
-          4021.21
+          4103.15
         ],
         [
           "Apr 26",
-          4147.66
+          4086.38
         ],
         [
           "Apr 26",
-          4138.98
+          4171.21
         ],
         [
           "Apr 26",
-          4176.8
+          4109.03
         ],
         [
           "May 26",
-          4372.11
+          4243.37
         ],
         [
           "May 26",
-          4396.96
+          4508.14
         ],
         [
           "May 26",
-          4477.3
+          4384.99
+        ],
+        [
+          "May 26",
+          4563.53
         ],
         [
           "Jun 26",
-          4350.4
+          4317.9
         ],
         [
           "Jun 26",
-          4410.4
+          4472.9
         ],
         [
           "Jun 26",
-          4504.0
+          4466.7
         ],
         [
           "Jun 26",
-          4457.0
-        ],
-        [
-          "Jun 26",
-          4620.1
+          4514.1
         ],
         [
           "Jul 26",
-          4856.7
+          4640.8
         ],
         [
           "Jul 26",
-          4973.5
+          4866.4
         ],
         [
           "Jul 26",
-          5040.7
+          5017.8
         ],
         [
           "Jul 26",
-          4898.3
+          5033.4
+        ],
+        [
+          "Jul 26",
+          4878.5
         ],
         [
           "Aug 26",
-          5030.0
+          5000.0
         ],
         [
           "Aug 26",
-          4886.0
+          4893.0
         ],
         [
           "Aug 26",
-          4971.0
+          5013.0
         ],
         [
           "Aug 26",
-          4932.0
+          4890.0
         ],
         [
           "Sep 26",
-          4965.5
+          5012.0
         ],
         [
           "Sep 26",
-          4960.0
+          4930.0
         ],
         [
           "Sep 26",
-          4812.5
+          4875.0
         ],
         [
           "Sep 26",
-          4985.0
-        ],
-        [
-          "Sep 26",
-          4800.0
+          4928.5
         ],
         [
           "Oct 26",
-          4617.1
+          4767.3
         ],
         [
           "Oct 26",
-          4584.1
+          4656.9
         ],
         [
           "Oct 26",
-          4524.4
+          4558.9
         ],
         [
           "Oct 26",
-          4613.4
+          4550.0
         ],
         [
           "Nov 26",
-          4750.0
+          4595.0
         ],
         [
           "Nov 26",
-          4691.2
+          4780.0
         ],
         [
           "Nov 26",
-          4763.7
+          4668.8
+        ],
+        [
+          "Nov 26",
+          4895.5
         ],
         [
           "Dec 26",
-          5070.0
+          5075.0
         ]
       ],
-      "score": 1.51,
+      "score": 1.56,
       "health": 82,
       "extended": false,
-      "zone": "Price is close to its usual level (\u20b94,744): a reasonable time to buy",
+      "zone": "Price is close to its usual level (\u20b94,748): a reasonable time to buy",
       "fund": {
         "health": 82,
         "grade": "Strong",
@@ -4092,7 +3637,336 @@
             "ok": true,
             "text": "Rising at a healthy pace, not overheated",
             "tech": "RSI 67",
-            "value": 66.8
+            "value": 67.0
+          },
+          {
+            "name": "Who's winning",
+            "ok": false,
+            "tech": "MACD",
+            "text": "Buyers are winning but getting tired"
+          },
+          {
+            "name": "Last move",
+            "ok": false,
+            "text": "In the last day, buyers and sellers were evenly matched, no clear winner",
+            "tech": "candle: doji",
+            "pattern": "doji (indecision)"
+          },
+          {
+            "name": "Room to move",
+            "ok": true,
+            "text": "There's room to rise before \u20b95,176.6, where it stopped before (2.0% away)",
+            "tech": "support/resistance"
+          }
+        ],
+        "passed": 3,
+        "verdict": "ok",
+        "rsi": 67.0,
+        "pattern": "doji (indecision)",
+        "resistance": 5176.6,
+        "support": 4553.0
+      },
+      "alloc_shares": 3,
+      "alloc_amount": 15225
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "name": "Kotak Mahindra Bank Ltd.",
+      "index": "Large cap",
+      "industry": "Financial Services",
+      "price": 519.35,
+      "ma50": 456.59,
+      "ma200": 408.05,
+      "high52": 519.7,
+      "low52": 352.79,
+      "from_high": -0.1,
+      "ret6m": 37.3,
+      "ret12m": 25.7,
+      "cagr3": 12.3,
+      "cagr5": 6.4,
+      "dd1y": -20.3,
+      "dd5y": -23.2,
+      "volatility": 22.5,
+      "spark": [
+        [
+          "Nov 25",
+          420.45
+        ],
+        [
+          "Nov 25",
+          420.03
+        ],
+        [
+          "Dec 25",
+          428.48
+        ],
+        [
+          "Dec 25",
+          425.17
+        ],
+        [
+          "Dec 25",
+          433.89
+        ],
+        [
+          "Dec 25",
+          431.99
+        ],
+        [
+          "Jan 26",
+          442.8
+        ],
+        [
+          "Jan 26",
+          425.86
+        ],
+        [
+          "Jan 26",
+          420.27
+        ],
+        [
+          "Jan 26",
+          425.27
+        ],
+        [
+          "Jan 26",
+          407.3
+        ],
+        [
+          "Feb 26",
+          421.62
+        ],
+        [
+          "Feb 26",
+          419.93
+        ],
+        [
+          "Feb 26",
+          420.62
+        ],
+        [
+          "Feb 26",
+          414.48
+        ],
+        [
+          "Mar 26",
+          385.68
+        ],
+        [
+          "Mar 26",
+          369.21
+        ],
+        [
+          "Mar 26",
+          355.94
+        ],
+        [
+          "Apr 26",
+          355.44
+        ],
+        [
+          "Apr 26",
+          371.26
+        ],
+        [
+          "Apr 26",
+          382.94
+        ],
+        [
+          "Apr 26",
+          370.21
+        ],
+        [
+          "May 26",
+          371.01
+        ],
+        [
+          "May 26",
+          380.39
+        ],
+        [
+          "May 26",
+          391.12
+        ],
+        [
+          "May 26",
+          392.17
+        ],
+        [
+          "Jun 26",
+          378.4
+        ],
+        [
+          "Jun 26",
+          381.04
+        ],
+        [
+          "Jun 26",
+          407.15
+        ],
+        [
+          "Jun 26",
+          400.96
+        ],
+        [
+          "Jul 26",
+          399.76
+        ],
+        [
+          "Jul 26",
+          369.46
+        ],
+        [
+          "Jul 26",
+          377.75
+        ],
+        [
+          "Jul 26",
+          381.15
+        ],
+        [
+          "Jul 26",
+          390.2
+        ],
+        [
+          "Aug 26",
+          400.0
+        ],
+        [
+          "Aug 26",
+          390.5
+        ],
+        [
+          "Aug 26",
+          390.25
+        ],
+        [
+          "Aug 26",
+          416.7
+        ],
+        [
+          "Sep 26",
+          423.5
+        ],
+        [
+          "Sep 26",
+          414.0
+        ],
+        [
+          "Sep 26",
+          416.5
+        ],
+        [
+          "Sep 26",
+          405.0
+        ],
+        [
+          "Oct 26",
+          418.35
+        ],
+        [
+          "Oct 26",
+          441.0
+        ],
+        [
+          "Oct 26",
+          447.4
+        ],
+        [
+          "Oct 26",
+          440.75
+        ],
+        [
+          "Nov 26",
+          458.35
+        ],
+        [
+          "Nov 26",
+          479.5
+        ],
+        [
+          "Nov 26",
+          497.25
+        ],
+        [
+          "Nov 26",
+          509.0
+        ],
+        [
+          "Dec 26",
+          519.35
+        ]
+      ],
+      "score": 1.25,
+      "health": 70,
+      "extended": true,
+      "zone": "Went up too fast recently: wait for a small dip, ideally near \u20b9457",
+      "fund": {
+        "health": 70,
+        "grade": "Strong",
+        "good": [
+          "Earns \u20b92.1 profit a year on every \u20b9100 it lends and holds (good for a bank)",
+          "Keeps about \u20b929 as profit from every \u20b9100 of sales (good)"
+        ],
+        "bad": [
+          "Profit grew about 9% every year for the last 3 years",
+          "Share price is 24\u00d7 its yearly profit per share; similar companies are 15\u00d7 (expensive compared with similar companies)"
+        ],
+        "info": [
+          "The founders/owner family hold 28% of the company"
+        ],
+        "parts": {
+          "Profitability": 20,
+          "Growth": 8,
+          "Valuation": 8,
+          "Margins": 20
+        },
+        "pe": 23.6,
+        "sector_pe": 15.2,
+        "pb": 2.6,
+        "roe": 11.8,
+        "debt_equity": null,
+        "profit_cagr": 8.9,
+        "revenue_cagr": 14.1,
+        "div_yield": 0.13,
+        "mcap_cr": 506399,
+        "profit_history": [
+          [
+            "2026-03-31",
+            192878925000.0
+          ],
+          [
+            "2025-03-31",
+            221259890000.0
+          ],
+          [
+            "2024-03-31",
+            182132075000.0
+          ],
+          [
+            "2023-03-31",
+            149250096000.0
+          ]
+        ]
+      },
+      "pe": 23.6,
+      "pb": 2.6,
+      "mcap_cr": 506399,
+      "div_yield": 0.13,
+      "chart": {
+        "checks": [
+          {
+            "name": "Direction",
+            "ok": true,
+            "tech": "trend",
+            "text": "Overall the price is moving up, the same way as this idea"
+          },
+          {
+            "name": "Speed",
+            "ok": true,
+            "text": "Rising at a healthy pace, not overheated",
+            "tech": "RSI 70",
+            "value": 70.3
           },
           {
             "name": "Who's winning",
@@ -4103,41 +3977,41 @@
           {
             "name": "Last move",
             "ok": true,
-            "text": "In the last day, the price closed a bit lower",
-            "tech": "candle: red candle",
-            "pattern": "red candle"
+            "text": "In the last day, the price closed a bit higher",
+            "tech": "candle: green candle",
+            "pattern": "green candle"
           },
           {
             "name": "Room to move",
             "ok": true,
-            "text": "There's room to rise before \u20b95,176.6, where it stopped before (2.1% away)",
+            "text": "There's room to rise before \u20b9525.2, where it stopped before (1.1% away)",
             "tech": "support/resistance"
           }
         ],
         "passed": 4,
         "verdict": "strong",
-        "rsi": 66.8,
-        "pattern": "red candle",
-        "resistance": 5176.6,
-        "support": 4532.0
+        "rsi": 70.3,
+        "pattern": "green candle",
+        "resistance": 525.2,
+        "support": 455.4
       },
-      "alloc_shares": 3,
-      "alloc_amount": 15210
+      "alloc_shares": 0,
+      "alloc_amount": 0
     },
     {
       "symbol": "CUPID",
       "name": "Cupid Ltd.",
       "index": "Mid/Small cap",
       "industry": "Fast Moving Consumer Goods",
-      "price": 431.55,
-      "ma50": 334.58,
-      "ma200": 205.55,
+      "price": 431.15,
+      "ma50": 337.62,
+      "ma200": 207.28,
       "high52": 431.55,
       "low52": 63.99,
-      "from_high": 0.0,
-      "ret6m": 234.3,
-      "ret12m": 539.9,
-      "cagr3": 259.8,
+      "from_high": -0.1,
+      "ret6m": 235.9,
+      "ret12m": 540.7,
+      "cagr3": 259.7,
       "cagr5": 190.8,
       "dd1y": -28.3,
       "dd5y": -57.9,
@@ -4145,35 +4019,35 @@
       "spark": [
         [
           "Nov 25",
-          62.73
+          66.23
         ],
         [
           "Nov 25",
-          67.3
+          63.99
         ],
         [
           "Dec 25",
-          70.61
+          73.7
         ],
         [
           "Dec 25",
-          78.31
+          77.92
         ],
         [
           "Dec 25",
-          84.23
+          85.83
         ],
         [
           "Dec 25",
-          93.8
-        ],
-        [
-          "Dec 25",
-          103.62
+          94.48
         ],
         [
           "Jan 26",
-          86.76
+          104.98
+        ],
+        [
+          "Jan 26",
+          79.83
         ],
         [
           "Jan 26",
@@ -4181,181 +4055,181 @@
         ],
         [
           "Jan 26",
-          75.32
+          82.04
         ],
         [
           "Jan 26",
-          78.04
+          80.2
         ],
         [
           "Feb 26",
-          84.01
+          84.57
         ],
         [
           "Feb 26",
-          85.85
+          84.2
         ],
         [
           "Feb 26",
-          82.84
+          85.07
         ],
         [
           "Feb 26",
-          82.76
+          81.32
         ],
         [
           "Mar 26",
-          80.44
+          91.6
         ],
         [
           "Mar 26",
-          76.25
+          78.75
         ],
         [
           "Mar 26",
-          79.6
-        ],
-        [
-          "Mar 26",
-          83.1
+          80.1
         ],
         [
           "Apr 26",
-          91.84
+          86.84
         ],
         [
           "Apr 26",
-          95.58
+          92.52
         ],
         [
           "Apr 26",
-          113.13
+          103.16
         ],
         [
           "Apr 26",
-          119.58
+          113.09
         ],
         [
           "May 26",
-          133.56
+          126.72
         ],
         [
           "May 26",
-          120.36
+          130.96
         ],
         [
           "May 26",
-          120.31
+          120.84
+        ],
+        [
+          "May 26",
+          124.69
         ],
         [
           "Jun 26",
-          129.09
+          128.35
         ],
         [
           "Jun 26",
-          140.37
+          145.86
         ],
         [
           "Jun 26",
-          164.83
+          164.89
         ],
         [
           "Jun 26",
-          179.79
-        ],
-        [
-          "Jun 26",
-          189.93
+          181.99
         ],
         [
           "Jul 26",
-          221.11
+          193.38
         ],
         [
           "Jul 26",
-          216.77
+          196.98
         ],
         [
           "Jul 26",
-          211.25
+          219.66
         ],
         [
           "Jul 26",
-          231.83
+          206.9
+        ],
+        [
+          "Jul 26",
+          233.77
         ],
         [
           "Aug 26",
-          237.99
+          252.11
         ],
         [
           "Aug 26",
-          276.65
+          289.87
         ],
         [
           "Aug 26",
-          284.03
+          284.56
         ],
         [
           "Aug 26",
-          281.76
+          283.99
         ],
         [
           "Sep 26",
-          275.05
+          280.7
         ],
         [
           "Sep 26",
-          274.8
+          279.7
         ],
         [
           "Sep 26",
-          280.0
+          279.15
         ],
         [
           "Sep 26",
-          273.85
-        ],
-        [
-          "Sep 26",
-          311.65
+          266.3
         ],
         [
           "Oct 26",
-          356.65
+          312.5
         ],
         [
           "Oct 26",
-          352.5
+          366.1
         ],
         [
           "Oct 26",
-          306.45
+          353.7
         ],
         [
           "Oct 26",
-          324.55
+          314.05
         ],
         [
           "Nov 26",
-          338.9
+          340.5
         ],
         [
           "Nov 26",
-          361.9
+          342.85
         ],
         [
           "Nov 26",
-          362.15
+          365.85
+        ],
+        [
+          "Nov 26",
+          366.35
         ],
         [
           "Dec 26",
-          431.55
+          431.15
         ]
       ],
-      "score": 16.67,
+      "score": 16.66,
       "health": 94,
       "extended": true,
-      "zone": "Went up too fast recently: wait for a small dip, ideally near \u20b9335",
+      "zone": "Went up too fast recently: wait for a small dip, ideally near \u20b9338",
       "fund": {
         "health": 94,
         "grade": "Strong",
@@ -4421,8 +4295,8 @@
             "name": "Speed",
             "ok": false,
             "text": "It has gone up a lot very fast and may fall back a little first",
-            "tech": "RSI 79",
-            "value": 78.6
+            "tech": "RSI 78",
+            "value": 78.4
           },
           {
             "name": "Who's winning",
@@ -4433,669 +4307,23 @@
           {
             "name": "Last move",
             "ok": true,
-            "text": "In the last day, the price closed a bit higher",
-            "tech": "candle: green candle",
-            "pattern": "green candle"
+            "text": "In the last day, the price closed a bit lower",
+            "tech": "candle: red candle",
+            "pattern": "red candle"
           },
           {
             "name": "Room to move",
-            "ok": true,
-            "text": "It just went above \u20b9422.0, a level where it kept stopping before. Often a good sign",
+            "ok": false,
+            "text": "It's close to \u20b9432.0, where it stopped before (only 0.2% away), so little room to rise",
             "tech": "support/resistance"
           }
         ],
-        "passed": 4,
-        "verdict": "strong",
-        "rsi": 78.6,
-        "pattern": "green candle",
-        "resistance": 422.0,
+        "passed": 3,
+        "verdict": "ok",
+        "rsi": 78.4,
+        "pattern": "red candle",
+        "resistance": 432.0,
         "support": 320.6
-      },
-      "alloc_shares": 0,
-      "alloc_amount": 0
-    },
-    {
-      "symbol": "SANSERA",
-      "name": "Sansera Engineering Ltd.",
-      "index": "Mid/Small cap",
-      "industry": "Automobile and Auto Components",
-      "price": 4966.2,
-      "ma50": 4400.79,
-      "ma200": 3261.51,
-      "high52": 4966.2,
-      "low52": 1626.06,
-      "from_high": 0.0,
-      "ret6m": 77.1,
-      "ret12m": 205.4,
-      "cagr3": 75.5,
-      "cagr5": 45.7,
-      "dd1y": -17.0,
-      "dd5y": -40.2,
-      "volatility": 44.4,
-      "spark": [
-        [
-          "Nov 25",
-          1545.34
-        ],
-        [
-          "Nov 25",
-          1658.93
-        ],
-        [
-          "Dec 25",
-          1721.46
-        ],
-        [
-          "Dec 25",
-          1679.81
-        ],
-        [
-          "Dec 25",
-          1703.98
-        ],
-        [
-          "Dec 25",
-          1725.76
-        ],
-        [
-          "Dec 25",
-          1675.31
-        ],
-        [
-          "Jan 26",
-          1943.24
-        ],
-        [
-          "Jan 26",
-          1776.41
-        ],
-        [
-          "Jan 26",
-          1717.17
-        ],
-        [
-          "Jan 26",
-          1693.69
-        ],
-        [
-          "Feb 26",
-          1893.69
-        ],
-        [
-          "Feb 26",
-          2227.15
-        ],
-        [
-          "Feb 26",
-          2250.33
-        ],
-        [
-          "Feb 26",
-          2286.69
-        ],
-        [
-          "Mar 26",
-          2195.49
-        ],
-        [
-          "Mar 26",
-          1951.43
-        ],
-        [
-          "Mar 26",
-          2175.71
-        ],
-        [
-          "Mar 26",
-          2072.41
-        ],
-        [
-          "Apr 26",
-          2245.84
-        ],
-        [
-          "Apr 26",
-          2394.59
-        ],
-        [
-          "Apr 26",
-          2522.96
-        ],
-        [
-          "Apr 26",
-          2511.07
-        ],
-        [
-          "May 26",
-          2517.26
-        ],
-        [
-          "May 26",
-          2382.6
-        ],
-        [
-          "May 26",
-          2850.93
-        ],
-        [
-          "Jun 26",
-          2803.47
-        ],
-        [
-          "Jun 26",
-          2902.97
-        ],
-        [
-          "Jun 26",
-          2937.14
-        ],
-        [
-          "Jun 26",
-          2988.39
-        ],
-        [
-          "Jun 26",
-          3192.98
-        ],
-        [
-          "Jul 26",
-          3148.33
-        ],
-        [
-          "Jul 26",
-          3235.34
-        ],
-        [
-          "Jul 26",
-          3291.38
-        ],
-        [
-          "Jul 26",
-          3174.0
-        ],
-        [
-          "Aug 26",
-          3505.17
-        ],
-        [
-          "Aug 26",
-          3681.39
-        ],
-        [
-          "Aug 26",
-          3999.17
-        ],
-        [
-          "Aug 26",
-          3786.68
-        ],
-        [
-          "Sep 26",
-          3899.07
-        ],
-        [
-          "Sep 26",
-          4029.54
-        ],
-        [
-          "Sep 26",
-          3967.2
-        ],
-        [
-          "Sep 26",
-          4621.4
-        ],
-        [
-          "Sep 26",
-          4537.5
-        ],
-        [
-          "Oct 26",
-          4129.4
-        ],
-        [
-          "Oct 26",
-          4054.5
-        ],
-        [
-          "Oct 26",
-          3978.0
-        ],
-        [
-          "Oct 26",
-          4111.6
-        ],
-        [
-          "Nov 26",
-          4322.7
-        ],
-        [
-          "Nov 26",
-          4763.6
-        ],
-        [
-          "Nov 26",
-          4619.3
-        ],
-        [
-          "Dec 26",
-          4966.2
-        ]
-      ],
-      "score": 4.94,
-      "health": 78,
-      "extended": true,
-      "zone": "Price jumped 13% above its usual level recently: wait for it to come down near \u20b94,401",
-      "fund": {
-        "health": 78,
-        "grade": "Strong",
-        "good": [
-          "Profit grew about 30% every year for the last 3 years",
-          "Has borrowed \u20b919 for every \u20b9100 of its own money (low, safe)",
-          "Keeps about \u20b913 as profit from every \u20b9100 of sales (good)"
-        ],
-        "bad": [
-          "Share price is 76\u00d7 its yearly profit per share; similar companies are 57\u00d7 (expensive compared with similar companies)"
-        ],
-        "info": [
-          "The founders/owner family hold 29% of the company"
-        ],
-        "parts": {
-          "Growth": 20,
-          "Debt": 20,
-          "Valuation": 8,
-          "Margins": 14
-        },
-        "pe": 76.5,
-        "sector_pe": 57.2,
-        "pb": 9.5,
-        "roe": null,
-        "debt_equity": 0.19,
-        "profit_cagr": 30.4,
-        "revenue_cagr": 14.8,
-        "div_yield": 0.09,
-        "mcap_cr": 29389,
-        "profit_history": [
-          [
-            "2026-03-31",
-            3240880000.0
-          ],
-          [
-            "2025-03-31",
-            2151640000.0
-          ],
-          [
-            "2024-03-31",
-            1857550000.0
-          ],
-          [
-            "2023-03-31",
-            1461950000.0
-          ]
-        ]
-      },
-      "pe": 76.5,
-      "pb": 9.5,
-      "mcap_cr": 29389,
-      "div_yield": 0.09,
-      "chart": {
-        "checks": [
-          {
-            "name": "Direction",
-            "ok": true,
-            "tech": "trend",
-            "text": "Overall the price is moving up, the same way as this idea"
-          },
-          {
-            "name": "Speed",
-            "ok": true,
-            "text": "Rising at a healthy pace, not overheated",
-            "tech": "RSI 66",
-            "value": 65.9
-          },
-          {
-            "name": "Who's winning",
-            "ok": true,
-            "tech": "MACD",
-            "text": "Buyers are winning and getting stronger"
-          },
-          {
-            "name": "Last move",
-            "ok": true,
-            "text": "In the last day, the price closed a bit higher",
-            "tech": "candle: green candle",
-            "pattern": "green candle"
-          },
-          {
-            "name": "Room to move",
-            "ok": false,
-            "text": "It's close to \u20b95,004.9, where it stopped before (only 0.8% away), so little room to rise",
-            "tech": "support/resistance"
-          }
-        ],
-        "passed": 4,
-        "verdict": "strong",
-        "rsi": 65.9,
-        "pattern": "green candle",
-        "resistance": 5004.9,
-        "support": 4006.0
-      },
-      "alloc_shares": 4,
-      "alloc_amount": 19865
-    },
-    {
-      "symbol": "RUBICON",
-      "name": "Rubicon Research Ltd.",
-      "index": "Mid/Small cap",
-      "industry": "Healthcare",
-      "price": 1948.7,
-      "ma50": 1643.05,
-      "ma200": 1306.65,
-      "high52": 1948.7,
-      "low52": 614.6,
-      "from_high": 0.0,
-      "ret6m": 66.6,
-      "ret12m": 187.7,
-      "cagr3": null,
-      "cagr5": null,
-      "dd1y": -23.4,
-      "dd5y": -23.4,
-      "volatility": 44.6,
-      "spark": [
-        [
-          "Nov 25",
-          741.37
-        ],
-        [
-          "Nov 25",
-          655.11
-        ],
-        [
-          "Dec 25",
-          639.57
-        ],
-        [
-          "Dec 25",
-          614.6
-        ],
-        [
-          "Dec 25",
-          635.88
-        ],
-        [
-          "Dec 25",
-          686.73
-        ],
-        [
-          "Dec 25",
-          662.05
-        ],
-        [
-          "Jan 26",
-          663.85
-        ],
-        [
-          "Jan 26",
-          676.44
-        ],
-        [
-          "Jan 26",
-          658.76
-        ],
-        [
-          "Jan 26",
-          676.84
-        ],
-        [
-          "Feb 26",
-          789.43
-        ],
-        [
-          "Feb 26",
-          771.49
-        ],
-        [
-          "Feb 26",
-          791.62
-        ],
-        [
-          "Feb 26",
-          786.88
-        ],
-        [
-          "Mar 26",
-          765.1
-        ],
-        [
-          "Mar 26",
-          768.05
-        ],
-        [
-          "Mar 26",
-          782.18
-        ],
-        [
-          "Mar 26",
-          772.04
-        ],
-        [
-          "Apr 26",
-          797.72
-        ],
-        [
-          "Apr 26",
-          869.75
-        ],
-        [
-          "Apr 26",
-          926.59
-        ],
-        [
-          "Apr 26",
-          969.0
-        ],
-        [
-          "May 26",
-          954.86
-        ],
-        [
-          "May 26",
-          960.01
-        ],
-        [
-          "May 26",
-          948.82
-        ],
-        [
-          "Jun 26",
-          1169.95
-        ],
-        [
-          "Jun 26",
-          1180.24
-        ],
-        [
-          "Jun 26",
-          1343.08
-        ],
-        [
-          "Jun 26",
-          1375.25
-        ],
-        [
-          "Jun 26",
-          1401.53
-        ],
-        [
-          "Jul 26",
-          1378.25
-        ],
-        [
-          "Jul 26",
-          1489.84
-        ],
-        [
-          "Jul 26",
-          1515.42
-        ],
-        [
-          "Jul 26",
-          1534.1
-        ],
-        [
-          "Aug 26",
-          1514.92
-        ],
-        [
-          "Aug 26",
-          1655.1
-        ],
-        [
-          "Aug 26",
-          1804.1
-        ],
-        [
-          "Aug 26",
-          1708.8
-        ],
-        [
-          "Sep 26",
-          1822.2
-        ],
-        [
-          "Sep 26",
-          1860.6
-        ],
-        [
-          "Sep 26",
-          1766.7
-        ],
-        [
-          "Sep 26",
-          1674.8
-        ],
-        [
-          "Sep 26",
-          1619.4
-        ],
-        [
-          "Oct 26",
-          1535.4
-        ],
-        [
-          "Oct 26",
-          1477.1
-        ],
-        [
-          "Oct 26",
-          1424.4
-        ],
-        [
-          "Oct 26",
-          1610.5
-        ],
-        [
-          "Nov 26",
-          1659.3
-        ],
-        [
-          "Nov 26",
-          1672.6
-        ],
-        [
-          "Nov 26",
-          1675.7
-        ],
-        [
-          "Dec 26",
-          1948.7
-        ]
-      ],
-      "score": 4.7,
-      "health": 85,
-      "extended": true,
-      "zone": "Went up too fast recently: wait for a small dip, ideally near \u20b91,643",
-      "fund": {
-        "health": 85,
-        "grade": "Strong",
-        "good": [
-          "Makes \u20b931 profit a year for every \u20b9100 of the owners' money (very good)",
-          "Has borrowed \u20b935 for every \u20b9100 of its own money (manageable)",
-          "Share price is 86\u00d7 its yearly profit per share; similar companies are 86\u00d7 (fairly priced)",
-          "Keeps about \u20b921 as profit from every \u20b9100 of sales (good)"
-        ],
-        "bad": [],
-        "info": [
-          "The founders/owner family hold 69% of the company"
-        ],
-        "parts": {
-          "Profitability": 20,
-          "Growth": null,
-          "Debt": 14,
-          "Valuation": 14,
-          "Margins": 20
-        },
-        "pe": 85.6,
-        "sector_pe": 85.6,
-        "pb": 20.0,
-        "roe": 31.3,
-        "debt_equity": 0.35,
-        "profit_cagr": null,
-        "revenue_cagr": 36.6,
-        "div_yield": 0.09,
-        "mcap_cr": 28334,
-        "profit_history": [
-          [
-            "2026-03-31",
-            2467350000.0
-          ]
-        ]
-      },
-      "pe": 85.6,
-      "pb": 20.0,
-      "mcap_cr": 28334,
-      "div_yield": 0.09,
-      "chart": {
-        "checks": [
-          {
-            "name": "Direction",
-            "ok": true,
-            "tech": "trend",
-            "text": "Overall the price is moving up, the same way as this idea"
-          },
-          {
-            "name": "Speed",
-            "ok": false,
-            "text": "It has gone up a lot very fast and may fall back a little first",
-            "tech": "RSI 72",
-            "value": 72.2
-          },
-          {
-            "name": "Who's winning",
-            "ok": true,
-            "tech": "MACD",
-            "text": "Buyers are winning and getting stronger"
-          },
-          {
-            "name": "Last move",
-            "ok": true,
-            "text": "In the last day, the price closed a bit higher",
-            "tech": "candle: green candle",
-            "pattern": "green candle"
-          },
-          {
-            "name": "Room to move",
-            "ok": true,
-            "text": "It just went above \u20b91,934.9, a level where it kept stopping before. Often a good sign",
-            "tech": "support/resistance"
-          }
-        ],
-        "passed": 4,
-        "verdict": "strong",
-        "rsi": 72.2,
-        "pattern": "green candle",
-        "resistance": 1934.9,
-        "support": 1537.9
       },
       "alloc_shares": 0,
       "alloc_amount": 0
@@ -5105,51 +4333,51 @@
       "name": "Laurus Labs Ltd.",
       "index": "Mid/Small cap",
       "industry": "Healthcare",
-      "price": 2519.3,
-      "ma50": 2183.16,
-      "ma200": 1585.58,
+      "price": 2571.4,
+      "ma50": 2195.64,
+      "ma200": 1593.69,
       "high52": 2573.7,
       "low52": 943.56,
-      "from_high": -2.1,
-      "ret6m": 81.5,
-      "ret12m": 157.6,
-      "cagr3": 87.6,
-      "cagr5": 38.2,
+      "from_high": -0.1,
+      "ret6m": 86.1,
+      "ret12m": 163.4,
+      "cagr3": 88.9,
+      "cagr5": 38.3,
       "dd1y": -16.3,
       "dd5y": -52.4,
       "volatility": 32.5,
       "spark": [
         [
           "Nov 25",
-          1005.47
+          986.1
         ],
         [
           "Nov 25",
-          976.16
+          985.2
         ],
         [
           "Dec 25",
-          1018.75
+          1015.06
         ],
         [
           "Dec 25",
-          1019.95
+          1016.95
         ],
         [
           "Dec 25",
-          999.88
+          1008.57
         ],
         [
           "Dec 25",
-          1066.88
-        ],
-        [
-          "Dec 25",
-          1106.43
+          1083.26
         ],
         [
           "Jan 26",
-          1126.9
+          1108.82
+        ],
+        [
+          "Jan 26",
+          1099.34
         ],
         [
           "Jan 26",
@@ -5157,107 +4385,111 @@
         ],
         [
           "Jan 26",
-          986.5
+          1004.37
         ],
         [
           "Jan 26",
-          971.92
+          963.63
         ],
         [
           "Feb 26",
-          962.58
+          949.2
         ],
         [
           "Feb 26",
-          1017.15
+          1009.16
         ],
         [
           "Feb 26",
-          1019.75
+          1017.55
         ],
         [
           "Feb 26",
-          1091.2
+          1074.27
         ],
         [
           "Mar 26",
-          1024.74
+          1019.55
         ],
         [
           "Mar 26",
-          1001.97
+          959.44
         ],
         [
           "Mar 26",
-          985.8
-        ],
-        [
-          "Mar 26",
-          991.29
+          960.03
         ],
         [
           "Apr 26",
-          1080.91
+          1037.32
         ],
         [
           "Apr 26",
-          1126.75
+          1082.16
         ],
         [
           "Apr 26",
-          1127.4
+          1134.14
         ],
         [
           "Apr 26",
-          1099.39
+          1111.87
         ],
         [
           "May 26",
-          1227.78
+          1164.74
         ],
         [
           "May 26",
-          1323.04
+          1266.26
         ],
         [
           "May 26",
-          1342.93
+          1326.73
+        ],
+        [
+          "May 26",
+          1355.72
         ],
         [
           "Jun 26",
-          1387.81
+          1382.01
         ],
         [
           "Jun 26",
-          1404.1
+          1423.79
         ],
         [
           "Jun 26",
-          1388.51
+          1375.81
         ],
         [
           "Jun 26",
-          1435.29
-        ],
-        [
-          "Jun 26",
-          1516.75
+          1480.37
         ],
         [
           "Jul 26",
-          1476.77
+          1492.66
         ],
         [
           "Jul 26",
-          1560.03
+          1468.57
         ],
         [
           "Jul 26",
-          1592.52
+          1553.64
         ],
         [
           "Jul 26",
-          1758.15
+          1577.13
+        ],
+        [
+          "Jul 26",
+          1780.54
+        ],
+        [
+          "Aug 26",
+          1834.22
         ],
         [
           "Aug 26",
@@ -5265,73 +4497,69 @@
         ],
         [
           "Aug 26",
-          1857.21
+          1801.03
         ],
         [
           "Aug 26",
-          1813.23
-        ],
-        [
-          "Aug 26",
-          1865.4
+          1886.2
         ],
         [
           "Sep 26",
-          1860.81
+          1863.21
         ],
         [
           "Sep 26",
-          1946.07
+          1936.17
         ],
         [
           "Sep 26",
-          1904.69
+          1947.27
         ],
         [
           "Sep 26",
-          2033.13
-        ],
-        [
-          "Sep 26",
-          1979.16
+          2025.34
         ],
         [
           "Oct 26",
-          1997.05
+          1983.15
         ],
         [
           "Oct 26",
-          2017.64
+          2035.73
         ],
         [
           "Oct 26",
-          1969.16
+          2059.22
         ],
         [
           "Oct 26",
-          2404.47
+          2058.02
         ],
         [
           "Nov 26",
-          2340.0
+          2347.0
         ],
         [
           "Nov 26",
-          2220.0
+          2454.0
         ],
         [
           "Nov 26",
-          2370.7
+          2338.0
+        ],
+        [
+          "Nov 26",
+          2460.0
         ],
         [
           "Dec 26",
-          2519.3
+          2571.4
         ]
       ],
-      "score": 4.48,
+      "score": 4.76,
       "health": 70,
       "extended": true,
-      "zone": "Price jumped 15% above its usual level recently: wait for it to come down near \u20b92,183",
+      "zone": "Price jumped 17% above its usual level recently: wait for it to come down near \u20b92,196",
       "fund": {
         "health": 70,
         "grade": "Strong",
@@ -5398,35 +4626,681 @@
             "name": "Speed",
             "ok": true,
             "text": "Rising at a healthy pace, not overheated",
-            "tech": "RSI 64",
-            "value": 64.2
+            "tech": "RSI 67",
+            "value": 66.8
           },
           {
             "name": "Who's winning",
-            "ok": false,
+            "ok": true,
             "tech": "MACD",
-            "text": "Buyers are winning but getting tired"
+            "text": "Buyers are winning and getting stronger"
           },
           {
             "name": "Last move",
-            "ok": false,
-            "text": "In the last day, sellers took over from buyers",
-            "tech": "candle: bearish engulfing",
-            "pattern": "bearish engulfing"
+            "ok": true,
+            "text": "In the last day, the price closed a bit higher",
+            "tech": "candle: green candle",
+            "pattern": "green candle"
           },
           {
             "name": "Room to move",
             "ok": true,
-            "text": "There's room to rise before \u20b92,573.7, where it stopped before (2.2% away)",
+            "text": "There's room to rise before \u20b92,599.9, where it stopped before (1.1% away)",
             "tech": "support/resistance"
           }
         ],
-        "passed": 3,
-        "verdict": "against",
-        "rsi": 64.2,
-        "pattern": "bearish engulfing",
-        "resistance": 2573.7,
+        "passed": 5,
+        "verdict": "strong",
+        "rsi": 66.8,
+        "pattern": "green candle",
+        "resistance": 2599.9,
         "support": 2190.0
+      },
+      "alloc_shares": 0,
+      "alloc_amount": 0
+    },
+    {
+      "symbol": "SANSERA",
+      "name": "Sansera Engineering Ltd.",
+      "index": "Mid/Small cap",
+      "industry": "Automobile and Auto Components",
+      "price": 5003.2,
+      "ma50": 4420.5,
+      "ma200": 3277.29,
+      "high52": 5003.2,
+      "low52": 1627.76,
+      "from_high": 0.0,
+      "ret6m": 69.6,
+      "ret12m": 201.6,
+      "cagr3": 76.0,
+      "cagr5": 45.5,
+      "dd1y": -17.0,
+      "dd5y": -40.2,
+      "volatility": 44.4,
+      "spark": [
+        [
+          "Nov 25",
+          1578.11
+        ],
+        [
+          "Nov 25",
+          1709.68
+        ],
+        [
+          "Dec 25",
+          1679.91
+        ],
+        [
+          "Dec 25",
+          1644.54
+        ],
+        [
+          "Dec 25",
+          1669.22
+        ],
+        [
+          "Dec 25",
+          1697.99
+        ],
+        [
+          "Jan 26",
+          1763.72
+        ],
+        [
+          "Jan 26",
+          1891.99
+        ],
+        [
+          "Jan 26",
+          1776.41
+        ],
+        [
+          "Jan 26",
+          1694.09
+        ],
+        [
+          "Jan 26",
+          1733.45
+        ],
+        [
+          "Feb 26",
+          1847.24
+        ],
+        [
+          "Feb 26",
+          2246.63
+        ],
+        [
+          "Feb 26",
+          2283.1
+        ],
+        [
+          "Feb 26",
+          2339.84
+        ],
+        [
+          "Mar 26",
+          2094.69
+        ],
+        [
+          "Mar 26",
+          2024.76
+        ],
+        [
+          "Mar 26",
+          2042.34
+        ],
+        [
+          "Apr 26",
+          2140.24
+        ],
+        [
+          "Apr 26",
+          2249.43
+        ],
+        [
+          "Apr 26",
+          2375.9
+        ],
+        [
+          "Apr 26",
+          2528.15
+        ],
+        [
+          "May 26",
+          2487.29
+        ],
+        [
+          "May 26",
+          2472.81
+        ],
+        [
+          "May 26",
+          2390.09
+        ],
+        [
+          "May 26",
+          2902.27
+        ],
+        [
+          "Jun 26",
+          2950.33
+        ],
+        [
+          "Jun 26",
+          2958.42
+        ],
+        [
+          "Jun 26",
+          2835.94
+        ],
+        [
+          "Jun 26",
+          3117.46
+        ],
+        [
+          "Jul 26",
+          3161.91
+        ],
+        [
+          "Jul 26",
+          3093.58
+        ],
+        [
+          "Jul 26",
+          3251.52
+        ],
+        [
+          "Jul 26",
+          3251.92
+        ],
+        [
+          "Jul 26",
+          3229.84
+        ],
+        [
+          "Aug 26",
+          3739.03
+        ],
+        [
+          "Aug 26",
+          3874.39
+        ],
+        [
+          "Aug 26",
+          3890.38
+        ],
+        [
+          "Aug 26",
+          3832.74
+        ],
+        [
+          "Sep 26",
+          3806.76
+        ],
+        [
+          "Sep 26",
+          4131.73
+        ],
+        [
+          "Sep 26",
+          4017.5
+        ],
+        [
+          "Sep 26",
+          4605.6
+        ],
+        [
+          "Oct 26",
+          4276.6
+        ],
+        [
+          "Oct 26",
+          4124.7
+        ],
+        [
+          "Oct 26",
+          4120.7
+        ],
+        [
+          "Oct 26",
+          4147.7
+        ],
+        [
+          "Nov 26",
+          4157.4
+        ],
+        [
+          "Nov 26",
+          4653.4
+        ],
+        [
+          "Nov 26",
+          4614.6
+        ],
+        [
+          "Nov 26",
+          4708.5
+        ],
+        [
+          "Dec 26",
+          5003.2
+        ]
+      ],
+      "score": 4.62,
+      "health": 78,
+      "extended": true,
+      "zone": "Price jumped 13% above its usual level recently: wait for it to come down near \u20b94,420",
+      "fund": {
+        "health": 78,
+        "grade": "Strong",
+        "good": [
+          "Profit grew about 30% every year for the last 3 years",
+          "Has borrowed \u20b919 for every \u20b9100 of its own money (low, safe)",
+          "Keeps about \u20b913 as profit from every \u20b9100 of sales (good)"
+        ],
+        "bad": [
+          "Share price is 76\u00d7 its yearly profit per share; similar companies are 57\u00d7 (expensive compared with similar companies)"
+        ],
+        "info": [
+          "The founders/owner family hold 29% of the company"
+        ],
+        "parts": {
+          "Growth": 20,
+          "Debt": 20,
+          "Valuation": 8,
+          "Margins": 14
+        },
+        "pe": 76.5,
+        "sector_pe": 57.2,
+        "pb": 9.5,
+        "roe": null,
+        "debt_equity": 0.19,
+        "profit_cagr": 30.4,
+        "revenue_cagr": 14.8,
+        "div_yield": 0.09,
+        "mcap_cr": 29389,
+        "profit_history": [
+          [
+            "2026-03-31",
+            3240880000.0
+          ],
+          [
+            "2025-03-31",
+            2151640000.0
+          ],
+          [
+            "2024-03-31",
+            1857550000.0
+          ],
+          [
+            "2023-03-31",
+            1461950000.0
+          ]
+        ]
+      },
+      "pe": 76.5,
+      "pb": 9.5,
+      "mcap_cr": 29389,
+      "div_yield": 0.09,
+      "chart": {
+        "checks": [
+          {
+            "name": "Direction",
+            "ok": true,
+            "tech": "trend",
+            "text": "Overall the price is moving up, the same way as this idea"
+          },
+          {
+            "name": "Speed",
+            "ok": true,
+            "text": "Rising at a healthy pace, not overheated",
+            "tech": "RSI 67",
+            "value": 66.9
+          },
+          {
+            "name": "Who's winning",
+            "ok": true,
+            "tech": "MACD",
+            "text": "Buyers are winning and getting stronger"
+          },
+          {
+            "name": "Last move",
+            "ok": true,
+            "text": "In the last day, the price closed a bit higher",
+            "tech": "candle: green candle",
+            "pattern": "green candle"
+          },
+          {
+            "name": "Room to move",
+            "ok": false,
+            "text": "It's close to \u20b95,004.9, where it stopped before (only 0.0% away), so little room to rise",
+            "tech": "support/resistance"
+          }
+        ],
+        "passed": 4,
+        "verdict": "strong",
+        "rsi": 66.9,
+        "pattern": "green candle",
+        "resistance": 5004.9,
+        "support": 4006.0
+      },
+      "alloc_shares": 3,
+      "alloc_amount": 15010
+    },
+    {
+      "symbol": "RUBICON",
+      "name": "Rubicon Research Ltd.",
+      "index": "Mid/Small cap",
+      "industry": "Healthcare",
+      "price": 1971.9,
+      "ma50": 1646.92,
+      "ma200": 1312.59,
+      "high52": 1971.9,
+      "low52": 614.6,
+      "from_high": 0.0,
+      "ret6m": 51.5,
+      "ret12m": 201.0,
+      "cagr3": null,
+      "cagr5": null,
+      "dd1y": -23.4,
+      "dd5y": -23.4,
+      "volatility": 44.5,
+      "spark": [
+        [
+          "Nov 25",
+          723.69
+        ],
+        [
+          "Nov 25",
+          654.16
+        ],
+        [
+          "Dec 25",
+          636.83
+        ],
+        [
+          "Dec 25",
+          634.68
+        ],
+        [
+          "Dec 25",
+          641.22
+        ],
+        [
+          "Dec 25",
+          687.93
+        ],
+        [
+          "Dec 25",
+          680.08
+        ],
+        [
+          "Jan 26",
+          692.22
+        ],
+        [
+          "Jan 26",
+          680.58
+        ],
+        [
+          "Jan 26",
+          663.95
+        ],
+        [
+          "Jan 26",
+          683.58
+        ],
+        [
+          "Feb 26",
+          783.88
+        ],
+        [
+          "Feb 26",
+          783.78
+        ],
+        [
+          "Feb 26",
+          779.34
+        ],
+        [
+          "Feb 26",
+          779.59
+        ],
+        [
+          "Mar 26",
+          769.75
+        ],
+        [
+          "Mar 26",
+          746.87
+        ],
+        [
+          "Mar 26",
+          766.65
+        ],
+        [
+          "Apr 26",
+          781.33
+        ],
+        [
+          "Apr 26",
+          855.36
+        ],
+        [
+          "Apr 26",
+          898.02
+        ],
+        [
+          "Apr 26",
+          937.78
+        ],
+        [
+          "May 26",
+          975.59
+        ],
+        [
+          "May 26",
+          950.52
+        ],
+        [
+          "May 26",
+          996.42
+        ],
+        [
+          "May 26",
+          943.63
+        ],
+        [
+          "Jun 26",
+          1301.33
+        ],
+        [
+          "Jun 26",
+          1169.35
+        ],
+        [
+          "Jun 26",
+          1350.28
+        ],
+        [
+          "Jun 26",
+          1386.94
+        ],
+        [
+          "Jul 26",
+          1366.86
+        ],
+        [
+          "Jul 26",
+          1384.94
+        ],
+        [
+          "Jul 26",
+          1449.68
+        ],
+        [
+          "Jul 26",
+          1464.97
+        ],
+        [
+          "Jul 26",
+          1526.11
+        ],
+        [
+          "Aug 26",
+          1573.06
+        ],
+        [
+          "Aug 26",
+          1653.6
+        ],
+        [
+          "Aug 26",
+          1798.8
+        ],
+        [
+          "Aug 26",
+          1818.8
+        ],
+        [
+          "Sep 26",
+          1828.8
+        ],
+        [
+          "Sep 26",
+          1810.5
+        ],
+        [
+          "Sep 26",
+          1778.3
+        ],
+        [
+          "Sep 26",
+          1676.1
+        ],
+        [
+          "Oct 26",
+          1630.9
+        ],
+        [
+          "Oct 26",
+          1548.5
+        ],
+        [
+          "Oct 26",
+          1508.6
+        ],
+        [
+          "Oct 26",
+          1490.3
+        ],
+        [
+          "Nov 26",
+          1667.4
+        ],
+        [
+          "Nov 26",
+          1771.7
+        ],
+        [
+          "Nov 26",
+          1683.9
+        ],
+        [
+          "Nov 26",
+          1711.6
+        ],
+        [
+          "Dec 26",
+          1971.9
+        ]
+      ],
+      "score": 4.42,
+      "health": 85,
+      "extended": true,
+      "zone": "Went up too fast recently: wait for a small dip, ideally near \u20b91,647",
+      "fund": {
+        "health": 85,
+        "grade": "Strong",
+        "good": [
+          "Makes \u20b931 profit a year for every \u20b9100 of the owners' money (very good)",
+          "Has borrowed \u20b935 for every \u20b9100 of its own money (manageable)",
+          "Share price is 86\u00d7 its yearly profit per share; similar companies are 86\u00d7 (fairly priced)",
+          "Keeps about \u20b921 as profit from every \u20b9100 of sales (good)"
+        ],
+        "bad": [],
+        "info": [
+          "The founders/owner family hold 69% of the company"
+        ],
+        "parts": {
+          "Profitability": 20,
+          "Growth": null,
+          "Debt": 14,
+          "Valuation": 14,
+          "Margins": 20
+        },
+        "pe": 85.6,
+        "sector_pe": 85.6,
+        "pb": 20.0,
+        "roe": 31.3,
+        "debt_equity": 0.35,
+        "profit_cagr": null,
+        "revenue_cagr": 36.6,
+        "div_yield": 0.09,
+        "mcap_cr": 28334,
+        "profit_history": [
+          [
+            "2026-03-31",
+            2467350000.0
+          ]
+        ]
+      },
+      "pe": 85.6,
+      "pb": 20.0,
+      "mcap_cr": 28334,
+      "div_yield": 0.09,
+      "chart": {
+        "checks": [
+          {
+            "name": "Direction",
+            "ok": true,
+            "tech": "trend",
+            "text": "Overall the price is moving up, the same way as this idea"
+          },
+          {
+            "name": "Speed",
+            "ok": false,
+            "text": "It has gone up a lot very fast and may fall back a little first",
+            "tech": "RSI 73",
+            "value": 73.3
+          },
+          {
+            "name": "Who's winning",
+            "ok": true,
+            "tech": "MACD",
+            "text": "Buyers are winning and getting stronger"
+          },
+          {
+            "name": "Last move",
+            "ok": true,
+            "text": "In the last day, the price closed a bit higher",
+            "tech": "candle: green candle",
+            "pattern": "green candle"
+          },
+          {
+            "name": "Room to move",
+            "ok": true,
+            "text": "It just went above \u20b91,962.8, a level where it kept stopping before. Often a good sign",
+            "tech": "support/resistance"
+          }
+        ],
+        "passed": 4,
+        "verdict": "strong",
+        "rsi": 73.3,
+        "pattern": "green candle",
+        "resistance": 1962.8,
+        "support": 1606.0
       },
       "alloc_shares": 0,
       "alloc_amount": 0
@@ -5436,51 +5310,51 @@
       "name": "Sai Life Sciences Ltd.",
       "index": "Mid/Small cap",
       "industry": "Healthcare",
-      "price": 1851.2,
-      "ma50": 1612.75,
-      "ma200": 1287.49,
+      "price": 1877.5,
+      "ma50": 1619.38,
+      "ma200": 1292.63,
       "high52": 1928.8,
       "low52": 795.0,
-      "from_high": -4.0,
-      "ret6m": 61.6,
-      "ret12m": 109.5,
+      "from_high": -2.7,
+      "ret6m": 66.4,
+      "ret12m": 114.7,
       "cagr3": null,
       "cagr5": null,
       "dd1y": -18.6,
       "dd5y": -18.6,
-      "volatility": 36.5,
+      "volatility": 36.4,
       "spark": [
         [
           "Nov 25",
-          863.35
+          865.05
         ],
         [
           "Nov 25",
-          874.65
+          880.0
         ],
         [
           "Dec 25",
-          877.45
+          871.95
         ],
         [
           "Dec 25",
-          881.35
+          885.85
         ],
         [
           "Dec 25",
-          899.3
+          880.15
         ],
         [
           "Dec 25",
-          901.8
-        ],
-        [
-          "Dec 25",
-          908.4
+          900.7
         ],
         [
           "Jan 26",
-          967.15
+          900.25
+        ],
+        [
+          "Jan 26",
+          958.55
         ],
         [
           "Jan 26",
@@ -5488,181 +5362,181 @@
         ],
         [
           "Jan 26",
-          808.3
+          826.05
         ],
         [
           "Jan 26",
-          827.75
+          835.15
         ],
         [
           "Feb 26",
-          810.85
+          849.8
         ],
         [
           "Feb 26",
-          930.0
+          914.85
         ],
         [
           "Feb 26",
-          936.75
+          941.4
         ],
         [
           "Feb 26",
-          964.5
+          998.25
         ],
         [
           "Mar 26",
-          1037.0
+          1016.75
         ],
         [
           "Mar 26",
-          953.05
+          976.5
         ],
         [
           "Mar 26",
-          1000.05
-        ],
-        [
-          "Mar 26",
-          972.0
+          988.2
         ],
         [
           "Apr 26",
-          973.55
+          976.85
         ],
         [
           "Apr 26",
-          972.35
+          978.1
         ],
         [
           "Apr 26",
-          1041.6
+          971.05
         ],
         [
           "Apr 26",
-          1069.45
+          1024.95
         ],
         [
           "May 26",
-          1115.6
+          1081.7
         ],
         [
           "May 26",
-          1090.9
+          1126.2
         ],
         [
           "May 26",
-          1113.8
+          1113.0
+        ],
+        [
+          "May 26",
+          1175.9
         ],
         [
           "Jun 26",
-          1145.2
+          1128.3
         ],
         [
           "Jun 26",
-          1194.6
+          1229.7
         ],
         [
           "Jun 26",
-          1207.9
+          1206.3
         ],
         [
           "Jun 26",
-          1201.9
-        ],
-        [
-          "Jun 26",
-          1234.3
+          1217.6
         ],
         [
           "Jul 26",
-          1208.6
+          1243.8
         ],
         [
           "Jul 26",
-          1268.8
+          1208.3
         ],
         [
           "Jul 26",
-          1288.7
+          1263.2
         ],
         [
           "Jul 26",
-          1300.5
+          1250.5
+        ],
+        [
+          "Jul 26",
+          1315.9
         ],
         [
           "Aug 26",
-          1366.4
+          1394.3
         ],
         [
           "Aug 26",
-          1444.4
+          1463.6
         ],
         [
           "Aug 26",
-          1440.1
+          1422.2
         ],
         [
           "Aug 26",
-          1455.5
+          1461.0
         ],
         [
           "Sep 26",
-          1518.1
+          1587.0
         ],
         [
           "Sep 26",
-          1647.1
+          1675.4
         ],
         [
           "Sep 26",
-          1539.1
+          1545.7
         ],
         [
           "Sep 26",
-          1609.6
-        ],
-        [
-          "Sep 26",
-          1524.5
+          1594.9
         ],
         [
           "Oct 26",
-          1505.6
+          1541.2
         ],
         [
           "Oct 26",
-          1394.7
+          1487.9
         ],
         [
           "Oct 26",
-          1395.3
+          1389.4
         ],
         [
           "Oct 26",
-          1557.5
+          1445.3
         ],
         [
           "Nov 26",
-          1785.1
+          1542.3
         ],
         [
           "Nov 26",
-          1800.2
+          1836.8
         ],
         [
           "Nov 26",
-          1809.1
+          1751.5
+        ],
+        [
+          "Nov 26",
+          1799.3
         ],
         [
           "Dec 26",
-          1851.2
+          1877.5
         ]
       ],
-      "score": 3.87,
+      "score": 4.16,
       "health": 88,
       "extended": true,
-      "zone": "Price jumped 15% above its usual level recently: wait for it to come down near \u20b91,613",
+      "zone": "Price jumped 16% above its usual level recently: wait for it to come down near \u20b91,619",
       "fund": {
         "health": 88,
         "grade": "Strong",
@@ -5728,8 +5602,8 @@
             "name": "Speed",
             "ok": true,
             "text": "Rising at a healthy pace, not overheated",
-            "tech": "RSI 67",
-            "value": 66.5
+            "tech": "RSI 69",
+            "value": 68.7
           },
           {
             "name": "Who's winning",
@@ -5747,16 +5621,16 @@
           {
             "name": "Room to move",
             "ok": true,
-            "text": "There's room to rise before \u20b91,954.8, where it stopped before (5.6% away)",
+            "text": "There's room to rise before \u20b91,954.8, where it stopped before (4.1% away)",
             "tech": "support/resistance"
           }
         ],
         "passed": 4,
         "verdict": "strong",
-        "rsi": 66.5,
+        "rsi": 68.7,
         "pattern": "green candle",
         "resistance": 1954.8,
-        "support": 1496.0
+        "support": 1504.0
       },
       "alloc_shares": 0,
       "alloc_amount": 0
@@ -5766,51 +5640,51 @@
       "name": "Aditya Infotech Ltd.",
       "index": "Mid/Small cap",
       "industry": "Capital Goods",
-      "price": 4272.8,
-      "ma50": 3981.09,
-      "ma200": 3077.77,
+      "price": 4274.3,
+      "ma50": 3999.01,
+      "ma200": 3091.71,
       "high52": 4440.3,
       "low52": 1370.48,
-      "from_high": -3.8,
-      "ret6m": 36.7,
-      "ret12m": 165.9,
+      "from_high": -3.7,
+      "ret6m": 33.1,
+      "ret12m": 163.1,
       "cagr3": null,
       "cagr5": null,
       "dd1y": -15.6,
       "dd5y": -20.4,
-      "volatility": 42.7,
+      "volatility": 42.5,
       "spark": [
         [
           "Nov 25",
-          1679.94
+          1721.12
         ],
         [
           "Nov 25",
-          1624.56
+          1585.68
         ],
         [
           "Dec 25",
-          1545.8
+          1532.4
         ],
         [
           "Dec 25",
-          1482.83
+          1472.53
         ],
         [
           "Dec 25",
-          1535.0
+          1520.11
         ],
         [
           "Dec 25",
-          1552.4
-        ],
-        [
-          "Dec 25",
-          1489.62
+          1530.61
         ],
         [
           "Jan 26",
-          1400.76
+          1521.31
+        ],
+        [
+          "Jan 26",
+          1370.48
         ],
         [
           "Jan 26",
@@ -5818,181 +5692,181 @@
         ],
         [
           "Jan 26",
-          1375.78
+          1429.75
         ],
         [
           "Jan 26",
-          1401.36
+          1381.37
         ],
         [
           "Feb 26",
-          1475.63
+          1488.02
         ],
         [
           "Feb 26",
-          1545.5
+          1572.59
         ],
         [
           "Feb 26",
-          1553.19
+          1499.22
         ],
         [
           "Feb 26",
-          1609.27
+          1688.23
         ],
         [
           "Mar 26",
-          1669.64
+          1639.86
         ],
         [
           "Mar 26",
-          1618.67
+          1587.48
         ],
         [
           "Mar 26",
-          1718.52
-        ],
-        [
-          "Mar 26",
-          1797.48
+          1641.45
         ],
         [
           "Apr 26",
-          1898.94
+          1789.49
         ],
         [
           "Apr 26",
-          2097.45
+          1902.94
         ],
         [
           "Apr 26",
-          2267.27
+          2263.27
         ],
         [
           "Apr 26",
-          2324.54
+          2272.17
         ],
         [
           "May 26",
-          2507.16
+          2394.71
         ],
         [
           "May 26",
-          2463.18
+          2516.56
         ],
         [
           "May 26",
-          2414.9
+          2416.0
+        ],
+        [
+          "May 26",
+          2554.94
         ],
         [
           "Jun 26",
-          3124.58
+          3212.24
         ],
         [
           "Jun 26",
-          3422.05
+          3480.62
         ],
         [
           "Jun 26",
-          3364.77
+          3375.37
         ],
         [
           "Jun 26",
-          3629.95
-        ],
-        [
-          "Jun 26",
-          3645.35
+          3559.68
         ],
         [
           "Jul 26",
-          3550.99
+          3570.68
         ],
         [
           "Jul 26",
-          3621.16
+          3552.99
         ],
         [
           "Jul 26",
-          3491.2
+          3717.61
         ],
         [
           "Jul 26",
-          3431.2
+          3446.3
+        ],
+        [
+          "Jul 26",
+          3425.0
         ],
         [
           "Aug 26",
-          3499.2
+          3554.7
         ],
         [
           "Aug 26",
-          3805.5
+          3899.1
         ],
         [
           "Aug 26",
-          3342.0
+          3303.5
         ],
         [
           "Aug 26",
-          3393.5
+          3530.3
         ],
         [
           "Sep 26",
-          3726.9
+          3721.4
         ],
         [
           "Sep 26",
-          3828.8
+          3746.1
         ],
         [
           "Sep 26",
-          3547.7
+          3378.4
         ],
         [
           "Sep 26",
-          3831.9
-        ],
-        [
-          "Sep 26",
-          3846.5
+          3800.1
         ],
         [
           "Oct 26",
-          3972.2
+          3799.6
         ],
         [
           "Oct 26",
-          4109.1
+          4185.2
         ],
         [
           "Oct 26",
-          3798.0
+          4063.6
         ],
         [
           "Oct 26",
-          3811.5
+          3867.4
         ],
         [
           "Nov 26",
-          4131.4
+          3849.3
         ],
         [
           "Nov 26",
-          3963.4
+          4224.9
         ],
         [
           "Nov 26",
-          4074.1
+          3989.2
+        ],
+        [
+          "Nov 26",
+          4204.7
         ],
         [
           "Dec 26",
-          4272.8
+          4274.3
         ]
       ],
-      "score": 3.56,
+      "score": 3.43,
       "health": 88,
       "extended": false,
-      "zone": "Price is close to its usual level (\u20b93,981): a reasonable time to buy",
+      "zone": "Price is close to its usual level (\u20b93,999): a reasonable time to buy",
       "fund": {
         "health": 88,
         "grade": "Strong",
@@ -6059,7 +5933,7 @@
             "ok": true,
             "text": "Rising at a healthy pace, not overheated",
             "tech": "RSI 61",
-            "value": 60.8
+            "value": 60.9
           },
           {
             "name": "Who's winning",
@@ -6069,34 +5943,34 @@
           },
           {
             "name": "Last move",
-            "ok": true,
-            "text": "In the last day, the price closed a bit lower",
-            "tech": "candle: red candle",
-            "pattern": "red candle"
+            "ok": false,
+            "text": "In the last day, buyers and sellers were evenly matched, no clear winner",
+            "tech": "candle: doji",
+            "pattern": "doji (indecision)"
           },
           {
             "name": "Room to move",
             "ok": true,
-            "text": "There's room to rise before \u20b94,430.0, where it stopped before (3.7% away)",
+            "text": "There's room to rise before \u20b94,430.0, where it stopped before (3.6% away)",
             "tech": "support/resistance"
           }
         ],
-        "passed": 4,
-        "verdict": "strong",
-        "rsi": 60.8,
-        "pattern": "red candle",
+        "passed": 3,
+        "verdict": "ok",
+        "rsi": 60.9,
+        "pattern": "doji (indecision)",
         "resistance": 4430.0,
         "support": 3619.3
       },
       "alloc_shares": 4,
-      "alloc_amount": 17091
+      "alloc_amount": 17097
     }
   ],
   "long_term_note": "15 of 485 companies (NIFTY 500) are healthy and in a steady rise",
   "benchmark": {
-    "ret12m": -0.7,
-    "cagr3": 7.3,
-    "cagr5": 8.2,
+    "ret12m": -1.1,
+    "cagr3": 7.0,
+    "cagr5": 7.9,
     "dd5y": -16.5
   },
   "lt_budget": 100000,
