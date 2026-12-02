@@ -1,51 +1,24 @@
 {
   "day": "2026-12-02",
   "position": null,
-  "pending": {
-    "trade_id": "20261202-1130CE",
-    "signal_time": "2026-12-02T11:30:07+05:30",
-    "side": "CE",
-    "strike": 25650,
-    "expiry": "08-Dec-2026",
-    "days_to_expiry": 6,
-    "lots": 1,
-    "limit": 202.9,
-    "signal_ask": 202.9,
-    "entry_delta": 0.482,
-    "entry_theta_lot": -1261.9,
-    "entry_iv": 16.43,
-    "spot_at_signal": 25596.3,
-    "or_high": 25808.95,
-    "or_low": 25654.6,
-    "hour": 11,
-    "rule": "atm",
-    "feasibility": {
-      "target_gain_lot": 1319,
-      "theta_cost_to_exit": 197,
-      "theta_share": 0.15,
-      "iv_drop_to_erase_target": 1.53,
-      "nifty_move_needed": 42.1
-    },
-    "strategy": "Support/resistance bounce",
-    "why": "NIFTY touched 25,595, near the biggest put-OI level 25,600 (support), and bounced with a strong candle"
-  },
+  "pending": null,
   "trades_today": 2,
   "losses_today": 0,
   "breakouts": [
     "PE"
   ],
-  "last_bar": "2026-12-02T11:25:00+05:30",
+  "last_bar": "2026-12-02T11:30:00+05:30",
   "rejects_today": 0,
   "status": {
     "or_high": 25808.95,
     "or_low": 25654.6,
-    "close": 25617.9,
-    "bar": "11:25",
-    "status": "NIFTY 25,618 is below the opening range 25,655\u201325,809"
+    "close": 25612.35,
+    "bar": "11:30",
+    "status": "NIFTY 25,612 is below the opening range 25,655\u201325,809"
   },
   "heartbeat": "2026-11-11T11:39:23+05:30",
-  "heartbeat_exit": "2026-12-02T11:31:27+05:30",
-  "heartbeat_signal": "2026-12-02T11:30:08+05:30",
+  "heartbeat_exit": "2026-12-02T11:36:47+05:30",
+  "heartbeat_signal": "2026-12-02T11:36:08+05:30",
   "brief_day": "2026-12-02",
   "fired": {
     "ORB:PE": 1,
