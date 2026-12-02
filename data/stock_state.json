@@ -1,19 +1,51 @@
 {
-  "day": "2026-11-12",
+  "day": "2026-12-02",
   "open": [],
   "taken": [
-    "ICICIGI",
-    "IDFCFIRSTB",
-    "KAYNES"
+    "APARINDS",
+    "BIOCON",
+    "FORTIS"
   ],
-  "cash_open": [],
+  "cash_open": [
+    {
+      "time": "2026-12-02T10:24:08+05:30",
+      "symbol": "APARINDS",
+      "action": "BUY",
+      "qty": 1,
+      "entry": 15260.0,
+      "invest": 15260,
+      "target": 15488.9,
+      "stop": 15145.55,
+      "profit": 187,
+      "loss": -156
+    },
+    {
+      "time": "2026-12-02T10:24:08+05:30",
+      "symbol": "BIOCON",
+      "action": "SELL (short)",
+      "qty": 54,
+      "entry": 367.75,
+      "invest": 19858,
+      "target": 362.23,
+      "stop": 370.51,
+      "profit": 245,
+      "loss": -203
+    },
+    {
+      "time": "2026-12-02T10:24:08+05:30",
+      "symbol": "FORTIS",
+      "action": "SELL (short)",
+      "qty": 24,
+      "entry": 807.0,
+      "invest": 19368,
+      "target": 794.89,
+      "stop": 813.05,
+      "profit": 238,
+      "loss": -198
+    }
+  ],
   "cash_taken": [],
   "alerted": [
-    "LODHA",
-    "IDEA",
-    "ADANIENSOL",
-    "MFSL",
-    "PHOENIXLTD",
-    "AUBANK"
+    "TVSMOTOR"
   ]
 }
