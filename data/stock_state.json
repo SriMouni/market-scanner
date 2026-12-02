@@ -9,19 +9,6 @@
   "cash_open": [
     {
       "time": "2026-12-02T10:24:08+05:30",
-      "symbol": "APARINDS",
-      "action": "BUY",
-      "qty": 1,
-      "entry": 15260.0,
-      "invest": 15260,
-      "target": 15488.9,
-      "stop": 15145.55,
-      "profit": 187,
-      "loss": -156,
-      "last": 15161.0
-    },
-    {
-      "time": "2026-12-02T10:24:08+05:30",
       "symbol": "BIOCON",
       "action": "SELL (short)",
       "qty": 54,
@@ -31,7 +18,7 @@
       "stop": 370.51,
       "profit": 245,
       "loss": -203,
-      "last": 367.45
+      "last": 367.6
     },
     {
       "time": "2026-12-02T10:24:08+05:30",
@@ -44,7 +31,7 @@
       "stop": 813.05,
       "profit": 238,
       "loss": -198,
-      "last": 805.25
+      "last": 806.25
     }
   ],
   "cash_taken": [],
@@ -53,6 +40,7 @@
     "TIINDIA",
     "BHARTIARTL",
     "LICHSGFIN",
-    "FORCEMOT"
+    "FORCEMOT",
+    "INDUSTOWER"
   ]
 }
