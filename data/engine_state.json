@@ -1,29 +1,65 @@
 {
   "day": "2026-12-02",
-  "position": null,
+  "position": {
+    "trade_id": "20261202-1425PE",
+    "signal_time": "2026-12-02T14:25:07+05:30",
+    "side": "PE",
+    "strike": 25600,
+    "expiry": "08-Dec-2026",
+    "days_to_expiry": 6,
+    "lots": 1,
+    "limit": 181.25,
+    "signal_ask": 181.25,
+    "entry_delta": -0.482,
+    "entry_theta_lot": -882.1,
+    "entry_iv": 14.18,
+    "spot_at_signal": 25594.55,
+    "or_high": 25808.95,
+    "or_low": 25654.6,
+    "hour": 14,
+    "rule": "atm",
+    "feasibility": {
+      "target_gain_lot": 1178,
+      "theta_cost_to_exit": 31,
+      "theta_share": 0.03,
+      "iv_drop_to_erase_target": 1.38,
+      "nifty_move_needed": 37.6
+    },
+    "strategy": "Trend pullback",
+    "why": "NIFTY is trending down (9-EMA 25,603 below 21-EMA 25,606); it bounced to the 9-EMA and the last candle closed below the previous low 25,598",
+    "entry": 181.25,
+    "fill_time": "2026-12-02T14:25:17+05:30",
+    "slippage": 0.0,
+    "last_bid": 176.55,
+    "last_bid_time": "02-Dec-2026 14:26:31",
+    "target": 199.38,
+    "stop": 172.19,
+    "mfe_pct": 0.0,
+    "mae_pct": -4.52
+  },
   "pending": null,
-  "trades_today": 3,
+  "trades_today": 4,
   "losses_today": 1,
   "breakouts": [
     "PE"
   ],
-  "last_bar": "2026-12-02T14:15:00+05:30",
+  "last_bar": "2026-12-02T14:20:00+05:30",
   "rejects_today": 0,
   "status": {
     "or_high": 25808.95,
     "or_low": 25654.6,
-    "close": 25601.75,
-    "bar": "14:15",
-    "status": "NIFTY 25,602 is below the opening range 25,655\u201325,809"
+    "close": 25594.85,
+    "bar": "14:20",
+    "status": "NIFTY 25,595 is below the opening range 25,655\u201325,809"
   },
   "heartbeat": "2026-11-11T11:39:23+05:30",
-  "heartbeat_exit": "2026-12-02T14:21:57+05:30",
-  "heartbeat_signal": "2026-12-02T14:21:08+05:30",
+  "heartbeat_exit": "2026-12-02T14:27:07+05:30",
+  "heartbeat_signal": "2026-12-02T14:25:08+05:30",
   "brief_day": "2026-12-02",
   "fired": {
     "ORB:PE": 1,
     "SR:CE": 1,
-    "PULL:PE": 1
+    "PULL:PE": 2
   },
   "last_exit": "2026-12-02T11:42:47+05:30",
   "summary_day": null
