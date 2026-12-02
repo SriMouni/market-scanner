@@ -133,3 +133,4 @@ time,nse_time,spot,day_open,prev_close,atm,atm_iv,pcr,oi_bias,support,resistance
 2026-12-02T11:57:19+05:30,02-Dec-2026 11:56:15,25562,25800.7,25893.25,25550,16.21,1.017,-0.417,25500,26000,-3,Bearish,info only: NIFTY trades come from the engine (opening-range breakout)
 2026-12-02T12:02:29+05:30,02-Dec-2026 12:00:58,25551.35,25800.7,25893.25,25550,16.27,0.984,-0.447,25500,26000,-3,Bearish,info only: NIFTY trades come from the engine (opening-range breakout)
 2026-12-02T12:07:39+05:30,02-Dec-2026 12:06:18,25546.4,25800.7,25893.25,25550,16.25,0.952,-0.476,25500,26000,-3,Bearish,info only: NIFTY trades come from the engine (opening-range breakout)
+2026-12-02T12:12:50+05:30,02-Dec-2026 12:11:58,25563.1,25800.7,25893.25,25550,16.23,0.907,-0.522,25500,26000,-3,Bearish,info only: NIFTY trades come from the engine (opening-range breakout)
