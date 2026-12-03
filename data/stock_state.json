@@ -12,10 +12,11 @@
       "lot": 1825,
       "spot": 190.0,
       "entry": 8.16,
-      "last_est": 8.08,
-      "last_spot": 190.0,
+      "last_est": 8.57,
+      "last_spot": 188.76,
       "target": 8.89,
-      "stop": 7.68
+      "stop": 7.68,
+      "last_check": "2026-12-03T09:53:32+05:30"
     }
   ],
   "taken": [
@@ -34,7 +35,8 @@
       "target": 839.91,
       "stop": 821.29,
       "profit": 244,
-      "loss": -203
+      "loss": -203,
+      "last": 826.55
     },
     {
       "time": "2026-12-03T09:48:22+05:30",
@@ -46,7 +48,8 @@
       "target": 3344.57,
       "stop": 3420.97,
       "profit": 209,
-      "loss": -174
+      "loss": -174,
+      "last": 3401.0
     },
     {
       "time": "2026-12-03T09:48:22+05:30",
@@ -58,12 +61,14 @@
       "target": 187.15,
       "stop": 191.43,
       "profit": 246,
-      "loss": -204
+      "loss": -204,
+      "last": 188.76
     }
   ],
   "cash_taken": [],
   "alerted": [
     "AMBUJACEM",
-    "CANBK"
+    "CANBK",
+    "ULTRACEMCO"
   ]
 }
