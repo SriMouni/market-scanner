@@ -1,24 +1,6 @@
 {
   "day": "2026-12-03",
-  "open": [
-    {
-      "time": "2026-12-03T09:48:22+05:30",
-      "symbol": "SWIGGY",
-      "side": "PE",
-      "contract": "SWIGGY 29 Dec 190 PE",
-      "expiry": "2026-12-29",
-      "strike": 190.0,
-      "iv": 42.0,
-      "lot": 1825,
-      "spot": 190.0,
-      "entry": 8.16,
-      "last_est": 8.77,
-      "last_spot": 188.34,
-      "target": 8.89,
-      "stop": 7.68,
-      "last_check": "2026-12-03T11:10:48+05:30"
-    }
-  ],
+  "open": [],
   "taken": [
     "FORTIS",
     "TRENT",
@@ -36,7 +18,7 @@
       "stop": 3420.97,
       "profit": 209,
       "loss": -174,
-      "last": 3416.8
+      "last": 3415.7
     },
     {
       "time": "2026-12-03T09:48:22+05:30",
@@ -49,7 +31,7 @@
       "stop": 191.43,
       "profit": 246,
       "loss": -204,
-      "last": 188.34
+      "last": 187.86
     }
   ],
   "cash_taken": [],
