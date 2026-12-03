@@ -6,21 +6,7 @@
     "TRENT",
     "SWIGGY"
   ],
-  "cash_open": [
-    {
-      "time": "2026-12-03T09:48:22+05:30",
-      "symbol": "TRENT",
-      "action": "SELL (short)",
-      "qty": 5,
-      "entry": 3395.5,
-      "invest": 16978,
-      "target": 3344.57,
-      "stop": 3420.97,
-      "profit": 209,
-      "loss": -174,
-      "last": 3419.7
-    }
-  ],
+  "cash_open": [],
   "cash_taken": [],
   "alerted": [
     "AMBUJACEM",

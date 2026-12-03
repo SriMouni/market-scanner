@@ -236,3 +236,4 @@ time,nse_time,spot,day_open,prev_close,atm,atm_iv,pcr,oi_bias,support,resistance
 2026-12-03T14:31:35+05:30,03-Dec-2026 14:30:41,25618.85,25779.85,25670,25600,14.55,0.916,-0.084,25500,26000,0,No clear direction,info only: NIFTY trades come from the engine (opening-range breakout)
 2026-12-03T14:36:44+05:30,03-Dec-2026 14:35:51,25604.55,25779.85,25670,25600,14.62,0.927,-0.06,25500,26000,-1,No clear direction,info only: NIFTY trades come from the engine (opening-range breakout)
 2026-12-03T14:42:19+05:30,03-Dec-2026 14:41:38,25604.55,25779.85,25670,25600,14.64,0.916,-0.085,25500,26000,-1,No clear direction,info only: NIFTY trades come from the engine (opening-range breakout)
+2026-12-03T14:47:34+05:30,03-Dec-2026 14:46:58,25598.25,25779.85,25670,25600,14.57,0.913,-0.094,25500,26000,-1,No clear direction,info only: NIFTY trades come from the engine (opening-range breakout)
