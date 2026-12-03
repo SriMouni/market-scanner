@@ -5,12 +5,14 @@
   "trades_today": 0,
   "losses_today": 0,
   "breakouts": [],
-  "last_bar": null,
+  "last_bar": "2026-12-03T09:15:00+05:30",
   "rejects_today": 0,
-  "status": null,
+  "status": {
+    "status": "building opening range (1/3 bars)"
+  },
   "heartbeat": "2026-11-11T11:39:23+05:30",
-  "heartbeat_exit": "2026-12-03T09:17:25+05:30",
-  "heartbeat_signal": "2026-12-02T15:31:07+05:30",
+  "heartbeat_exit": "2026-12-03T09:22:35+05:30",
+  "heartbeat_signal": "2026-12-03T09:22:16+05:30",
   "brief_day": "2026-12-02",
   "fired": {},
   "last_exit": null,

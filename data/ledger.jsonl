@@ -26,3 +26,5 @@
 {"ts": "2026-12-03T09:15:18+05:30", "event": "error", "where": "signals", "error": "ValueError('If using all scalar values, you must pass an index')"}
 {"ts": "2026-12-03T09:16:17+05:30", "event": "error", "where": "signals", "error": "ValueError('If using all scalar values, you must pass an index')"}
 {"ts": "2026-12-03T09:17:17+05:30", "event": "error", "where": "signals", "error": "ValueError('If using all scalar values, you must pass an index')"}
+{"ts": "2026-12-03T09:18:16+05:30", "event": "error", "where": "signals", "error": "ValueError('If using all scalar values, you must pass an index')"}
+{"ts": "2026-12-03T09:19:17+05:30", "event": "error", "where": "signals", "error": "ValueError('If using all scalar values, you must pass an index')"}
