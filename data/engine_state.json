@@ -1,28 +1,65 @@
 {
   "day": "2026-12-03",
-  "position": null,
+  "position": {
+    "trade_id": "20261203-1220CE",
+    "signal_time": "2026-12-03T12:20:16+05:30",
+    "side": "CE",
+    "strike": 25550,
+    "expiry": "08-Dec-2026",
+    "days_to_expiry": 5,
+    "lots": 1,
+    "limit": 208.65,
+    "signal_ask": 208.65,
+    "entry_delta": 0.508,
+    "entry_theta_lot": -1418.5,
+    "entry_iv": 16.98,
+    "spot_at_signal": 25535.9,
+    "or_high": 25819.85,
+    "or_low": 25723.2,
+    "hour": 12,
+    "rule": "atm",
+    "feasibility": {
+      "target_gain_lot": 1356,
+      "theta_cost_to_exit": 172,
+      "theta_share": 0.13,
+      "iv_drop_to_erase_target": 1.73,
+      "nifty_move_needed": 41.1
+    },
+    "strategy": "Support/resistance bounce",
+    "why": "NIFTY touched 25,520, near the biggest put-OI level 25,500 (support), and bounced with a strong candle",
+    "entry": 207.6,
+    "fill_time": "2026-12-03T12:20:26+05:30",
+    "slippage": -1.05,
+    "last_bid": 205.55,
+    "last_bid_time": "03-Dec-2026 12:21:08",
+    "target": 228.36,
+    "stop": 197.22,
+    "mfe_pct": 0.0,
+    "mae_pct": -1.52
+  },
   "pending": null,
-  "trades_today": 2,
+  "trades_today": 3,
   "losses_today": 0,
   "breakouts": [
     "PE"
   ],
-  "last_bar": "2026-12-03T12:10:00+05:30",
+  "last_bar": "2026-12-03T12:15:00+05:30",
   "rejects_today": 0,
   "status": {
     "or_high": 25819.85,
     "or_low": 25723.2,
-    "close": 25525.45,
-    "bar": "12:10",
-    "status": "NIFTY 25,525 is below the opening range 25,723\u201325,820"
+    "close": 25539.75,
+    "bar": "12:15",
+    "status": "NIFTY 25,540 is below the opening range 25,723\u201325,820"
   },
   "heartbeat": "2026-11-11T11:39:23+05:30",
-  "heartbeat_exit": "2026-12-03T12:17:56+05:30",
-  "heartbeat_signal": "2026-12-03T12:17:16+05:30",
+  "heartbeat_exit": "2026-12-03T12:22:56+05:30",
+  "heartbeat_signal": "2026-12-03T12:20:17+05:30",
   "brief_day": "2026-12-03",
   "fired": {
     "ORB:PE": 1,
-    "PULL:PE": 1
+    "PULL:PE": 1,
+    "SR:CE": 1
   },
   "last_exit": "2026-12-03T11:36:46+05:30",
   "summary_day": "2026-12-02"
