@@ -1,19 +1,8 @@
 {
-  "day": "2026-12-02",
+  "day": "2026-12-03",
   "open": [],
-  "taken": [
-    "APARINDS",
-    "BIOCON",
-    "FORTIS"
-  ],
+  "taken": [],
   "cash_open": [],
   "cash_taken": [],
-  "alerted": [
-    "TVSMOTOR",
-    "TIINDIA",
-    "BHARTIARTL",
-    "LICHSGFIN",
-    "FORCEMOT",
-    "INDUSTOWER"
-  ]
+  "alerted": []
 }
