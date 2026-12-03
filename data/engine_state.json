@@ -7,18 +7,18 @@
   "breakouts": [
     "PE"
   ],
-  "last_bar": "2026-12-03T14:15:00+05:30",
+  "last_bar": "2026-12-03T14:20:00+05:30",
   "rejects_today": 0,
   "status": {
     "or_high": 25819.85,
     "or_low": 25723.2,
-    "close": 25583.45,
-    "bar": "14:15",
-    "status": "NIFTY 25,583 is below the opening range 25,723\u201325,820"
+    "close": 25592.9,
+    "bar": "14:20",
+    "status": "NIFTY 25,593 is below the opening range 25,723\u201325,820"
   },
   "heartbeat": "2026-11-11T11:39:23+05:30",
-  "heartbeat_exit": "2026-12-03T14:21:16+05:30",
-  "heartbeat_signal": "2026-12-03T14:21:16+05:30",
+  "heartbeat_exit": "2026-12-03T14:26:26+05:30",
+  "heartbeat_signal": "2026-12-03T14:26:16+05:30",
   "brief_day": "2026-12-03",
   "fired": {
     "ORB:PE": 1,
