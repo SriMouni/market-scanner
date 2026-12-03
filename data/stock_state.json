@@ -18,20 +18,7 @@
       "stop": 3420.97,
       "profit": 209,
       "loss": -174,
-      "last": 3416.5
-    },
-    {
-      "time": "2026-12-03T09:48:22+05:30",
-      "symbol": "SWIGGY",
-      "action": "SELL (short)",
-      "qty": 105,
-      "entry": 190.0,
-      "invest": 19950,
-      "target": 187.15,
-      "stop": 191.43,
-      "profit": 246,
-      "loss": -204,
-      "last": 187.77
+      "last": 3411.0
     }
   ],
   "cash_taken": [],
