@@ -1,8 +1,69 @@
 {
   "day": "2026-12-03",
-  "open": [],
-  "taken": [],
-  "cash_open": [],
+  "open": [
+    {
+      "time": "2026-12-03T09:48:22+05:30",
+      "symbol": "SWIGGY",
+      "side": "PE",
+      "contract": "SWIGGY 29 Dec 190 PE",
+      "expiry": "2026-12-29",
+      "strike": 190.0,
+      "iv": 42.0,
+      "lot": 1825,
+      "spot": 190.0,
+      "entry": 8.16,
+      "last_est": 8.08,
+      "last_spot": 190.0,
+      "target": 8.89,
+      "stop": 7.68
+    }
+  ],
+  "taken": [
+    "FORTIS",
+    "TRENT",
+    "SWIGGY"
+  ],
+  "cash_open": [
+    {
+      "time": "2026-12-03T09:48:22+05:30",
+      "symbol": "FORTIS",
+      "action": "BUY",
+      "qty": 24,
+      "entry": 827.5,
+      "invest": 19860,
+      "target": 839.91,
+      "stop": 821.29,
+      "profit": 244,
+      "loss": -203
+    },
+    {
+      "time": "2026-12-03T09:48:22+05:30",
+      "symbol": "TRENT",
+      "action": "SELL (short)",
+      "qty": 5,
+      "entry": 3395.5,
+      "invest": 16978,
+      "target": 3344.57,
+      "stop": 3420.97,
+      "profit": 209,
+      "loss": -174
+    },
+    {
+      "time": "2026-12-03T09:48:22+05:30",
+      "symbol": "SWIGGY",
+      "action": "SELL (short)",
+      "qty": 105,
+      "entry": 190.0,
+      "invest": 19950,
+      "target": 187.15,
+      "stop": 191.43,
+      "profit": 246,
+      "loss": -204
+    }
+  ],
   "cash_taken": [],
-  "alerted": []
+  "alerted": [
+    "AMBUJACEM",
+    "CANBK"
+  ]
 }
