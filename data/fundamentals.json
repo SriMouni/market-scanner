@@ -1,7 +1,7 @@
 {
   "DIVISLAB": {
-    "trailingPE": 92.45245,
-    "priceToBook": 17.267729,
+    "trailingPE": 100.063126,
+    "priceToBook": 18.689205,
     "returnOnEquity": 0.20131999,
     "returnOnAssets": 0.12897,
     "debtToEquity": 0.033,
@@ -10,8 +10,8 @@
     "revenueGrowth": 0.354,
     "earningsGrowth": 0.636,
     "heldPercentInsiders": 0.52002996,
-    "dividendYield": 0.27,
-    "marketCap": 3110362677248,
+    "dividendYield": 0.24,
+    "marketCap": 3366407110656,
     "profit_cagr": 12.078780055201644,
     "profit_history": [
       [
@@ -32,11 +32,11 @@
       ]
     ],
     "revenue_cagr": 10.975670295672879,
-    "fetched": 1795646406.6912377
+    "fetched": 1796313626.481082
   },
   "MOTHERSON": {
-    "trailingPE": 37.111607,
-    "priceToBook": 3.879413,
+    "trailingPE": 37.321426,
+    "priceToBook": 3.9013464,
     "returnOnEquity": 0.11201,
     "returnOnAssets": 0.04454,
     "debtToEquity": 47.731,
@@ -46,7 +46,7 @@
     "earningsGrowth": 0.423,
     "heldPercentInsiders": 0.59002,
     "dividendYield": 0.3,
-    "marketCap": 1767450476544,
+    "marketCap": 1777443274752,
     "profit_cagr": 37.16586011740266,
     "profit_history": [
       [
@@ -67,11 +67,11 @@
       ]
     ],
     "revenue_cagr": 17.095039272356715,
-    "fetched": 1795646410.1451325
+    "fetched": 1796313631.922967
   },
   "BOSCHLTD": {
-    "trailingPE": 52.81092,
-    "priceToBook": 18.899672,
+    "trailingPE": 56.405033,
+    "priceToBook": 20.548056,
     "returnOnEquity": 0.23295,
     "returnOnAssets": 0.08818,
     "debtToEquity": 2.68,
@@ -80,7 +80,7 @@
     "revenueGrowth": 0.597,
     "earningsGrowth": 0.516,
     "heldPercentInsiders": 0.70664,
-    "dividendYield": 0.55,
+    "dividendYield": 0.5,
     "marketCap": null,
     "profit_cagr": 24.835466911870483,
     "profit_history": [
@@ -102,11 +102,11 @@
       ]
     ],
     "revenue_cagr": 10.275313182858547,
-    "fetched": 1795646407.959489
+    "fetched": 1796313626.8486373
   },
   "TITAN": {
-    "trailingPE": 59.151836,
-    "priceToBook": 22.777687,
+    "trailingPE": 58.21532,
+    "priceToBook": 22.41706,
     "returnOnEquity": 0.45271,
     "returnOnAssets": 0.09661999,
     "debtToEquity": 218.562,
@@ -115,8 +115,8 @@
     "revenueGrowth": 0.101,
     "earningsGrowth": 1.136,
     "heldPercentInsiders": 0.60561,
-    "dividendYield": 0.32,
-    "marketCap": 4158478090240,
+    "dividendYield": 0.33,
+    "marketCap": 4092639313920,
     "profit_cagr": 16.0006707482786,
     "profit_history": [
       [
@@ -137,11 +137,11 @@
       ]
     ],
     "revenue_cagr": 29.23622602963414,
-    "fetched": 1795646410.8573616
+    "fetched": 1796313631.1830537
   },
   "TECHM": {
-    "trailingPE": 28.948889,
-    "priceToBook": 5.378177,
+    "trailingPE": 28.801027,
+    "priceToBook": 5.3507233,
     "returnOnEquity": 0.19186,
     "returnOnAssets": 0.1142,
     "debtToEquity": 7.249,
@@ -149,9 +149,9 @@
     "operatingMargins": 0.14089,
     "revenueGrowth": 0.156,
     "earningsGrowth": 0.325,
-    "heldPercentInsiders": 0.37076,
-    "dividendYield": 2.87,
-    "marketCap": 1596619096064,
+    "heldPercentInsiders": 0.37261,
+    "dividendYield": 2.81,
+    "marketCap": 1672899198976,
     "profit_cagr": -0.14094743522335973,
     "profit_history": [
       [
@@ -172,11 +172,11 @@
       ]
     ],
     "revenue_cagr": 2.1581233101096498,
-    "fetched": 1795646409.368069
+    "fetched": 1796313630.3558908
   },
   "ZYDUSLIFE": {
-    "trailingPE": 29.534052,
-    "priceToBook": 4.4313145,
+    "trailingPE": 28.812428,
+    "priceToBook": 4.3230414,
     "returnOnEquity": 0.14723,
     "returnOnAssets": 0.06373,
     "debtToEquity": 46.059,
@@ -186,7 +186,7 @@
     "earningsGrowth": -0.258,
     "heldPercentInsiders": 0.75184995,
     "dividendYield": 0.08,
-    "marketCap": 1232914743296,
+    "marketCap": 1202790203392,
     "profit_cagr": 36.994352967661,
     "profit_history": [
       [
@@ -207,11 +207,11 @@
       ]
     ],
     "revenue_cagr": 16.54811321293024,
-    "fetched": 1795646409.711545
+    "fetched": 1796313630.7621295
   },
   "ICICIBANK": {
-    "trailingPE": 20.139997,
-    "priceToBook": 3.0136588,
+    "trailingPE": 20.607048,
+    "priceToBook": 3.0191715,
     "returnOnEquity": 0.1649,
     "returnOnAssets": 0.02101,
     "debtToEquity": null,
@@ -219,9 +219,9 @@
     "operatingMargins": 0.29953,
     "revenueGrowth": 0.158,
     "earningsGrowth": 0.221,
-    "heldPercentInsiders": 0.03704,
-    "dividendYield": 0.76,
-    "marketCap": 11782782451712,
+    "heldPercentInsiders": 0.03703,
+    "dividendYield": 0.73,
+    "marketCap": 11806771773440,
     "profit_cagr": 16.780797644876188,
     "profit_history": [
       [
@@ -242,11 +242,11 @@
       ]
     ],
     "revenue_cagr": 18.113414743381927,
-    "fetched": 1795646408.7682018
+    "fetched": 1796313627.5694675
   },
   "TVSMOTOR": {
-    "trailingPE": 57.23153,
-    "priceToBook": 19.302433,
+    "trailingPE": 54.50031,
+    "priceToBook": 18.381275,
     "returnOnEquity": 0.3723,
     "returnOnAssets": 0.08831,
     "debtToEquity": 320.877,
@@ -277,11 +277,11 @@
       ]
     ],
     "revenue_cagr": 20.207407485564268,
-    "fetched": 1795646408.321119
+    "fetched": 1796313629.2476635
   },
   "ETERNAL": {
-    "trailingPE": 701.3208,
-    "priceToBook": 10.611511,
+    "trailingPE": 722.98083,
+    "priceToBook": 10.732842,
     "returnOnEquity": 0.01588,
     "returnOnAssets": 0.00189,
     "debtToEquity": 18.412,
@@ -291,7 +291,7 @@
     "earningsGrowth": 0.857,
     "heldPercentInsiders": 0.26578,
     "dividendYield": 0.0,
-    "marketCap": 3424388382720,
+    "marketCap": 3463542734848,
     "profit_cagr": null,
     "profit_history": [
       [
@@ -312,11 +312,11 @@
       ]
     ],
     "revenue_cagr": 97.70414165813189,
-    "fetched": 1795646407.670678
+    "fetched": 1796313627.9445946
   },
   "UNIONBANK": {
-    "trailingPE": 7.40805,
-    "priceToBook": 1.1422122,
+    "trailingPE": 7.075375,
+    "priceToBook": 1.1098449,
     "returnOnEquity": 0.16291,
     "returnOnAssets": 0.0141199995,
     "debtToEquity": null,
@@ -325,8 +325,8 @@
     "revenueGrowth": 0.156,
     "earningsGrowth": 0.293,
     "heldPercentInsiders": 0.74757004,
-    "dividendYield": 2.4,
-    "marketCap": 1629774807040,
+    "dividendYield": 2.36,
+    "marketCap": 1583591456768,
     "profit_cagr": 31.670276057851645,
     "profit_history": [
       [
@@ -347,11 +347,11 @@
       ]
     ],
     "revenue_cagr": 7.64447174106484,
-    "fetched": 1795646409.1037169
+    "fetched": 1796313629.910183
   },
   "KOTAKBANK": {
-    "trailingPE": 23.586655,
-    "priceToBook": 2.596409,
+    "trailingPE": 23.973585,
+    "priceToBook": 2.6390023,
     "returnOnEquity": 0.11835,
     "returnOnAssets": 0.02108,
     "debtToEquity": null,
@@ -361,7 +361,7 @@
     "earningsGrowth": 0.262,
     "heldPercentInsiders": 0.28454,
     "dividendYield": 0.13,
-    "marketCap": 5063992934400,
+    "marketCap": 5147065843712,
     "profit_cagr": 8.923950945073944,
     "profit_history": [
       [
@@ -382,11 +382,11 @@
       ]
     ],
     "revenue_cagr": 14.123421371444977,
-    "fetched": 1795646407.2667227
+    "fetched": 1796313627.1649911
   },
   "TORNTPHARM": {
-    "trailingPE": 82.69425,
-    "priceToBook": 10.127035,
+    "trailingPE": 87.392204,
+    "priceToBook": 10.481808,
     "returnOnEquity": 0.15653,
     "returnOnAssets": 0.0802,
     "debtToEquity": 76.781,
@@ -395,8 +395,8 @@
     "revenueGrowth": 0.508,
     "earningsGrowth": -0.195,
     "heldPercentInsiders": 0.63271,
-    "dividendYield": 0.8,
-    "marketCap": 1862090883072,
+    "dividendYield": 0.75,
+    "marketCap": 1927323975680,
     "profit_cagr": 20.215483995583906,
     "profit_history": [
       [
@@ -417,7 +417,7 @@
       ]
     ],
     "revenue_cagr": 13.269297536029146,
-    "fetched": 1795646411.1992836
+    "fetched": 1796313628.8739793
   },
   "ADANIPORTS": {
     "trailingPE": 32.515022,
@@ -455,8 +455,8 @@
     "fetched": 1794375595.05043
   },
   "PNB": {
-    "trailingPE": 7.48665,
-    "priceToBook": 1.0614166,
+    "trailingPE": 7.34005,
+    "priceToBook": 1.0406325,
     "returnOnEquity": 0.15059,
     "returnOnAssets": 0.01132,
     "debtToEquity": null,
@@ -466,7 +466,7 @@
     "earningsGrowth": 0.15,
     "heldPercentInsiders": 0.70079005,
     "dividendYield": 2.0,
-    "marketCap": 1707966201856,
+    "marketCap": 1674521739264,
     "profit_cagr": 76.44139288904096,
     "profit_history": [
       [
@@ -487,7 +487,7 @@
       ]
     ],
     "revenue_cagr": 9.965114951410104,
-    "fetched": 1795646406.9633448
+    "fetched": 1796313628.3264503
   },
   "ABB": {
     "trailingPE": 92.853325,
@@ -630,8 +630,8 @@
     "fetched": 1794375601.515697
   },
   "APOLLOHOSP": {
-    "trailingPE": 59.466717,
-    "priceToBook": 12.607794,
+    "trailingPE": 59.911892,
+    "priceToBook": 12.72167,
     "returnOnEquity": 0.22528,
     "returnOnAssets": 0.09115,
     "debtToEquity": 73.041,
@@ -641,7 +641,7 @@
     "earningsGrowth": 0.319,
     "heldPercentInsiders": 0.28386,
     "dividendYield": 0.22,
-    "marketCap": 1337197330432,
+    "marketCap": 1349275222016,
     "profit_cagr": 33.336300616284454,
     "profit_history": [
       [
@@ -662,7 +662,7 @@
       ]
     ],
     "revenue_cagr": 14.846702644087806,
-    "fetched": 1795646410.4981506
+    "fetched": 1796313629.6160297
   },
   "GAIL": {
     "trailingPE": 9.765625,
@@ -793,8 +793,8 @@
     "fetched": 1794375606.281377
   },
   "EICHERMOT": {
-    "trailingPE": 37.58335,
-    "priceToBook": 8.649009,
+    "trailingPE": 37.581055,
+    "priceToBook": 8.648479,
     "returnOnEquity": 0.24888,
     "returnOnAssets": 0.10521,
     "debtToEquity": 1.984,
@@ -804,7 +804,7 @@
     "earningsGrowth": 0.148,
     "heldPercentInsiders": 0.51465,
     "dividendYield": 1.01,
-    "marketCap": 2243740303360,
+    "marketCap": 2243603202048,
     "profit_cagr": 23.697524323492836,
     "profit_history": [
       [
@@ -825,11 +825,11 @@
       ]
     ],
     "revenue_cagr": 17.467525148496698,
-    "fetched": 1795482491.2916787
+    "fetched": 1796313632.3642542
   },
   "CUPID": {
-    "trailingPE": 293.08002,
-    "priceToBook": 87.51792,
+    "trailingPE": 343.32,
+    "priceToBook": 102.52031,
     "returnOnEquity": 0.35902,
     "returnOnAssets": 0.18871,
     "debtToEquity": 20.193,
@@ -839,7 +839,7 @@
     "earningsGrowth": 1.303,
     "heldPercentInsiders": 0.64426005,
     "dividendYield": 0.0,
-    "marketCap": 492616482816,
+    "marketCap": 577061126144,
     "profit_cagr": 50.76600371557809,
     "profit_history": [
       [
@@ -860,11 +860,11 @@
       ]
     ],
     "revenue_cagr": 31.1738619903021,
-    "fetched": 1795646412.004985
+    "fetched": 1796313632.7076395
   },
   "LAURUSLABS": {
-    "trailingPE": 99.273605,
-    "priceToBook": 21.93354,
+    "trailingPE": 103.026634,
+    "priceToBook": 22.762735,
     "returnOnEquity": 0.23973,
     "returnOnAssets": 0.112799995,
     "debtToEquity": 42.471,
@@ -874,7 +874,7 @@
     "earningsGrowth": 1.26,
     "heldPercentInsiders": 0.32029,
     "dividendYield": 0.08,
-    "marketCap": 1329167990784,
+    "marketCap": 1379417063424,
     "profit_cagr": 4.000924612741641,
     "profit_history": [
       [
@@ -895,11 +895,11 @@
       ]
     ],
     "revenue_cagr": 3.77430071243563,
-    "fetched": 1795646412.879114
+    "fetched": 1796313633.0979652
   },
   "SANSERA": {
-    "trailingPE": 76.49878,
-    "priceToBook": 9.490456,
+    "trailingPE": 81.526726,
+    "priceToBook": 10.235825,
     "returnOnEquity": null,
     "returnOnAssets": null,
     "debtToEquity": 19.023,
@@ -907,9 +907,9 @@
     "operatingMargins": 0.12681,
     "revenueGrowth": 0.333,
     "earningsGrowth": 0.383,
-    "heldPercentInsiders": 0.29035,
-    "dividendYield": 0.09,
-    "marketCap": 293893996544,
+    "heldPercentInsiders": 0.29022,
+    "dividendYield": 0.08,
+    "marketCap": 317125754880,
     "profit_cagr": 30.38975732297957,
     "profit_history": [
       [
@@ -930,11 +930,11 @@
       ]
     ],
     "revenue_cagr": 14.822008520868435,
-    "fetched": 1795646413.2277846
+    "fetched": 1796313633.9787898
   },
   "RUBICON": {
-    "trailingPE": 85.58,
-    "priceToBook": 19.989021,
+    "trailingPE": 97.7806,
+    "priceToBook": 22.484732,
     "returnOnEquity": 0.31252,
     "returnOnAssets": 0.12189999,
     "debtToEquity": 35.027,
@@ -942,9 +942,9 @@
     "operatingMargins": 0.21094999,
     "revenueGrowth": 0.399,
     "earningsGrowth": 0.559,
-    "heldPercentInsiders": 0.69149,
-    "dividendYield": 0.09,
-    "marketCap": 283336736768,
+    "heldPercentInsiders": 0.70352995,
+    "dividendYield": 0.08,
+    "marketCap": 318712446976,
     "profit_cagr": null,
     "profit_history": [
       [
@@ -953,11 +953,11 @@
       ]
     ],
     "revenue_cagr": 36.62382882541606,
-    "fetched": 1795646413.5535998
+    "fetched": 1796313634.8541546
   },
   "CPPLUS": {
-    "trailingPE": 83.6257,
-    "priceToBook": 13.570159,
+    "trailingPE": 86.11575,
+    "priceToBook": 13.974226,
     "returnOnEquity": 0.22564,
     "returnOnAssets": 0.104540005,
     "debtToEquity": 11.377,
@@ -967,7 +967,7 @@
     "earningsGrowth": 1.511,
     "heldPercentInsiders": 0.74060994,
     "dividendYield": 0.04,
-    "marketCap": 515811770368,
+    "marketCap": 531170656256,
     "profit_cagr": 50.329106079051215,
     "profit_history": [
       [
@@ -988,11 +988,11 @@
       ]
     ],
     "revenue_cagr": 22.673760548993236,
-    "fetched": 1795646413.8909552
+    "fetched": 1796313636.7009354
   },
   "ATHERENERG": {
     "trailingPE": null,
-    "priceToBook": 18.344408,
+    "priceToBook": 19.384174,
     "returnOnEquity": -0.066989996,
     "returnOnAssets": -0.03716,
     "debtToEquity": 22.455,
@@ -1000,9 +1000,9 @@
     "operatingMargins": -0.07044,
     "revenueGrowth": 0.629,
     "earningsGrowth": null,
-    "heldPercentInsiders": 0.53723,
+    "heldPercentInsiders": 0.537,
     "dividendYield": 0.0,
-    "marketCap": 743358332928,
+    "marketCap": 785832411136,
     "profit_cagr": null,
     "profit_history": [
       [
@@ -1023,11 +1023,11 @@
       ]
     ],
     "revenue_cagr": 27.199636224445122,
-    "fetched": 1795646412.373455
+    "fetched": 1796313633.5275884
   },
   "WELSPUNLIV": {
-    "trailingPE": 60.5186,
-    "priceToBook": 5.128695,
+    "trailingPE": 63.271736,
+    "priceToBook": 5.397211,
     "returnOnEquity": 0.088479996,
     "returnOnAssets": 0.04064,
     "debtToEquity": 47.296,
@@ -1036,8 +1036,8 @@
     "revenueGrowth": 0.163,
     "earningsGrowth": 12.846,
     "heldPercentInsiders": 0.66375,
-    "dividendYield": 0.04,
-    "marketCap": 260375445504,
+    "dividendYield": 0.03,
+    "marketCap": 274007556096,
     "profit_cagr": 0.9317925946917383,
     "profit_history": [
       [
@@ -1058,7 +1058,7 @@
       ]
     ],
     "revenue_cagr": 5.6892280796386085,
-    "fetched": 1795646414.2906058
+    "fetched": 1796313634.469702
   },
   "GLAND": {
     "trailingPE": 46.91371,
@@ -1096,8 +1096,8 @@
     "fetched": 1796147204.9938624
   },
   "SAILIFE": {
-    "trailingPE": 102.349266,
-    "priceToBook": 14.213941,
+    "trailingPE": 105.551765,
+    "priceToBook": 14.658693,
     "returnOnEquity": 0.15177,
     "returnOnAssets": 0.08567,
     "debtToEquity": 23.049,
@@ -1107,7 +1107,7 @@
     "earningsGrowth": 0.165,
     "heldPercentInsiders": 0.36263,
     "dividendYield": 0.0,
-    "marketCap": 382302191616,
+    "marketCap": 394264379392,
     "profit_cagr": 226.88661246747603,
     "profit_history": [
       [
@@ -1128,11 +1128,11 @@
       ]
     ],
     "revenue_cagr": 21.310344962902008,
-    "fetched": 1795646414.5896785
+    "fetched": 1796313635.1899223
   },
   "SONACOMS": {
-    "trailingPE": 73.59583,
-    "priceToBook": 8.5824375,
+    "trailingPE": 80.75,
+    "priceToBook": 9.416726,
     "returnOnEquity": 0.11879,
     "returnOnAssets": 0.075619996,
     "debtToEquity": 10.085,
@@ -1140,9 +1140,9 @@
     "operatingMargins": 0.17491,
     "revenueGrowth": 0.349,
     "earningsGrowth": 0.288,
-    "heldPercentInsiders": 0.27847,
-    "dividendYield": 0.41,
-    "marketCap": 552496726016,
+    "heldPercentInsiders": 0.27835,
+    "dividendYield": 0.38,
+    "marketCap": 606461100032,
     "profit_cagr": 17.43336469697705,
     "profit_history": [
       [
@@ -1163,7 +1163,7 @@
       ]
     ],
     "revenue_cagr": 18.825852886963034,
-    "fetched": 1795646415.2641478
+    "fetched": 1796313635.9775121
   },
   "SHYAMMETL": {
     "trailingPE": 27.296244,
@@ -1236,8 +1236,8 @@
     "fetched": 1795646415.889724
   },
   "PVRINOX": {
-    "trailingPE": 39.096523,
-    "priceToBook": 2.2690375,
+    "trailingPE": 38.09698,
+    "priceToBook": 2.2110271,
     "returnOnEquity": 0.06,
     "returnOnAssets": 0.04524,
     "debtToEquity": 85.371,
@@ -1245,9 +1245,9 @@
     "operatingMargins": 0.15903,
     "revenueGrowth": 0.155,
     "earningsGrowth": 1.492,
-    "heldPercentInsiders": 0.28384,
+    "heldPercentInsiders": 0.28364,
     "dividendYield": 0.0,
-    "marketCap": 164316725248,
+    "marketCap": 160228474880,
     "profit_cagr": null,
     "profit_history": [
       [
@@ -1268,7 +1268,7 @@
       ]
     ],
     "revenue_cagr": 20.896014413671793,
-    "fetched": 1795646414.963214
+    "fetched": 1796313636.3448207
   },
   "HONASA": {
     "trailingPE": 62.017345,
@@ -1969,5 +1969,40 @@
     ],
     "revenue_cagr": 11.916250682385199,
     "fetched": 1796147204.6640313
+  },
+  "DRREDDY": {
+    "trailingPE": 41.827927,
+    "priceToBook": 3.0308914,
+    "returnOnEquity": 0.07342,
+    "returnOnAssets": 0.03366,
+    "debtToEquity": 18.565,
+    "profitMargins": 0.08485,
+    "operatingMargins": 0.09115,
+    "revenueGrowth": -0.015,
+    "earningsGrowth": -0.357,
+    "heldPercentInsiders": 0.31111,
+    "dividendYield": 0.59,
+    "marketCap": 1171308019712,
+    "profit_cagr": -1.6674294475082507,
+    "profit_history": [
+      [
+        "2026-03-31",
+        42850000000.0
+      ],
+      [
+        "2025-03-31",
+        56544000000.0
+      ],
+      [
+        "2024-03-31",
+        55684000000.0
+      ],
+      [
+        "2023-03-31",
+        45067000000.0
+      ]
+    ],
+    "revenue_cagr": 10.962715603768824,
+    "fetched": 1796313631.5655959
   }
 }
