@@ -18,7 +18,7 @@
       "stop": 1432.87,
       "profit": 230,
       "loss": -192,
-      "last": 1445.1
+      "last": 1454.0
     },
     {
       "time": "2026-12-04T10:18:03+05:30",
@@ -31,20 +31,7 @@
       "stop": 86.26,
       "profit": 245,
       "loss": -204,
-      "last": 86.96
-    },
-    {
-      "time": "2026-12-04T10:18:03+05:30",
-      "symbol": "KAYNES",
-      "action": "SELL (short)",
-      "qty": 7,
-      "entry": 2794.0,
-      "invest": 19558,
-      "target": 2752.09,
-      "stop": 2814.96,
-      "profit": 241,
-      "loss": -200,
-      "last": 2795.9
+      "last": 87.04
     }
   ],
   "cash_taken": [],
