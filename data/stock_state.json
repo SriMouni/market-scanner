@@ -1,19 +1,51 @@
 {
-  "day": "2026-12-03",
+  "day": "2026-12-04",
   "open": [],
   "taken": [
-    "FORTIS",
-    "TRENT",
-    "SWIGGY"
+    "AXISBANK",
+    "IDFCFIRSTB",
+    "KAYNES"
   ],
-  "cash_open": [],
+  "cash_open": [
+    {
+      "time": "2026-12-04T10:18:03+05:30",
+      "symbol": "AXISBANK",
+      "action": "BUY",
+      "qty": 13,
+      "entry": 1443.7,
+      "invest": 18768,
+      "target": 1465.36,
+      "stop": 1432.87,
+      "profit": 230,
+      "loss": -192
+    },
+    {
+      "time": "2026-12-04T10:18:03+05:30",
+      "symbol": "IDFCFIRSTB",
+      "action": "BUY",
+      "qty": 230,
+      "entry": 86.91,
+      "invest": 19989,
+      "target": 88.21,
+      "stop": 86.26,
+      "profit": 245,
+      "loss": -204
+    },
+    {
+      "time": "2026-12-04T10:18:03+05:30",
+      "symbol": "KAYNES",
+      "action": "SELL (short)",
+      "qty": 7,
+      "entry": 2794.0,
+      "invest": 19558,
+      "target": 2752.09,
+      "stop": 2814.96,
+      "profit": 241,
+      "loss": -200
+    }
+  ],
   "cash_taken": [],
   "alerted": [
-    "AMBUJACEM",
-    "CANBK",
-    "ULTRACEMCO",
-    "FORCEMOT",
-    "AMBER",
-    "APARINDS"
+    "BANKINDIA"
   ]
 }
