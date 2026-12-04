@@ -18,20 +18,7 @@
       "stop": 1432.87,
       "profit": 230,
       "loss": -192,
-      "last": 1456.2
-    },
-    {
-      "time": "2026-12-04T10:18:03+05:30",
-      "symbol": "IDFCFIRSTB",
-      "action": "BUY",
-      "qty": 230,
-      "entry": 86.91,
-      "invest": 19989,
-      "target": 88.21,
-      "stop": 86.26,
-      "profit": 245,
-      "loss": -204,
-      "last": 87.19
+      "last": 1457.6
     }
   ],
   "cash_taken": [],
