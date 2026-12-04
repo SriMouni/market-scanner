@@ -6,21 +6,7 @@
     "IDFCFIRSTB",
     "KAYNES"
   ],
-  "cash_open": [
-    {
-      "time": "2026-12-04T10:18:03+05:30",
-      "symbol": "AXISBANK",
-      "action": "BUY",
-      "qty": 13,
-      "entry": 1443.7,
-      "invest": 18768,
-      "target": 1465.36,
-      "stop": 1432.87,
-      "profit": 230,
-      "loss": -192,
-      "last": 1447.9
-    }
-  ],
+  "cash_open": [],
   "cash_taken": [],
   "alerted": [
     "BANKINDIA",
