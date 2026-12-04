@@ -98,3 +98,9 @@
 {"ts": "2026-12-04T10:59:02+05:30", "event": "error", "where": "signals", "error": "RuntimeError('NSE fetch failed: https://www.nseindia.com/api/option-chain-contract-info?symbol=NIFTY')"}
 {"ts": "2026-12-04T11:00:02+05:30", "event": "error", "where": "signals", "error": "RuntimeError('NSE fetch failed: https://www.nseindia.com/api/option-chain-contract-info?symbol=NIFTY')"}
 {"ts": "2026-12-04T11:01:02+05:30", "event": "error", "where": "signals", "error": "RuntimeError('NSE fetch failed: https://www.nseindia.com/api/option-chain-contract-info?symbol=NIFTY')"}
+{"ts": "2026-12-04T11:02:02+05:30", "event": "error", "where": "signals", "error": "RuntimeError('NSE fetch failed: https://www.nseindia.com/api/option-chain-contract-info?symbol=NIFTY')"}
+{"ts": "2026-12-04T11:03:02+05:30", "event": "error", "where": "signals", "error": "RuntimeError('NSE fetch failed: https://www.nseindia.com/api/option-chain-contract-info?symbol=NIFTY')"}
+{"ts": "2026-12-04T11:04:02+05:30", "event": "error", "where": "signals", "error": "RuntimeError('NSE fetch failed: https://www.nseindia.com/api/option-chain-contract-info?symbol=NIFTY')"}
+{"ts": "2026-12-04T11:05:02+05:30", "event": "error", "where": "signals", "error": "RuntimeError('NSE fetch failed: https://www.nseindia.com/api/option-chain-contract-info?symbol=NIFTY')"}
+{"ts": "2026-12-04T11:06:02+05:30", "event": "error", "where": "signals", "error": "RuntimeError('NSE fetch failed: https://www.nseindia.com/api/option-chain-contract-info?symbol=NIFTY')"}
+{"ts": "2026-12-04T11:07:02+05:30", "event": "error", "where": "signals", "error": "RuntimeError('NSE fetch failed: https://www.nseindia.com/api/option-chain-contract-info?symbol=NIFTY')"}
