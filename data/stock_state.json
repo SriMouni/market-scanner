@@ -17,7 +17,8 @@
       "target": 1465.36,
       "stop": 1432.87,
       "profit": 230,
-      "loss": -192
+      "loss": -192,
+      "last": 1448.5
     },
     {
       "time": "2026-12-04T10:18:03+05:30",
@@ -29,7 +30,8 @@
       "target": 88.21,
       "stop": 86.26,
       "profit": 245,
-      "loss": -204
+      "loss": -204,
+      "last": 86.84
     },
     {
       "time": "2026-12-04T10:18:03+05:30",
@@ -41,11 +43,16 @@
       "target": 2752.09,
       "stop": 2814.96,
       "profit": 241,
-      "loss": -200
+      "loss": -200,
+      "last": 2793.0
     }
   ],
   "cash_taken": [],
   "alerted": [
-    "BANKINDIA"
+    "BANKINDIA",
+    "RBLBANK",
+    "BANKBARODA",
+    "HCLTECH",
+    "ACUTAAS"
   ]
 }
