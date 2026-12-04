@@ -1341,8 +1341,8 @@
     "fetched": 1794382756.193017
   },
   "AETHER": {
-    "trailingPE": 89.32773,
-    "priceToBook": 8.703439,
+    "trailingPE": 98.36048,
+    "priceToBook": 9.578491,
     "returnOnEquity": 0.10127,
     "returnOnAssets": 0.06381,
     "debtToEquity": 26.031,
@@ -1352,7 +1352,7 @@
     "earningsGrowth": 0.256,
     "heldPercentInsiders": 0.76561,
     "dividendYield": 0.0,
-    "marketCap": 225800273920,
+    "marketCap": 248502435840,
     "profit_cagr": 18.94456123677064,
     "profit_history": [
       [
@@ -1373,7 +1373,7 @@
       ]
     ],
     "revenue_cagr": 20.239797552692316,
-    "fetched": 1795732230.0801492
+    "fetched": 1796420072.5948129
   },
   "AUROPHARMA": {
     "trailingPE": 26.340332,
