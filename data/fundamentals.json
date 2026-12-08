@@ -665,8 +665,8 @@
     "fetched": 1796313629.6160297
   },
   "GAIL": {
-    "trailingPE": 9.765625,
-    "priceToBook": 1.2741321,
+    "trailingPE": 10.229688,
+    "priceToBook": 1.3346789,
     "returnOnEquity": 0.13597,
     "returnOnAssets": 0.06761,
     "debtToEquity": 24.939,
@@ -675,8 +675,8 @@
     "revenueGrowth": 0.326,
     "earningsGrowth": 1.393,
     "heldPercentInsiders": 0.58984,
-    "dividendYield": 2.96,
-    "marketCap": 1232827449344,
+    "dividendYield": 2.86,
+    "marketCap": 1291411390464,
     "profit_cagr": 10.525172279057893,
     "profit_history": [
       [
@@ -696,8 +696,7 @@
         56160000000.0
       ]
     ],
-    "revenue_cagr": -0.8622469851381598,
-    "fetched": 1795646411.7105122
+    "fetched": 1796699206.5525177
   },
   "JSWSTEEL": {
     "trailingPE": 11.630266,
@@ -1201,8 +1200,8 @@
     "fetched": 1794382755.0497446
   },
   "ANANDRATHI": {
-    "trailingPE": 87.69344,
-    "priceToBook": 30.664177,
+    "trailingPE": 89.904205,
+    "priceToBook": 31.437223,
     "returnOnEquity": 0.42988998,
     "returnOnAssets": 0.28133,
     "debtToEquity": 5.337,
@@ -1211,8 +1210,8 @@
     "revenueGrowth": 0.161,
     "earningsGrowth": -0.119,
     "heldPercentInsiders": 0.27582002,
-    "dividendYield": 0.32,
-    "marketCap": 395178213376,
+    "dividendYield": 0.31,
+    "marketCap": 405140668416,
     "profit_cagr": 32.96771749939471,
     "profit_history": [
       [
@@ -1232,8 +1231,7 @@
         1684067000.0
       ]
     ],
-    "revenue_cagr": 27.935484982508683,
-    "fetched": 1795646415.889724
+    "fetched": 1796699207.1693156
   },
   "PVRINOX": {
     "trailingPE": 38.09698,
@@ -1726,8 +1724,8 @@
     "fetched": 1794455598.4813497
   },
   "DLF": {
-    "trailingPE": 43.6795,
-    "priceToBook": 4.3795404,
+    "trailingPE": 42.62473,
+    "priceToBook": 4.273783,
     "returnOnEquity": 0.10311,
     "returnOnAssets": 0.00708,
     "debtToEquity": 0.69,
@@ -1736,8 +1734,8 @@
     "revenueGrowth": -0.233,
     "earningsGrowth": 0.101,
     "heldPercentInsiders": 0.74142,
-    "dividendYield": 0.99,
-    "marketCap": 1993739730944,
+    "dividendYield": 1.0,
+    "marketCap": 1945594888192,
     "profit_cagr": 29.435304705700325,
     "profit_history": [
       [
@@ -1757,8 +1755,7 @@
         20358252000.0
       ]
     ],
-    "revenue_cagr": 11.317235861499086,
-    "fetched": 1795817658.5083506
+    "fetched": 1796699206.3000536
   },
   "SOLARINDS": {
     "trailingPE": 77.3118,
@@ -2004,5 +2001,39 @@
     ],
     "revenue_cagr": 10.962715603768824,
     "fetched": 1796313631.5655959
+  },
+  "AXISBANK": {
+    "trailingPE": 15.172702,
+    "priceToBook": 1.9571737,
+    "returnOnEquity": 0.13885,
+    "returnOnAssets": 0.015620001,
+    "debtToEquity": null,
+    "profitMargins": 0.37017,
+    "operatingMargins": 0.45926997,
+    "revenueGrowth": 0.211,
+    "earningsGrowth": 0.39,
+    "heldPercentInsiders": 0.03601,
+    "dividendYield": 0.07,
+    "marketCap": 4530083201024,
+    "profit_cagr": 34.605620932767664,
+    "profit_history": [
+      [
+        "2026-03-31",
+        263848500000.0
+      ],
+      [
+        "2025-03-31",
+        280551100000.0
+      ],
+      [
+        "2024-03-31",
+        263862000000.0
+      ],
+      [
+        "2023-03-31",
+        108184500000.0
+      ]
+    ],
+    "fetched": 1796699206.8353987
   }
 }
