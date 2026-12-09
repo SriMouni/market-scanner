@@ -1863,8 +1863,8 @@
     "fetched": 1795732229.6544864
   },
   "HAL": {
-    "trailingPE": 35.330826,
-    "priceToBook": 8.003575,
+    "trailingPE": 38.399834,
+    "priceToBook": 8.368411,
     "returnOnEquity": 0.23639,
     "returnOnAssets": 0.03339,
     "debtToEquity": 0.023,
@@ -1873,8 +1873,8 @@
     "revenueGrowth": 0.149,
     "earningsGrowth": 0.159,
     "heldPercentInsiders": 0.71639,
-    "dividendYield": 0.89,
-    "marketCap": 3521100120064,
+    "dividendYield": 0.83,
+    "marketCap": 3681606172672,
     "profit_cagr": 16.081148758206698,
     "profit_history": [
       [
@@ -1894,8 +1894,7 @@
         58277400000.0
       ]
     ],
-    "revenue_cagr": 6.443681948723912,
-    "fetched": 1796097810.7698846
+    "fetched": 1796775306.5567997
   },
   "BAJAJHLDNG": {
     "trailingPE": 15.151696,
@@ -2035,5 +2034,39 @@
       ]
     ],
     "fetched": 1796699206.8353987
+  },
+  "NAVINFLUOR": {
+    "trailingPE": 64.33243,
+    "priceToBook": 13.117536,
+    "returnOnEquity": 0.22584999,
+    "returnOnAssets": 0.12457,
+    "debtToEquity": 27.964,
+    "profitMargins": 0.22395,
+    "operatingMargins": 0.30571,
+    "revenueGrowth": 0.57,
+    "earningsGrowth": 0.806,
+    "heldPercentInsiders": 0.28581,
+    "dividendYield": 0.14,
+    "marketCap": 585693724672,
+    "profit_cagr": 20.93295309218628,
+    "profit_history": [
+      [
+        "2026-03-31",
+        6635500000.0
+      ],
+      [
+        "2025-03-31",
+        2885800000.0
+      ],
+      [
+        "2024-03-31",
+        2705000000.0
+      ],
+      [
+        "2023-03-31",
+        3751800000.0
+      ]
+    ],
+    "fetched": 1796775306.788479
   }
 }
