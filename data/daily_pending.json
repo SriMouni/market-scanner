@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "picks": [
     {
       "why": [
-        "Futures fell 5.36% while open interest grew 66.9%: new sellers are entering (short build-up).",
-        "ADANIPOWER closed at \u20b9186.86 and below 20-day avg \u20b9205, so the move is with the trend, not against it.",
-        "Strike 187.5 is near the money (delta -0.48): it moves about \u20b90.48 for each \u20b91 in ADANIPOWER.",
-        "Liquid: 6,000 contracts traded, open interest 2,243,600 shares, so you can get in and out.",
-        "21 days to expiry, so time decay is slower than for an expiry-week option."
+        "Futures fell 6.77% while open interest grew 14.0%: new sellers are entering (short build-up).",
+        "DIXON closed at \u20b912,893.61 and below 20-day avg \u20b913,061, so the move is with the trend, not against it.",
+        "Strike 13000 is near the money (delta -0.49): it moves about \u20b90.49 for each \u20b91 in DIXON.",
+        "Liquid: 21,071 contracts traded, open interest 166,400 shares, so you can get in and out.",
+        "20 days to expiry, so time decay is slower than for an expiry-week option."
       ],
       "scenarios": [
         {
           "move": -3,
-          "price": 10.79,
-          "pct": 35.5,
-          "pnl_lot": 9907
+          "price": 829.0,
+          "pct": 31.3,
+          "pnl_lot": 9749
         },
         {
           "move": -2,
-          "price": 9.71,
-          "pct": 22.0,
-          "pnl_lot": 6103
+          "price": 753.88,
+          "pct": 19.4,
+          "pnl_lot": 6000
         },
         {
           "move": -1,
-          "price": 8.71,
-          "pct": 9.5,
-          "pnl_lot": 2553
+          "price": 683.32,
+          "pct": 8.3,
+          "pnl_lot": 2479
         },
         {
           "move": 0,
-          "price": 7.78,
+          "price": 617.32,
           "pct": -2.2,
-          "pnl_lot": -742
+          "pnl_lot": -815
         },
         {
           "move": 1,
-          "price": 6.92,
-          "pct": -13.0,
-          "pnl_lot": -3786
+          "price": 555.83,
+          "pct": -11.9,
+          "pnl_lot": -3883
         },
         {
           "move": 2,
-          "price": 6.13,
-          "pct": -22.9,
-          "pnl_lot": -6582
+          "price": 498.81,
+          "pct": -21.0,
+          "pnl_lot": -6729
         },
         {
           "move": 3,
-          "price": 5.41,
-          "pct": -32.0,
-          "pnl_lot": -9138
+          "price": 446.14,
+          "pct": -29.3,
+          "pnl_lot": -9357
         }
       ],
       "chart": {
@@ -65,136 +65,8 @@
             "name": "Speed",
             "ok": true,
             "text": "Falling at a steady pace, not overdone",
-            "tech": "RSI 44",
-            "value": 44.3
-          },
-          {
-            "name": "Who's winning",
-            "ok": true,
-            "tech": "MACD",
-            "text": "Sellers are winning and getting stronger"
-          },
-          {
-            "name": "Last move",
-            "ok": true,
-            "text": "In the last day, the price closed a bit higher",
-            "tech": "candle: green candle",
-            "pattern": "green candle"
-          },
-          {
-            "name": "Room to move",
-            "ok": true,
-            "text": "There's room to fall before \u20b9194.0, where it bounced before (1.9% away)",
-            "tech": "support/resistance"
-          }
-        ],
-        "passed": 5,
-        "verdict": "strong",
-        "rsi": 44.3,
-        "pattern": "green candle",
-        "resistance": 216.16,
-        "support": 194.0
-      },
-      "days": 21,
-      "gamma": 0.01987,
-      "vega_lot": 634,
-      "opt_oi_chg": 2037700,
-      "opt_chg": 202.7,
-      "fut_oi": 330536950,
-      "breakeven": 179.54,
-      "max_loss_lot": 28258,
-      "need_move": 1.66,
-      "need_move_pct": 0.89,
-      "symbol": "ADANIPOWER",
-      "side": "PE",
-      "contract": "ADANIPOWER 29 Dec 187.5 PE",
-      "expiry": "2026-12-29",
-      "strike": 187.5,
-      "entry": 7.96,
-      "target": 8.76,
-      "stop": 7.56,
-      "lot": 3550,
-      "cost_per_lot": 28258,
-      "profit_per_lot": 2706,
-      "loss_per_lot": -1524,
-      "delta": -0.48,
-      "theta_lot": -613,
-      "iv": 44.7,
-      "oi": 2243600,
-      "volume": 6000,
-      "spot": 186.86,
-      "price_chg": -5.36,
-      "oi_chg": 66.9,
-      "buildup": "Short build-up",
-      "trend": "below 20-day avg \u20b9205",
-      "affordable": false
-    },
-    {
-      "why": [
-        "Futures rose 10.22% while open interest grew 7.5%: new buyers are entering (long build-up).",
-        "DATAPATTNS closed at \u20b94,811.22 and above 20-day avg \u20b94,218, so the move is with the trend, not against it.",
-        "Strike 4900 is near the money (delta +0.48): it moves about \u20b90.48 for each \u20b91 in DATAPATTNS.",
-        "Liquid: 11,169 contracts traded, open interest 87,250 shares, so you can get in and out.",
-        "21 days to expiry, so time decay is slower than for an expiry-week option."
-      ],
-      "scenarios": [
-        {
-          "move": -3,
-          "price": 139.22,
-          "pct": -32.7,
-          "pnl_lot": -8540
-        },
-        {
-          "move": -2,
-          "price": 158.17,
-          "pct": -23.5,
-          "pnl_lot": -6175
-        },
-        {
-          "move": -1,
-          "price": 178.7,
-          "pct": -13.6,
-          "pnl_lot": -3614
-        },
-        {
-          "move": 0,
-          "price": 200.81,
-          "pct": -2.9,
-          "pnl_lot": -856
-        },
-        {
-          "move": 1,
-          "price": 224.49,
-          "pct": 8.6,
-          "pnl_lot": 2099
-        },
-        {
-          "move": 2,
-          "price": 249.74,
-          "pct": 20.8,
-          "pnl_lot": 5249
-        },
-        {
-          "move": 3,
-          "price": 276.53,
-          "pct": 33.7,
-          "pnl_lot": 8591
-        }
-      ],
-      "chart": {
-        "checks": [
-          {
-            "name": "Direction",
-            "ok": true,
-            "tech": "trend",
-            "text": "Overall the price is moving up, the same way as this idea"
-          },
-          {
-            "name": "Speed",
-            "ok": true,
-            "text": "Rising at a healthy pace, not overheated",
-            "tech": "RSI 58",
-            "value": 58.5
+            "tech": "RSI 49",
+            "value": 49.5
           },
           {
             "name": "Who's winning",
@@ -204,237 +76,109 @@
           },
           {
             "name": "Last move",
-            "ok": false,
-            "text": "In the last day, buyers and sellers were evenly matched, no clear winner",
-            "tech": "candle: doji",
-            "pattern": "doji (indecision)"
+            "ok": true,
+            "text": "In the last day, sellers were firmly in charge",
+            "tech": "candle: strong red candle",
+            "pattern": "strong red candle"
           },
           {
             "name": "Room to move",
             "ok": true,
-            "text": "There's room to rise before \u20b94,493.0, where it stopped before (2.3% away)",
-            "tech": "support/resistance"
-          }
-        ],
-        "passed": 3,
-        "verdict": "ok",
-        "rsi": 58.5,
-        "pattern": "doji (indecision)",
-        "resistance": 4493.0,
-        "support": 3630.5
-      },
-      "days": 21,
-      "gamma": 0.00067,
-      "vega_lot": 575,
-      "opt_oi_chg": 64500,
-      "opt_chg": 278.1,
-      "fut_oi": 591250,
-      "breakeven": 5106.8,
-      "max_loss_lot": 25850,
-      "need_move": 43.08,
-      "need_move_pct": 0.9,
-      "symbol": "DATAPATTNS",
-      "side": "CE",
-      "contract": "DATAPATTNS 29 Dec 4900 CE",
-      "expiry": "2026-12-29",
-      "strike": 4900.0,
-      "entry": 206.8,
-      "target": 227.48,
-      "stop": 196.46,
-      "lot": 125,
-      "cost_per_lot": 25850,
-      "profit_per_lot": 2472,
-      "loss_per_lot": -1399,
-      "delta": 0.48,
-      "theta_lot": -756,
-      "iv": 51.9,
-      "oi": 87250,
-      "volume": 11169,
-      "spot": 4811.22,
-      "price_chg": 10.22,
-      "oi_chg": 7.5,
-      "buildup": "Long build-up",
-      "trend": "above 20-day avg \u20b94,218",
-      "affordable": false
-    },
-    {
-      "why": [
-        "Futures rose 4.76% while open interest grew 6.7%: new buyers are entering (long build-up).",
-        "ATHERENERG closed at \u20b92,032.81 and above 20-day avg \u20b91,922, so the move is with the trend, not against it.",
-        "Strike 2060 is near the money (delta +0.48): it moves about \u20b90.48 for each \u20b91 in ATHERENERG.",
-        "Liquid: 1,067 contracts traded, open interest 43,875 shares, so you can get in and out.",
-        "21 days to expiry, so time decay is slower than for an expiry-week option."
-      ],
-      "scenarios": [
-        {
-          "move": -3,
-          "price": 48.25,
-          "pct": -36.8,
-          "pnl_lot": -10632
-        },
-        {
-          "move": -2,
-          "price": 56.1,
-          "pct": -26.5,
-          "pnl_lot": -7694
-        },
-        {
-          "move": -1,
-          "price": 64.73,
-          "pct": -15.2,
-          "pnl_lot": -4464
-        },
-        {
-          "move": 0,
-          "price": 74.15,
-          "pct": -2.9,
-          "pnl_lot": -939
-        },
-        {
-          "move": 1,
-          "price": 84.36,
-          "pct": 10.5,
-          "pnl_lot": 2881
-        },
-        {
-          "move": 2,
-          "price": 95.34,
-          "pct": 24.9,
-          "pnl_lot": 6993
-        },
-        {
-          "move": 3,
-          "price": 107.09,
-          "pct": 40.3,
-          "pnl_lot": 11391
-        }
-      ],
-      "chart": {
-        "checks": [
-          {
-            "name": "Direction",
-            "ok": true,
-            "tech": "trend",
-            "text": "Overall the price is moving up, the same way as this idea"
-          },
-          {
-            "name": "Speed",
-            "ok": true,
-            "text": "Rising at a healthy pace, not overheated",
-            "tech": "RSI 58",
-            "value": 58.5
-          },
-          {
-            "name": "Who's winning",
-            "ok": false,
-            "tech": "MACD",
-            "text": "Sellers are winning and getting stronger"
-          },
-          {
-            "name": "Last move",
-            "ok": true,
-            "text": "In the last day, the price closed a bit lower",
-            "tech": "candle: red candle",
-            "pattern": "red candle"
-          },
-          {
-            "name": "Room to move",
-            "ok": true,
-            "text": "There's room to rise before \u20b92,021.5, where it stopped before (4.4% away)",
+            "text": "There's room to fall before \u20b912,465.0, where it bounced before (3.3% away)",
             "tech": "support/resistance"
           }
         ],
         "passed": 4,
         "verdict": "strong",
-        "rsi": 58.5,
-        "pattern": "red candle",
-        "resistance": 2021.5,
-        "support": 1732.0
+        "rsi": 49.5,
+        "pattern": "strong red candle",
+        "resistance": 13812.0,
+        "support": 12465.0
       },
-      "days": 21,
-      "gamma": 0.00186,
-      "vega_lot": 729,
-      "opt_oi_chg": 15750,
-      "opt_chg": 108.9,
-      "fut_oi": 3799125,
-      "breakeven": 2136.35,
-      "max_loss_lot": 28631,
-      "need_move": 15.91,
-      "need_move_pct": 0.78,
-      "symbol": "ATHERENERG",
-      "side": "CE",
-      "contract": "ATHERENERG 29 Dec 2060 CE",
+      "days": 20,
+      "gamma": 0.00027,
+      "vega_lot": 602,
+      "opt_oi_chg": -31650,
+      "opt_chg": 224.7,
+      "fut_oi": 2251600,
+      "breakeven": 12368.8,
+      "max_loss_lot": 31560,
+      "need_move": 128.82,
+      "need_move_pct": 1.0,
+      "symbol": "DIXON",
+      "side": "PE",
+      "contract": "DIXON 29 Dec 13000 PE",
       "expiry": "2026-12-29",
-      "strike": 2060.0,
-      "entry": 76.35,
-      "target": 83.98,
-      "stop": 72.53,
-      "lot": 375,
-      "cost_per_lot": 28631,
-      "profit_per_lot": 2743,
-      "loss_per_lot": -1544,
-      "delta": 0.48,
-      "theta_lot": -822,
-      "iv": 43.9,
-      "oi": 43875,
-      "volume": 1067,
-      "spot": 2032.81,
-      "price_chg": 4.76,
-      "oi_chg": 6.7,
-      "buildup": "Long build-up",
-      "trend": "above 20-day avg \u20b91,922",
+      "strike": 13000.0,
+      "entry": 631.2,
+      "target": 694.32,
+      "stop": 599.64,
+      "lot": 50,
+      "cost_per_lot": 31560,
+      "profit_per_lot": 3028,
+      "loss_per_lot": -1697,
+      "delta": -0.49,
+      "theta_lot": -687,
+      "iv": 49.8,
+      "oi": 166400,
+      "volume": 21071,
+      "spot": 12893.61,
+      "price_chg": -6.77,
+      "oi_chg": 14.0,
+      "buildup": "Short build-up",
+      "trend": "below 20-day avg \u20b913,061",
       "affordable": false
     },
     {
       "why": [
-        "Futures rose 3.33% while open interest grew 3.9%: new buyers are entering (long build-up).",
-        "MAHABANK closed at \u20b9100.12 and above 20-day avg \u20b996, so the move is with the trend, not against it.",
-        "Strike 101 is near the money (delta +0.50): it moves about \u20b90.50 for each \u20b91 in MAHABANK.",
-        "Liquid: 757 contracts traded, open interest 1,417,000 shares, so you can get in and out.",
-        "21 days to expiry, so time decay is slower than for an expiry-week option."
+        "Futures rose 2.40% while open interest grew 14.9%: new buyers are entering (long build-up).",
+        "MPHASIS closed at \u20b92,524.04 and above 20-day avg \u20b92,440, so the move is with the trend, not against it.",
+        "Strike 2550 is near the money (delta +0.48): it moves about \u20b90.48 for each \u20b91 in MPHASIS.",
+        "Liquid: 2,603 contracts traded, open interest 140,525 shares, so you can get in and out.",
+        "20 days to expiry, so time decay is slower than for an expiry-week option."
       ],
       "scenarios": [
         {
           "move": -3,
-          "price": 2.78,
-          "pct": -34.5,
-          "pnl_lot": -9627
+          "price": 36.39,
+          "pct": -47.1,
+          "pnl_lot": -8987
         },
         {
           "move": -2,
-          "price": 3.2,
-          "pct": -24.8,
-          "pnl_lot": -6954
+          "price": 45.12,
+          "pct": -34.4,
+          "pnl_lot": -6591
         },
         {
           "move": -1,
-          "price": 3.64,
-          "pct": -14.3,
-          "pnl_lot": -4044
+          "price": 55.16,
+          "pct": -19.8,
+          "pnl_lot": -3835
         },
         {
           "move": 0,
-          "price": 4.13,
-          "pct": -2.8,
-          "pnl_lot": -896
+          "price": 66.55,
+          "pct": -3.3,
+          "pnl_lot": -709
         },
         {
           "move": 1,
-          "price": 4.65,
-          "pct": 9.4,
-          "pnl_lot": 2489
+          "price": 79.29,
+          "pct": 15.2,
+          "pnl_lot": 2787
         },
         {
           "move": 2,
-          "price": 5.21,
-          "pct": 22.6,
-          "pnl_lot": 6107
+          "price": 93.37,
+          "pct": 35.7,
+          "pnl_lot": 6652
         },
         {
           "move": 3,
-          "price": 5.8,
-          "pct": 36.5,
-          "pnl_lot": 9952
+          "price": 108.75,
+          "pct": 58.1,
+          "pnl_lot": 10873
         }
       ],
       "chart": {
@@ -449,136 +193,8 @@
             "name": "Speed",
             "ok": true,
             "text": "Rising at a healthy pace, not overheated",
-            "tech": "RSI 63",
-            "value": 63.1
-          },
-          {
-            "name": "Who's winning",
-            "ok": false,
-            "tech": "MACD",
-            "text": "Sellers are winning and getting stronger"
-          },
-          {
-            "name": "Last move",
-            "ok": true,
-            "text": "In the last day, the price closed a bit lower",
-            "tech": "candle: red candle",
-            "pattern": "red candle"
-          },
-          {
-            "name": "Room to move",
-            "ok": true,
-            "text": "There's room to rise before \u20b9101.4, where it stopped before (2.5% away)",
-            "tech": "support/resistance"
-          }
-        ],
-        "passed": 4,
-        "verdict": "strong",
-        "rsi": 63.1,
-        "pattern": "red candle",
-        "resistance": 101.42,
-        "support": 80.93
-      },
-      "days": 21,
-      "gamma": 0.03546,
-      "vega_lot": 623,
-      "opt_oi_chg": 234000,
-      "opt_chg": 62.2,
-      "fut_oi": 44284500,
-      "breakeven": 105.25,
-      "max_loss_lot": 27625,
-      "need_move": 0.85,
-      "need_move_pct": 0.85,
-      "symbol": "MAHABANK",
-      "side": "CE",
-      "contract": "MAHABANK 29 Dec 101 CE",
-      "expiry": "2026-12-29",
-      "strike": 101.0,
-      "entry": 4.25,
-      "target": 4.68,
-      "stop": 4.04,
-      "lot": 6500,
-      "cost_per_lot": 27625,
-      "profit_per_lot": 2644,
-      "loss_per_lot": -1491,
-      "delta": 0.5,
-      "theta_lot": -748,
-      "iv": 46.8,
-      "oi": 1417000,
-      "volume": 757,
-      "spot": 100.12,
-      "price_chg": 3.33,
-      "oi_chg": 3.9,
-      "buildup": "Long build-up",
-      "trend": "above 20-day avg \u20b996",
-      "affordable": false
-    },
-    {
-      "why": [
-        "Futures rose 1.77% while open interest grew 10.2%: new buyers are entering (long build-up).",
-        "APARINDS closed at \u20b915,661.00 and above 20-day avg \u20b914,519, so the move is with the trend, not against it.",
-        "Strike 16000 is near the money (delta +0.46): it moves about \u20b90.46 for each \u20b91 in APARINDS.",
-        "Liquid: 1,042 contracts traded, open interest 19,000 shares, so you can get in and out.",
-        "21 days to expiry, so time decay is slower than for an expiry-week option."
-      ],
-      "scenarios": [
-        {
-          "move": -3,
-          "price": 396.8,
-          "pct": -34.7,
-          "pnl_lot": -10637
-        },
-        {
-          "move": -2,
-          "price": 455.45,
-          "pct": -25.0,
-          "pnl_lot": -7709
-        },
-        {
-          "move": -1,
-          "price": 519.47,
-          "pct": -14.5,
-          "pnl_lot": -4515
-        },
-        {
-          "move": 0,
-          "price": 588.9,
-          "pct": -3.1,
-          "pnl_lot": -1050
-        },
-        {
-          "move": 1,
-          "price": 663.76,
-          "pct": 9.3,
-          "pnl_lot": 2686
-        },
-        {
-          "move": 2,
-          "price": 744.02,
-          "pct": 22.5,
-          "pnl_lot": 6691
-        },
-        {
-          "move": 3,
-          "price": 829.61,
-          "pct": 36.6,
-          "pnl_lot": 10963
-        }
-      ],
-      "chart": {
-        "checks": [
-          {
-            "name": "Direction",
-            "ok": true,
-            "tech": "trend",
-            "text": "Overall the price is moving up, the same way as this idea"
-          },
-          {
-            "name": "Speed",
-            "ok": true,
-            "text": "Rising at a healthy pace, not overheated",
-            "tech": "RSI 55",
-            "value": 55.2
+            "tech": "RSI 56",
+            "value": 56.4
           },
           {
             "name": "Who's winning",
@@ -589,108 +205,492 @@
           {
             "name": "Last move",
             "ok": true,
-            "text": "In the last day, the price closed a bit lower",
-            "tech": "candle: red candle",
-            "pattern": "red candle"
+            "text": "In the last day, buyers took over from sellers",
+            "tech": "candle: bullish engulfing",
+            "pattern": "bullish engulfing"
           },
           {
             "name": "Room to move",
             "ok": true,
-            "text": "There's room to rise before \u20b916,199.0, where it stopped before (5.0% away)",
+            "text": "There's room to rise before \u20b92,574.9, where it stopped before (2.0% away)",
             "tech": "support/resistance"
           }
         ],
         "passed": 5,
         "verdict": "strong",
-        "rsi": 55.2,
-        "pattern": "red candle",
-        "resistance": 16199.0,
-        "support": 13780.0
+        "rsi": 56.4,
+        "pattern": "bullish engulfing",
+        "resistance": 2574.9,
+        "support": 2306.6
       },
-      "days": 21,
-      "gamma": 0.00022,
-      "vega_lot": 746,
-      "opt_oi_chg": -1750,
-      "opt_chg": 14.8,
-      "fut_oi": 212700,
-      "breakeven": 16607.55,
-      "max_loss_lot": 30377,
-      "need_move": 132.08,
-      "need_move_pct": 0.84,
-      "symbol": "APARINDS",
+      "days": 20,
+      "gamma": 0.00207,
+      "vega_lot": 647,
+      "opt_oi_chg": 11000,
+      "opt_chg": 68.8,
+      "fut_oi": 5261575,
+      "breakeven": 2618.8,
+      "max_loss_lot": 18920,
+      "need_move": 14.33,
+      "need_move_pct": 0.57,
+      "symbol": "MPHASIS",
       "side": "CE",
-      "contract": "APARINDS 29 Dec 16000 CE",
+      "contract": "MPHASIS 29 Dec 2550 CE",
       "expiry": "2026-12-29",
-      "strike": 16000.0,
-      "entry": 607.55,
-      "target": 668.3,
-      "stop": 577.17,
-      "lot": 50,
-      "cost_per_lot": 30377,
-      "profit_per_lot": 2913,
-      "loss_per_lot": -1635,
-      "delta": 0.46,
-      "theta_lot": -928,
-      "iv": 48.9,
-      "oi": 19000,
-      "volume": 1042,
-      "spot": 15661.0,
-      "price_chg": 1.77,
-      "oi_chg": 10.2,
+      "strike": 2550.0,
+      "entry": 68.8,
+      "target": 75.68,
+      "stop": 65.36,
+      "lot": 275,
+      "cost_per_lot": 18920,
+      "profit_per_lot": 1796,
+      "loss_per_lot": -1036,
+      "delta": 0.48,
+      "theta_lot": -583,
+      "iv": 32.5,
+      "oi": 140525,
+      "volume": 2603,
+      "spot": 2524.04,
+      "price_chg": 2.4,
+      "oi_chg": 14.9,
       "buildup": "Long build-up",
-      "trend": "above 20-day avg \u20b914,519",
-      "affordable": false
+      "trend": "above 20-day avg \u20b92,440",
+      "affordable": true
     },
     {
       "why": [
-        "Futures fell 2.35% while open interest grew 6.2%: new sellers are entering (short build-up).",
-        "KARURVYSYA closed at \u20b9338.00 and below 20-day avg \u20b9369, so the move is with the trend, not against it.",
-        "Strike 340 is near the money (delta -0.49): it moves about \u20b90.49 for each \u20b91 in KARURVYSYA.",
-        "Liquid: 204 contracts traded, open interest 345,650 shares, so you can get in and out.",
-        "21 days to expiry, so time decay is slower than for an expiry-week option."
+        "Futures rose 3.31% while open interest grew 3.6%: new buyers are entering (long build-up).",
+        "360ONE closed at \u20b91,284.98 and above 20-day avg \u20b91,211, so the move is with the trend, not against it.",
+        "Strike 1300 is near the money (delta +0.46): it moves about \u20b90.46 for each \u20b91 in 360ONE.",
+        "Liquid: 4,269 contracts traded, open interest 840,500 shares, so you can get in and out.",
+        "20 days to expiry, so time decay is slower than for an expiry-week option."
       ],
       "scenarios": [
         {
           "move": -3,
-          "price": 18.46,
-          "pct": 40.9,
-          "pnl_lot": 8201
+          "price": 13.56,
+          "pct": -52.8,
+          "pnl_lot": -7661
         },
         {
           "move": -2,
-          "price": 16.43,
-          "pct": 25.4,
-          "pnl_lot": 5061
+          "price": 17.56,
+          "pct": -38.9,
+          "pnl_lot": -5666
         },
         {
           "move": -1,
-          "price": 14.55,
-          "pct": 11.1,
-          "pnl_lot": 2148
+          "price": 22.31,
+          "pct": -22.4,
+          "pnl_lot": -3297
         },
         {
           "move": 0,
-          "price": 12.81,
-          "pct": -2.2,
+          "price": 27.84,
+          "pct": -3.2,
           "pnl_lot": -537
         },
         {
           "move": 1,
-          "price": 11.23,
-          "pct": -14.3,
-          "pnl_lot": -2996
+          "price": 34.16,
+          "pct": 18.8,
+          "pnl_lot": 2621
         },
         {
           "move": 2,
-          "price": 9.78,
-          "pct": -25.3,
-          "pnl_lot": -5232
+          "price": 41.28,
+          "pct": 43.6,
+          "pnl_lot": 6174
         },
         {
           "move": 3,
-          "price": 8.47,
-          "pct": -35.3,
-          "pnl_lot": -7252
+          "price": 49.17,
+          "pct": 71.0,
+          "pnl_lot": 10110
+        }
+      ],
+      "chart": {
+        "checks": [
+          {
+            "name": "Direction",
+            "ok": true,
+            "tech": "trend",
+            "text": "Overall the price is moving up, the same way as this idea"
+          },
+          {
+            "name": "Speed",
+            "ok": true,
+            "text": "Rising at a healthy pace, not overheated",
+            "tech": "RSI 70",
+            "value": 69.8
+          },
+          {
+            "name": "Who's winning",
+            "ok": true,
+            "tech": "MACD",
+            "text": "Buyers are winning and getting stronger"
+          },
+          {
+            "name": "Last move",
+            "ok": true,
+            "text": "In the last day, buyers were firmly in charge",
+            "tech": "candle: strong green candle",
+            "pattern": "strong green candle"
+          },
+          {
+            "name": "Room to move",
+            "ok": true,
+            "text": "It just went above \u20b91,255.0, a level where it kept stopping before. Often a good sign",
+            "tech": "support/resistance"
+          }
+        ],
+        "passed": 5,
+        "verdict": "strong",
+        "rsi": 69.8,
+        "pattern": "strong green candle",
+        "resistance": 1255.0,
+        "support": 1129.8
+      },
+      "days": 20,
+      "gamma": 0.00472,
+      "vega_lot": 598,
+      "opt_oi_chg": 159000,
+      "opt_chg": 103.2,
+      "fut_oi": 4959000,
+      "breakeven": 1328.75,
+      "max_loss_lot": 14375,
+      "need_move": 6.25,
+      "need_move_pct": 0.49,
+      "symbol": "360ONE",
+      "side": "CE",
+      "contract": "360ONE 29 Dec 1300 CE",
+      "expiry": "2026-12-29",
+      "strike": 1300.0,
+      "entry": 28.75,
+      "target": 31.63,
+      "stop": 27.31,
+      "lot": 500,
+      "cost_per_lot": 14375,
+      "profit_per_lot": 1353,
+      "loss_per_lot": -799,
+      "delta": 0.46,
+      "theta_lot": -468,
+      "iv": 28.0,
+      "oi": 840500,
+      "volume": 4269,
+      "spot": 1284.98,
+      "price_chg": 3.31,
+      "oi_chg": 3.6,
+      "buildup": "Long build-up",
+      "trend": "above 20-day avg \u20b91,211",
+      "affordable": true
+    },
+    {
+      "why": [
+        "Futures rose 2.67% while open interest grew 3.1%: new buyers are entering (long build-up).",
+        "POLICYBZR closed at \u20b91,229.87 and above 20-day avg \u20b91,125, so the move is with the trend, not against it.",
+        "Strike 1240 is near the money (delta +0.50): it moves about \u20b90.50 for each \u20b91 in POLICYBZR.",
+        "Liquid: 8,804 contracts traded, open interest 609,350 shares, so you can get in and out.",
+        "20 days to expiry, so time decay is slower than for an expiry-week option."
+      ],
+      "scenarios": [
+        {
+          "move": -3,
+          "price": 31.62,
+          "pct": -36.1,
+          "pnl_lot": -6317
+        },
+        {
+          "move": -2,
+          "price": 36.61,
+          "pct": -26.0,
+          "pnl_lot": -4574
+        },
+        {
+          "move": -1,
+          "price": 42.07,
+          "pct": -14.9,
+          "pnl_lot": -2667
+        },
+        {
+          "move": 0,
+          "price": 48.01,
+          "pct": -2.9,
+          "pnl_lot": -592
+        },
+        {
+          "move": 1,
+          "price": 54.42,
+          "pct": 10.0,
+          "pnl_lot": 1647
+        },
+        {
+          "move": 2,
+          "price": 61.3,
+          "pct": 24.0,
+          "pnl_lot": 4050
+        },
+        {
+          "move": 3,
+          "price": 68.63,
+          "pct": 38.8,
+          "pnl_lot": 6611
+        }
+      ],
+      "chart": {
+        "checks": [
+          {
+            "name": "Direction",
+            "ok": true,
+            "tech": "trend",
+            "text": "Overall the price is moving up, the same way as this idea"
+          },
+          {
+            "name": "Speed",
+            "ok": true,
+            "text": "Rising at a healthy pace, not overheated",
+            "tech": "RSI 64",
+            "value": 64.5
+          },
+          {
+            "name": "Who's winning",
+            "ok": false,
+            "tech": "MACD",
+            "text": "Buyers are winning but getting tired"
+          },
+          {
+            "name": "Last move",
+            "ok": true,
+            "text": "In the last day, the price closed a bit higher",
+            "tech": "candle: green candle",
+            "pattern": "green candle"
+          },
+          {
+            "name": "Room to move",
+            "ok": true,
+            "text": "It just went above \u20b91,218.8, a level where it kept stopping before. Often a good sign",
+            "tech": "support/resistance"
+          }
+        ],
+        "passed": 4,
+        "verdict": "strong",
+        "rsi": 64.5,
+        "pattern": "green candle",
+        "resistance": 1218.8,
+        "support": 941.3
+      },
+      "days": 20,
+      "gamma": 0.00305,
+      "vega_lot": 402,
+      "opt_oi_chg": 190050,
+      "opt_chg": 39.1,
+      "fut_oi": 18751950,
+      "breakeven": 1289.45,
+      "max_loss_lot": 17308,
+      "need_move": 9.89,
+      "need_move_pct": 0.8,
+      "symbol": "POLICYBZR",
+      "side": "CE",
+      "contract": "POLICYBZR 29 Dec 1240 CE",
+      "expiry": "2026-12-29",
+      "strike": 1240.0,
+      "entry": 49.45,
+      "target": 54.4,
+      "stop": 46.98,
+      "lot": 350,
+      "cost_per_lot": 17308,
+      "profit_per_lot": 1639,
+      "loss_per_lot": -952,
+      "delta": 0.5,
+      "theta_lot": -492,
+      "iv": 45.4,
+      "oi": 609350,
+      "volume": 8804,
+      "spot": 1229.87,
+      "price_chg": 2.67,
+      "oi_chg": 3.1,
+      "buildup": "Long build-up",
+      "trend": "above 20-day avg \u20b91,125",
+      "affordable": true
+    },
+    {
+      "why": [
+        "Futures fell 2.53% while open interest grew 3.3%: new sellers are entering (short build-up).",
+        "LICHSGFIN closed at \u20b9590.30 and below 20-day avg \u20b9600, so the move is with the trend, not against it.",
+        "Strike 590 is near the money (delta -0.46): it moves about \u20b90.46 for each \u20b91 in LICHSGFIN.",
+        "Liquid: 338 contracts traded, open interest 403,000 shares, so you can get in and out.",
+        "20 days to expiry, so time decay is slower than for an expiry-week option."
+      ],
+      "scenarios": [
+        {
+          "move": -3,
+          "price": 24.68,
+          "pct": 61.3,
+          "pnl_lot": 9278
+        },
+        {
+          "move": -2,
+          "price": 21.08,
+          "pct": 37.8,
+          "pnl_lot": 5683
+        },
+        {
+          "move": -1,
+          "price": 17.82,
+          "pct": 16.5,
+          "pnl_lot": 2432
+        },
+        {
+          "move": 0,
+          "price": 14.91,
+          "pct": -2.5,
+          "pnl_lot": -472
+        },
+        {
+          "move": 1,
+          "price": 12.34,
+          "pct": -19.3,
+          "pnl_lot": -3034
+        },
+        {
+          "move": 2,
+          "price": 10.11,
+          "pct": -33.9,
+          "pnl_lot": -5265
+        },
+        {
+          "move": 3,
+          "price": 8.19,
+          "pct": -46.5,
+          "pnl_lot": -7182
+        }
+      ],
+      "chart": {
+        "checks": [
+          {
+            "name": "Direction",
+            "ok": false,
+            "tech": "trend",
+            "text": "Overall the price is moving up, the opposite way to this idea"
+          },
+          {
+            "name": "Speed",
+            "ok": false,
+            "text": "Not much selling energy yet",
+            "tech": "RSI 53",
+            "value": 53.0
+          },
+          {
+            "name": "Who's winning",
+            "ok": true,
+            "tech": "MACD",
+            "text": "Sellers are winning and getting stronger"
+          },
+          {
+            "name": "Last move",
+            "ok": true,
+            "text": "In the last day, sellers were firmly in charge",
+            "tech": "candle: strong red candle",
+            "pattern": "strong red candle"
+          },
+          {
+            "name": "Room to move",
+            "ok": true,
+            "text": "There's room to fall before \u20b9536.4, where it bounced before (9.1% away)",
+            "tech": "support/resistance"
+          }
+        ],
+        "passed": 3,
+        "verdict": "ok",
+        "rsi": 53.0,
+        "pattern": "strong red candle",
+        "resistance": 625.8,
+        "support": 536.4
+      },
+      "days": 20,
+      "gamma": 0.0096,
+      "vega_lot": 549,
+      "opt_oi_chg": -24000,
+      "opt_chg": 61.9,
+      "fut_oi": 38228000,
+      "breakeven": 574.7,
+      "max_loss_lot": 15300,
+      "need_move": 3.33,
+      "need_move_pct": 0.56,
+      "symbol": "LICHSGFIN",
+      "side": "PE",
+      "contract": "LICHSGFIN 29 Dec 590 PE",
+      "expiry": "2026-12-29",
+      "strike": 590.0,
+      "entry": 15.3,
+      "target": 16.83,
+      "stop": 14.54,
+      "lot": 1000,
+      "cost_per_lot": 15300,
+      "profit_per_lot": 1444,
+      "loss_per_lot": -847,
+      "delta": -0.46,
+      "theta_lot": -360,
+      "iv": 29.9,
+      "oi": 403000,
+      "volume": 338,
+      "spot": 590.3,
+      "price_chg": -2.53,
+      "oi_chg": 3.3,
+      "buildup": "Short build-up",
+      "trend": "below 20-day avg \u20b9600",
+      "affordable": true
+    },
+    {
+      "why": [
+        "Futures fell 1.30% while open interest grew 8.6%: new sellers are entering (short build-up).",
+        "ONGC closed at \u20b9221.59 and below 20-day avg \u20b9224, so the move is with the trend, not against it.",
+        "Strike 222.5 is near the money (delta -0.50): it moves about \u20b90.50 for each \u20b91 in ONGC.",
+        "Liquid: 778 contracts traded, open interest 677,250 shares, so you can get in and out.",
+        "20 days to expiry, so time decay is slower than for an expiry-week option."
+      ],
+      "scenarios": [
+        {
+          "move": -3,
+          "price": 7.52,
+          "pct": 140.1,
+          "pnl_lot": 9784
+        },
+        {
+          "move": -2,
+          "price": 5.8,
+          "pct": 85.3,
+          "pnl_lot": 5934
+        },
+        {
+          "move": -1,
+          "price": 4.31,
+          "pct": 37.6,
+          "pnl_lot": 2581
+        },
+        {
+          "move": 0,
+          "price": 3.07,
+          "pct": -2.0,
+          "pnl_lot": -208
+        },
+        {
+          "move": 1,
+          "price": 2.08,
+          "pct": -33.4,
+          "pnl_lot": -2414
+        },
+        {
+          "move": 2,
+          "price": 1.35,
+          "pct": -56.9,
+          "pnl_lot": -4065
+        },
+        {
+          "move": 3,
+          "price": 0.83,
+          "pct": -73.5,
+          "pnl_lot": -5231
         }
       ],
       "chart": {
@@ -705,14 +705,270 @@
             "name": "Speed",
             "ok": true,
             "text": "Falling at a steady pace, not overdone",
-            "tech": "RSI 45",
-            "value": 44.9
+            "tech": "RSI 47",
+            "value": 46.9
           },
           {
             "name": "Who's winning",
-            "ok": false,
+            "ok": true,
             "tech": "MACD",
-            "text": "Sellers are winning but getting tired"
+            "text": "Sellers are winning and getting stronger"
+          },
+          {
+            "name": "Last move",
+            "ok": true,
+            "text": "In the last day, the price closed a bit lower",
+            "tech": "candle: red candle",
+            "pattern": "red candle"
+          },
+          {
+            "name": "Room to move",
+            "ok": false,
+            "text": "It's close to \u20b9219.6, where it bounced before (only 0.9% away), so little room to fall",
+            "tech": "support/resistance"
+          }
+        ],
+        "passed": 4,
+        "verdict": "strong",
+        "rsi": 46.9,
+        "pattern": "red candle",
+        "resistance": 228.71,
+        "support": 219.6
+      },
+      "days": 20,
+      "gamma": 0.05185,
+      "vega_lot": 466,
+      "opt_oi_chg": 29250,
+      "opt_chg": 51.9,
+      "fut_oi": 70627500,
+      "breakeven": 219.37,
+      "max_loss_lot": 7042,
+      "need_move": 0.63,
+      "need_move_pct": 0.28,
+      "symbol": "ONGC",
+      "side": "PE",
+      "contract": "ONGC 29 Dec 222.5 PE",
+      "expiry": "2026-12-29",
+      "strike": 222.5,
+      "entry": 3.13,
+      "target": 3.44,
+      "stop": 2.97,
+      "lot": 2250,
+      "cost_per_lot": 7042,
+      "profit_per_lot": 639,
+      "loss_per_lot": -415,
+      "delta": -0.5,
+      "theta_lot": -127,
+      "iv": 14.8,
+      "oi": 677250,
+      "volume": 778,
+      "spot": 221.59,
+      "price_chg": -1.3,
+      "oi_chg": 8.6,
+      "buildup": "Short build-up",
+      "trend": "below 20-day avg \u20b9224",
+      "affordable": true
+    },
+    {
+      "why": [
+        "Futures fell 2.18% while open interest grew 4.2%: new sellers are entering (short build-up).",
+        "UPL closed at \u20b9551.79 and below 20-day avg \u20b9561, so the move is with the trend, not against it.",
+        "Strike 555 is near the money (delta -0.50): it moves about \u20b90.50 for each \u20b91 in UPL.",
+        "Liquid: 577 contracts traded, open interest 136,855 shares, so you can get in and out.",
+        "20 days to expiry, so time decay is slower than for an expiry-week option."
+      ],
+      "scenarios": [
+        {
+          "move": -3,
+          "price": 27.45,
+          "pct": 49.6,
+          "pnl_lot": 12202
+        },
+        {
+          "move": -2,
+          "price": 24.01,
+          "pct": 30.9,
+          "pnl_lot": 7551
+        },
+        {
+          "move": -1,
+          "price": 20.85,
+          "pct": 13.6,
+          "pnl_lot": 3275
+        },
+        {
+          "move": 0,
+          "price": 17.97,
+          "pct": -2.1,
+          "pnl_lot": -621
+        },
+        {
+          "move": 1,
+          "price": 15.37,
+          "pct": -16.2,
+          "pnl_lot": -4138
+        },
+        {
+          "move": 2,
+          "price": 13.04,
+          "pct": -28.9,
+          "pnl_lot": -7284
+        },
+        {
+          "move": 3,
+          "price": 10.98,
+          "pct": -40.2,
+          "pnl_lot": -10070
+        }
+      ],
+      "chart": {
+        "checks": [
+          {
+            "name": "Direction",
+            "ok": true,
+            "tech": "trend",
+            "text": "Overall the price is moving down, the same way as this idea"
+          },
+          {
+            "name": "Speed",
+            "ok": true,
+            "text": "Falling at a steady pace, not overdone",
+            "tech": "RSI 49",
+            "value": 49.2
+          },
+          {
+            "name": "Who's winning",
+            "ok": true,
+            "tech": "MACD",
+            "text": "Sellers are winning and getting stronger"
+          },
+          {
+            "name": "Last move",
+            "ok": true,
+            "text": "In the last day, sellers took over from buyers",
+            "tech": "candle: bearish engulfing",
+            "pattern": "bearish engulfing"
+          },
+          {
+            "name": "Room to move",
+            "ok": true,
+            "text": "There's room to fall before \u20b9527.1, where it bounced before (4.5% away)",
+            "tech": "support/resistance"
+          }
+        ],
+        "passed": 5,
+        "verdict": "strong",
+        "rsi": 49.2,
+        "pattern": "bearish engulfing",
+        "resistance": 577.4,
+        "support": 527.1
+      },
+      "days": 20,
+      "gamma": 0.00899,
+      "vega_lot": 698,
+      "opt_oi_chg": -9485,
+      "opt_chg": 19.5,
+      "fut_oi": 53804340,
+      "breakeven": 536.65,
+      "max_loss_lot": 24864,
+      "need_move": 3.67,
+      "need_move_pct": 0.67,
+      "symbol": "UPL",
+      "side": "PE",
+      "contract": "UPL 29 Dec 555 PE",
+      "expiry": "2026-12-29",
+      "strike": 555.0,
+      "entry": 18.35,
+      "target": 20.19,
+      "stop": 17.43,
+      "lot": 1355,
+      "cost_per_lot": 24864,
+      "profit_per_lot": 2376,
+      "loss_per_lot": -1347,
+      "delta": -0.5,
+      "theta_lot": -530,
+      "iv": 34.4,
+      "oi": 136855,
+      "volume": 577,
+      "spot": 551.79,
+      "price_chg": -2.18,
+      "oi_chg": 4.2,
+      "buildup": "Short build-up",
+      "trend": "below 20-day avg \u20b9561",
+      "affordable": false
+    },
+    {
+      "why": [
+        "Futures rose 1.80% while open interest grew 5.8%: new buyers are entering (long build-up).",
+        "NAVINFLUOR closed at \u20b911,507.06 and above 20-day avg \u20b910,404, so the move is with the trend, not against it.",
+        "Strike 11600 is near the money (delta +0.50): it moves about \u20b90.50 for each \u20b91 in NAVINFLUOR.",
+        "Liquid: 929 contracts traded, open interest 8,850 shares, so you can get in and out.",
+        "20 days to expiry, so time decay is slower than for an expiry-week option."
+      ],
+      "scenarios": [
+        {
+          "move": -3,
+          "price": 281.89,
+          "pct": -36.9,
+          "pnl_lot": -12482
+        },
+        {
+          "move": -2,
+          "price": 328.1,
+          "pct": -26.6,
+          "pnl_lot": -9023
+        },
+        {
+          "move": -1,
+          "price": 378.9,
+          "pct": -15.2,
+          "pnl_lot": -5221
+        },
+        {
+          "move": 0,
+          "price": 434.3,
+          "pct": -2.8,
+          "pnl_lot": -1073
+        },
+        {
+          "move": 1,
+          "price": 494.28,
+          "pct": 10.6,
+          "pnl_lot": 3416
+        },
+        {
+          "move": 2,
+          "price": 558.77,
+          "pct": 25.0,
+          "pnl_lot": 8244
+        },
+        {
+          "move": 3,
+          "price": 627.66,
+          "pct": 40.4,
+          "pnl_lot": 13401
+        }
+      ],
+      "chart": {
+        "checks": [
+          {
+            "name": "Direction",
+            "ok": true,
+            "tech": "trend",
+            "text": "Overall the price is moving up, the same way as this idea"
+          },
+          {
+            "name": "Speed",
+            "ok": false,
+            "text": "It has gone up a lot very fast and may fall back a little first",
+            "tech": "RSI 77",
+            "value": 77.2
+          },
+          {
+            "name": "Who's winning",
+            "ok": true,
+            "tech": "MACD",
+            "text": "Buyers are winning and getting stronger"
           },
           {
             "name": "Last move",
@@ -724,50 +980,306 @@
           {
             "name": "Room to move",
             "ok": true,
-            "text": "There's room to fall before \u20b9324.8, where it bounced before (6.7% away)",
+            "text": "It just went above \u20b911,414.0, a level where it kept stopping before. Often a good sign",
             "tech": "support/resistance"
           }
         ],
         "passed": 4,
         "verdict": "strong",
-        "rsi": 44.9,
+        "rsi": 77.2,
         "pattern": "green candle",
-        "resistance": 397.85,
-        "support": 324.75
+        "resistance": 11414.0,
+        "support": 9013.5
       },
-      "days": 21,
-      "gamma": 0.01251,
-      "vega_lot": 501,
-      "opt_oi_chg": -17050,
-      "opt_chg": 29.1,
-      "fut_oi": 8986900,
-      "breakeven": 326.9,
-      "max_loss_lot": 20305,
-      "need_move": 2.67,
-      "need_move_pct": 0.79,
-      "symbol": "KARURVYSYA",
-      "side": "PE",
-      "contract": "KARURVYSYA 29 Dec 340 PE",
+      "days": 20,
+      "gamma": 0.00034,
+      "vega_lot": 806,
+      "opt_oi_chg": -750,
+      "opt_chg": 23.7,
+      "fut_oi": 549975,
+      "breakeven": 12046.95,
+      "max_loss_lot": 33521,
+      "need_move": 89.39,
+      "need_move_pct": 0.78,
+      "symbol": "NAVINFLUOR",
+      "side": "CE",
+      "contract": "NAVINFLUOR 29 Dec 11600 CE",
       "expiry": "2026-12-29",
-      "strike": 340.0,
-      "entry": 13.1,
-      "target": 14.41,
-      "stop": 12.44,
-      "lot": 1550,
-      "cost_per_lot": 20305,
-      "profit_per_lot": 1931,
-      "loss_per_lot": -1109,
-      "delta": -0.49,
-      "theta_lot": -420,
-      "iv": 39.3,
-      "oi": 345650,
-      "volume": 204,
-      "spot": 338.0,
-      "price_chg": -2.35,
-      "oi_chg": 6.2,
-      "buildup": "Short build-up",
-      "trend": "below 20-day avg \u20b9369",
+      "strike": 11600.0,
+      "entry": 446.95,
+      "target": 491.65,
+      "stop": 424.6,
+      "lot": 75,
+      "cost_per_lot": 33521,
+      "profit_per_lot": 3219,
+      "loss_per_lot": -1800,
+      "delta": 0.5,
+      "theta_lot": -955,
+      "iv": 43.9,
+      "oi": 8850,
+      "volume": 929,
+      "spot": 11507.06,
+      "price_chg": 1.8,
+      "oi_chg": 5.8,
+      "buildup": "Long build-up",
+      "trend": "above 20-day avg \u20b910,404",
       "affordable": false
+    },
+    {
+      "why": [
+        "Futures fell 2.06% while open interest grew 3.7%: new sellers are entering (short build-up).",
+        "ADANIGREEN closed at \u20b91,185.97 and below 20-day avg \u20b91,325, so the move is with the trend, not against it.",
+        "Strike 1200 is near the money (delta -0.52): it moves about \u20b90.52 for each \u20b91 in ADANIGREEN.",
+        "Liquid: 1,250 contracts traded, open interest 607,800 shares, so you can get in and out.",
+        "20 days to expiry, so time decay is slower than for an expiry-week option."
+      ],
+      "scenarios": [
+        {
+          "move": -3,
+          "price": 68.89,
+          "pct": 40.5,
+          "pnl_lot": 11766
+        },
+        {
+          "move": -2,
+          "price": 61.44,
+          "pct": 25.3,
+          "pnl_lot": 7303
+        },
+        {
+          "move": -1,
+          "price": 54.5,
+          "pct": 11.1,
+          "pnl_lot": 3148
+        },
+        {
+          "move": 0,
+          "price": 48.09,
+          "pct": -2.0,
+          "pnl_lot": -695
+        },
+        {
+          "move": 1,
+          "price": 42.19,
+          "pct": -14.0,
+          "pnl_lot": -4224
+        },
+        {
+          "move": 2,
+          "price": 36.81,
+          "pct": -24.9,
+          "pnl_lot": -7444
+        },
+        {
+          "move": 3,
+          "price": 31.94,
+          "pct": -34.9,
+          "pnl_lot": -10362
+        }
+      ],
+      "chart": {
+        "checks": [
+          {
+            "name": "Direction",
+            "ok": true,
+            "tech": "trend",
+            "text": "Overall the price is moving down, the same way as this idea"
+          },
+          {
+            "name": "Speed",
+            "ok": true,
+            "text": "Falling at a steady pace, not overdone",
+            "tech": "RSI 31",
+            "value": 31.3
+          },
+          {
+            "name": "Who's winning",
+            "ok": false,
+            "tech": "MACD",
+            "text": "Sellers are winning but getting tired"
+          },
+          {
+            "name": "Last move",
+            "ok": true,
+            "text": "In the last day, the price closed a bit lower",
+            "tech": "candle: red candle",
+            "pattern": "red candle"
+          },
+          {
+            "name": "Room to move",
+            "ok": false,
+            "text": "It's close to \u20b91,183.6, where it bounced before (only 0.2% away), so little room to fall",
+            "tech": "support/resistance"
+          }
+        ],
+        "passed": 3,
+        "verdict": "ok",
+        "rsi": 31.3,
+        "pattern": "red candle",
+        "resistance": 1479.0,
+        "support": 1183.6
+      },
+      "days": 20,
+      "gamma": 0.00363,
+      "vega_lot": 664,
+      "opt_oi_chg": 37800,
+      "opt_chg": 32.2,
+      "fut_oi": 25705800,
+      "breakeven": 1150.95,
+      "max_loss_lot": 29430,
+      "need_move": 9.43,
+      "need_move_pct": 0.8,
+      "symbol": "ADANIGREEN",
+      "side": "PE",
+      "contract": "ADANIGREEN 29 Dec 1200 PE",
+      "expiry": "2026-12-29",
+      "strike": 1200.0,
+      "entry": 49.05,
+      "target": 53.95,
+      "stop": 46.6,
+      "lot": 600,
+      "cost_per_lot": 29430,
+      "profit_per_lot": 2820,
+      "loss_per_lot": -1586,
+      "delta": -0.52,
+      "theta_lot": -586,
+      "iv": 39.6,
+      "oi": 607800,
+      "volume": 1250,
+      "spot": 1185.97,
+      "price_chg": -2.06,
+      "oi_chg": 3.7,
+      "buildup": "Short build-up",
+      "trend": "below 20-day avg \u20b91,325",
+      "affordable": false
+    },
+    {
+      "why": [
+        "Futures rose 1.25% while open interest grew 3.2%: new buyers are entering (long build-up).",
+        "POWERGRID closed at \u20b9268.99 and above 20-day avg \u20b9265, so the move is with the trend, not against it.",
+        "Strike 270 is near the money (delta +0.51): it moves about \u20b90.51 for each \u20b91 in POWERGRID.",
+        "Liquid: 4,270 contracts traded, open interest 3,079,900 shares, so you can get in and out.",
+        "20 days to expiry, so time decay is slower than for an expiry-week option."
+      ],
+      "scenarios": [
+        {
+          "move": -3,
+          "price": 1.69,
+          "pct": -65.2,
+          "pnl_lot": -6070
+        },
+        {
+          "move": -2,
+          "price": 2.46,
+          "pct": -49.2,
+          "pnl_lot": -4596
+        },
+        {
+          "move": -1,
+          "price": 3.46,
+          "pct": -28.6,
+          "pnl_lot": -2700
+        },
+        {
+          "move": 0,
+          "price": 4.7,
+          "pct": -3.1,
+          "pnl_lot": -351
+        },
+        {
+          "move": 1,
+          "price": 6.18,
+          "pct": 27.5,
+          "pnl_lot": 2456
+        },
+        {
+          "move": 2,
+          "price": 7.89,
+          "pct": 62.8,
+          "pnl_lot": 5703
+        },
+        {
+          "move": 3,
+          "price": 9.82,
+          "pct": 102.5,
+          "pnl_lot": 9355
+        }
+      ],
+      "chart": {
+        "checks": [
+          {
+            "name": "Direction",
+            "ok": true,
+            "tech": "trend",
+            "text": "Overall the price is moving up, the same way as this idea"
+          },
+          {
+            "name": "Speed",
+            "ok": true,
+            "text": "Rising at a healthy pace, not overheated",
+            "tech": "RSI 56",
+            "value": 55.6
+          },
+          {
+            "name": "Who's winning",
+            "ok": false,
+            "tech": "MACD",
+            "text": "Sellers are winning but getting tired"
+          },
+          {
+            "name": "Last move",
+            "ok": true,
+            "text": "In the last day, buyers were firmly in charge",
+            "tech": "candle: strong green candle",
+            "pattern": "strong green candle"
+          },
+          {
+            "name": "Room to move",
+            "ok": true,
+            "text": "There's room to rise before \u20b9283.0, where it stopped before (5.2% away)",
+            "tech": "support/resistance"
+          }
+        ],
+        "passed": 4,
+        "verdict": "strong",
+        "rsi": 55.6,
+        "pattern": "strong green candle",
+        "resistance": 283.0,
+        "support": 255.1
+      },
+      "days": 20,
+      "gamma": 0.03264,
+      "vega_lot": 477,
+      "opt_oi_chg": 412300,
+      "opt_chg": 40.6,
+      "fut_oi": 62464400,
+      "breakeven": 274.85,
+      "max_loss_lot": 9215,
+      "need_move": 0.95,
+      "need_move_pct": 0.35,
+      "symbol": "POWERGRID",
+      "side": "CE",
+      "contract": "POWERGRID 29 Dec 270 CE",
+      "expiry": "2026-12-29",
+      "strike": 270.0,
+      "entry": 4.85,
+      "target": 5.33,
+      "stop": 4.61,
+      "lot": 1900,
+      "cost_per_lot": 9215,
+      "profit_per_lot": 851,
+      "loss_per_lot": -529,
+      "delta": 0.51,
+      "theta_lot": -276,
+      "iv": 19.4,
+      "oi": 3079900,
+      "volume": 4270,
+      "spot": 268.99,
+      "price_chg": 1.25,
+      "oi_chg": 3.2,
+      "buildup": "Long build-up",
+      "trend": "above 20-day avg \u20b9265",
+      "affordable": true
     }
   ]
 }

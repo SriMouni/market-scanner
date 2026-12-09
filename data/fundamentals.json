@@ -2068,5 +2068,39 @@
       ]
     ],
     "fetched": 1796775306.788479
+  },
+  "HCLTECH": {
+    "trailingPE": 23.084448,
+    "priceToBook": 5.7987638,
+    "returnOnEquity": 0.24648,
+    "returnOnAssets": 0.1313,
+    "debtToEquity": 7.905,
+    "profitMargins": 0.13247,
+    "operatingMargins": 0.17537001,
+    "revenueGrowth": 0.022,
+    "earningsGrowth": 0.108,
+    "heldPercentInsiders": 0.62843,
+    "dividendYield": 3.17,
+    "marketCap": 4343051321344,
+    "profit_cagr": 3.8683596866436742,
+    "profit_history": [
+      [
+        "2026-03-31",
+        166420000000.0
+      ],
+      [
+        "2025-03-31",
+        173900000000.0
+      ],
+      [
+        "2024-03-31",
+        157020000000.0
+      ],
+      [
+        "2023-03-31",
+        148510000000.0
+      ]
+    ],
+    "fetched": 1796821932.190083
   }
 }
