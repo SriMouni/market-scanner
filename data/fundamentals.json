@@ -490,8 +490,8 @@
     "fetched": 1796313628.3264503
   },
   "ABB": {
-    "trailingPE": 92.853325,
-    "priceToBook": 15.777969,
+    "trailingPE": 99.104996,
+    "priceToBook": 16.840275,
     "returnOnEquity": null,
     "returnOnAssets": null,
     "debtToEquity": 1.547,
@@ -500,8 +500,8 @@
     "revenueGrowth": 0.129,
     "earningsGrowth": 0.082,
     "heldPercentInsiders": 0.76382005,
-    "dividendYield": 0.43,
-    "marketCap": 1472975077376,
+    "dividendYield": 0.39,
+    "marketCap": 1572148215808,
     "profit_cagr": 17.96610544213353,
     "profit_history": [
       [
@@ -521,8 +521,7 @@
         10162300000.0
       ]
     ],
-    "revenue_cagr": 15.414610570979438,
-    "fetched": 1795124611.3695948
+    "fetched": 1796917295.3262055
   },
   "BAJAJ-AUTO": {
     "trailingPE": 23.1442,
@@ -1793,8 +1792,8 @@
     "fetched": 1794602181.5161328
   },
   "KALYANKJIL": {
-    "trailingPE": 45.44545,
-    "priceToBook": 10.940074,
+    "trailingPE": 45.668377,
+    "priceToBook": 11.043421,
     "returnOnEquity": 0.26738,
     "returnOnAssets": 0.0752,
     "debtToEquity": 92.305,
@@ -1802,9 +1801,9 @@
     "operatingMargins": 0.05604,
     "revenueGrowth": 0.314,
     "earningsGrowth": 0.639,
-    "heldPercentInsiders": 0.62855,
-    "dividendYield": 0.38,
-    "marketCap": 727005069312,
+    "heldPercentInsiders": 0.62852,
+    "dividendYield": 0.35,
+    "marketCap": 733908762624,
     "profit_cagr": 46.090690322040516,
     "profit_history": [
       [
@@ -1824,8 +1823,7 @@
         4331050000.0
       ]
     ],
-    "revenue_cagr": 36.43100720906234,
-    "fetched": 1796147205.3454726
+    "fetched": 1796917295.7065036
   },
   "BAJFINANCE": {
     "trailingPE": 31.565556,
