@@ -9,19 +9,6 @@
   "cash_open": [
     {
       "time": "2026-12-11T09:46:58+05:30",
-      "symbol": "TATACONSUM",
-      "action": "BUY",
-      "qty": 17,
-      "entry": 1147.5,
-      "invest": 19508,
-      "target": 1164.71,
-      "stop": 1138.89,
-      "profit": 239,
-      "loss": -199,
-      "last": 1141.7
-    },
-    {
-      "time": "2026-12-11T09:46:58+05:30",
       "symbol": "COALINDIA",
       "action": "BUY",
       "qty": 51,
@@ -31,7 +18,7 @@
       "stop": 387.12,
       "profit": 244,
       "loss": -203,
-      "last": 388.85
+      "last": 388.75
     }
   ],
   "cash_taken": [],
