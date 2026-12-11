@@ -370,3 +370,7 @@
 {"ts": "2026-12-04T15:31:02+05:30", "event": "error", "where": "signals", "error": "RuntimeError('NSE fetch failed: https://www.nseindia.com/api/option-chain-contract-info?symbol=NIFTY')"}
 {"ts": "2026-12-04T15:32:02+05:30", "event": "error", "where": "signals", "error": "RuntimeError('NSE fetch failed: https://www.nseindia.com/api/option-chain-contract-info?symbol=NIFTY')"}
 {"ts": "2026-12-11T09:15:25+05:30", "event": "error", "where": "signals", "error": "ValueError('If using all scalar values, you must pass an index')"}
+{"ts": "2026-12-11T09:16:24+05:30", "event": "error", "where": "signals", "error": "ValueError('If using all scalar values, you must pass an index')"}
+{"ts": "2026-12-11T09:17:24+05:30", "event": "error", "where": "signals", "error": "ValueError('If using all scalar values, you must pass an index')"}
+{"ts": "2026-12-11T09:18:25+05:30", "event": "error", "where": "signals", "error": "ValueError('If using all scalar values, you must pass an index')"}
+{"ts": "2026-12-11T09:19:25+05:30", "event": "error", "where": "signals", "error": "ValueError('If using all scalar values, you must pass an index')"}
