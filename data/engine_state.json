@@ -1,58 +1,31 @@
 {
   "day": "2026-12-11",
   "position": null,
-  "pending": {
-    "trade_id": "20261211-1220CE",
-    "signal_time": "2026-12-11T12:20:24+05:30",
-    "side": "CE",
-    "strike": 25750,
-    "expiry": "15-Dec-2026",
-    "days_to_expiry": 4,
-    "lots": 1,
-    "limit": 154.05,
-    "signal_ask": 154.05,
-    "entry_delta": 0.512,
-    "entry_theta_lot": -1334.6,
-    "entry_iv": 14.11,
-    "spot_at_signal": 25743.45,
-    "or_high": 25680.35,
-    "or_low": 25551.55,
-    "hour": 12,
-    "rule": "atm",
-    "feasibility": {
-      "target_gain_lot": 1001,
-      "theta_cost_to_exit": 162,
-      "theta_share": 0.16,
-      "iv_drop_to_erase_target": 1.41,
-      "nifty_move_needed": 30.1
-    },
-    "strategy": "Trend pullback",
-    "why": "NIFTY is trending up (9-EMA 25,701 above 21-EMA 25,687); it dipped to the 9-EMA and the last candle closed above the previous high 25,704"
-  },
-  "trades_today": 4,
-  "losses_today": 1,
+  "pending": null,
+  "trades_today": 5,
+  "losses_today": 2,
   "breakouts": [
     "CE"
   ],
-  "last_bar": "2026-12-11T12:15:00+05:30",
+  "last_bar": "2026-12-11T12:20:00+05:30",
   "rejects_today": 0,
   "status": {
     "or_high": 25680.35,
     "or_low": 25551.55,
-    "close": 25746.45,
-    "bar": "12:15",
-    "status": "NIFTY 25,746 is above the opening range 25,552\u201325,680"
+    "close": 25762.75,
+    "bar": "12:20",
+    "status": "NIFTY 25,763 is above the opening range 25,552\u201325,680"
   },
   "heartbeat": "2026-11-11T11:39:23+05:30",
-  "heartbeat_exit": "2026-12-11T12:21:33+05:30",
-  "heartbeat_signal": "2026-12-11T12:20:25+05:30",
+  "heartbeat_exit": "2026-12-11T12:26:43+05:30",
+  "heartbeat_signal": "2026-12-11T12:26:24+05:30",
   "brief_day": "2026-12-11",
   "fired": {
     "ORB:CE": 1,
     "FADE:PE": 1,
     "PULL:PE": 1,
-    "PULL:CE": 1
+    "PULL:CE": 2
   },
-  "last_exit": "2026-12-11T10:53:13+05:30",
+  "last_exit": "2026-12-11T12:26:13+05:30",
   "summary_day": "2026-12-03"
 }
