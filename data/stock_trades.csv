@@ -5,3 +5,4 @@ entry_time,exit_time,contract,side,spot_in,spot_out,entry_est,exit_est,lot,resul
 2026-11-12T09:48:04+05:30,2026-11-12T10:03:18+05:30,IDFCFIRSTB 23 Nov 82 CE,CE,81.87,81.86,1.83,1.72,9275,STOP,-6.01,-1105.73,model estimate (no live option quotes)
 2026-12-03T09:48:22+05:30,2026-12-03T11:15:57+05:30,SWIGGY 29 Dec 190 PE,PE,190.0,187.86,8.16,8.89,1825,TARGET,8.95,1247.18,model estimate (no live option quotes)
 2026-12-11T09:46:58+05:30,2026-12-11T09:57:17+05:30,COALINDIA 29 Dec 390 CE,CE,390.05,389.5,7.6,7.14,1350,STOP,-6.05,-691.33,model estimate (no live option quotes)
+2026-12-11T09:46:58+05:30,2026-12-11T10:17:54+05:30,TATACONSUM 29 Dec 1150 CE,CE,1147.5,1143.6,24.75,23.27,550,STOP,-5.98,-891.91,model estimate (no live option quotes)
