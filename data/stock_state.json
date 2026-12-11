@@ -12,28 +12,11 @@
       "lot": 550,
       "spot": 1147.5,
       "entry": 24.75,
-      "last_est": 24.35,
-      "last_spot": 1147.6,
+      "last_est": 24.4,
+      "last_spot": 1147.7,
       "target": 26.95,
       "stop": 23.27,
-      "last_check": "2026-12-11T09:52:08+05:30"
-    },
-    {
-      "time": "2026-12-11T09:46:58+05:30",
-      "symbol": "COALINDIA",
-      "side": "CE",
-      "contract": "COALINDIA 29 Dec 390 CE",
-      "expiry": "2026-12-29",
-      "strike": 390.0,
-      "iv": 19.7,
-      "lot": 1350,
-      "spot": 390.05,
-      "entry": 7.6,
-      "last_est": 7.63,
-      "last_spot": 390.4,
-      "target": 8.27,
-      "stop": 7.14,
-      "last_check": "2026-12-11T09:52:08+05:30"
+      "last_check": "2026-12-11T09:57:17+05:30"
     }
   ],
   "taken": [
@@ -53,7 +36,7 @@
       "stop": 330.96,
       "profit": 243,
       "loss": -201,
-      "last": 327.3
+      "last": 326.55
     },
     {
       "time": "2026-12-11T09:46:58+05:30",
@@ -66,7 +49,7 @@
       "stop": 1138.89,
       "profit": 239,
       "loss": -199,
-      "last": 1147.6
+      "last": 1147.7
     },
     {
       "time": "2026-12-11T09:46:58+05:30",
@@ -79,7 +62,7 @@
       "stop": 387.12,
       "profit": 244,
       "loss": -203,
-      "last": 390.4
+      "last": 389.5
     }
   ],
   "cash_taken": [],
@@ -88,6 +71,7 @@
     "GMRAIRPORT",
     "APOLLOHOSP",
     "TMPV",
-    "EICHERMOT"
+    "EICHERMOT",
+    "SWIGGY"
   ]
 }
