@@ -1,19 +1,8 @@
 {
-  "day": "2026-12-04",
+  "day": "2026-12-11",
   "open": [],
-  "taken": [
-    "AXISBANK",
-    "IDFCFIRSTB",
-    "KAYNES"
-  ],
+  "taken": [],
   "cash_open": [],
   "cash_taken": [],
-  "alerted": [
-    "BANKINDIA",
-    "RBLBANK",
-    "BANKBARODA",
-    "HCLTECH",
-    "ACUTAAS",
-    "PNB"
-  ]
+  "alerted": []
 }
