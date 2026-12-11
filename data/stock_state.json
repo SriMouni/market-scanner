@@ -6,21 +6,7 @@
     "TATACONSUM",
     "COALINDIA"
   ],
-  "cash_open": [
-    {
-      "time": "2026-12-11T09:46:58+05:30",
-      "symbol": "COALINDIA",
-      "action": "BUY",
-      "qty": 51,
-      "entry": 390.05,
-      "invest": 19893,
-      "target": 395.9,
-      "stop": 387.12,
-      "profit": 244,
-      "loss": -203,
-      "last": 389.45
-    }
-  ],
+  "cash_open": [],
   "cash_taken": [],
   "alerted": [
     "ICICIGI",
