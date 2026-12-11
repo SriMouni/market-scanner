@@ -1,8 +1,86 @@
 {
   "day": "2026-12-11",
-  "open": [],
-  "taken": [],
-  "cash_open": [],
+  "open": [
+    {
+      "time": "2026-12-11T09:46:58+05:30",
+      "symbol": "TATACONSUM",
+      "side": "CE",
+      "contract": "TATACONSUM 29 Dec 1150 CE",
+      "expiry": "2026-12-29",
+      "strike": 1150.0,
+      "iv": 23.4,
+      "lot": 550,
+      "spot": 1147.5,
+      "entry": 24.75,
+      "last_est": 24.5,
+      "last_spot": 1147.5,
+      "target": 26.95,
+      "stop": 23.27
+    },
+    {
+      "time": "2026-12-11T09:46:58+05:30",
+      "symbol": "COALINDIA",
+      "side": "CE",
+      "contract": "COALINDIA 29 Dec 390 CE",
+      "expiry": "2026-12-29",
+      "strike": 390.0,
+      "iv": 19.7,
+      "lot": 1350,
+      "spot": 390.05,
+      "entry": 7.6,
+      "last_est": 7.52,
+      "last_spot": 390.05,
+      "target": 8.27,
+      "stop": 7.14
+    }
+  ],
+  "taken": [
+    "KARURVYSYA",
+    "TATACONSUM",
+    "COALINDIA"
+  ],
+  "cash_open": [
+    {
+      "time": "2026-12-11T09:46:58+05:30",
+      "symbol": "KARURVYSYA",
+      "action": "SELL (short)",
+      "qty": 60,
+      "entry": 328.5,
+      "invest": 19710,
+      "target": 323.57,
+      "stop": 330.96,
+      "profit": 243,
+      "loss": -201
+    },
+    {
+      "time": "2026-12-11T09:46:58+05:30",
+      "symbol": "TATACONSUM",
+      "action": "BUY",
+      "qty": 17,
+      "entry": 1147.5,
+      "invest": 19508,
+      "target": 1164.71,
+      "stop": 1138.89,
+      "profit": 239,
+      "loss": -199
+    },
+    {
+      "time": "2026-12-11T09:46:58+05:30",
+      "symbol": "COALINDIA",
+      "action": "BUY",
+      "qty": 51,
+      "entry": 390.05,
+      "invest": 19893,
+      "target": 395.9,
+      "stop": 387.12,
+      "profit": 244,
+      "loss": -203
+    }
+  ],
   "cash_taken": [],
-  "alerted": []
+  "alerted": [
+    "ICICIGI",
+    "GMRAIRPORT",
+    "APOLLOHOSP"
+  ]
 }
