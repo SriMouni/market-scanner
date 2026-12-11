@@ -12,10 +12,11 @@
       "lot": 550,
       "spot": 1147.5,
       "entry": 24.75,
-      "last_est": 24.5,
-      "last_spot": 1147.5,
+      "last_est": 24.35,
+      "last_spot": 1147.6,
       "target": 26.95,
-      "stop": 23.27
+      "stop": 23.27,
+      "last_check": "2026-12-11T09:52:08+05:30"
     },
     {
       "time": "2026-12-11T09:46:58+05:30",
@@ -28,10 +29,11 @@
       "lot": 1350,
       "spot": 390.05,
       "entry": 7.6,
-      "last_est": 7.52,
-      "last_spot": 390.05,
+      "last_est": 7.63,
+      "last_spot": 390.4,
       "target": 8.27,
-      "stop": 7.14
+      "stop": 7.14,
+      "last_check": "2026-12-11T09:52:08+05:30"
     }
   ],
   "taken": [
@@ -50,7 +52,8 @@
       "target": 323.57,
       "stop": 330.96,
       "profit": 243,
-      "loss": -201
+      "loss": -201,
+      "last": 327.3
     },
     {
       "time": "2026-12-11T09:46:58+05:30",
@@ -62,7 +65,8 @@
       "target": 1164.71,
       "stop": 1138.89,
       "profit": 239,
-      "loss": -199
+      "loss": -199,
+      "last": 1147.6
     },
     {
       "time": "2026-12-11T09:46:58+05:30",
@@ -74,13 +78,16 @@
       "target": 395.9,
       "stop": 387.12,
       "profit": 244,
-      "loss": -203
+      "loss": -203,
+      "last": 390.4
     }
   ],
   "cash_taken": [],
   "alerted": [
     "ICICIGI",
     "GMRAIRPORT",
-    "APOLLOHOSP"
+    "APOLLOHOSP",
+    "TMPV",
+    "EICHERMOT"
   ]
 }
