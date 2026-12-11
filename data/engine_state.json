@@ -2,27 +2,28 @@
   "day": "2026-12-11",
   "position": null,
   "pending": null,
-  "trades_today": 2,
+  "trades_today": 3,
   "losses_today": 1,
   "breakouts": [
     "CE"
   ],
-  "last_bar": "2026-12-11T11:05:00+05:30",
+  "last_bar": "2026-12-11T11:10:00+05:30",
   "rejects_today": 0,
   "status": {
     "or_high": 25680.35,
     "or_low": 25551.55,
-    "close": 25677.9,
-    "bar": "11:05",
-    "status": "NIFTY 25,678 is inside the opening range 25,552\u201325,680"
+    "close": 25640.35,
+    "bar": "11:10",
+    "status": "NIFTY 25,640 is inside the opening range 25,552\u201325,680"
   },
   "heartbeat": "2026-11-11T11:39:23+05:30",
-  "heartbeat_exit": "2026-12-11T11:14:33+05:30",
-  "heartbeat_signal": "2026-12-11T11:14:24+05:30",
+  "heartbeat_exit": "2026-12-11T11:19:43+05:30",
+  "heartbeat_signal": "2026-12-11T11:19:24+05:30",
   "brief_day": "2026-12-11",
   "fired": {
     "ORB:CE": 1,
-    "FADE:PE": 1
+    "FADE:PE": 1,
+    "PULL:PE": 1
   },
   "last_exit": "2026-12-11T10:53:13+05:30",
   "summary_day": "2026-12-03"
