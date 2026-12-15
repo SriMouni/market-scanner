@@ -12,11 +12,11 @@
       "lot": 4850,
       "spot": 80.61,
       "entry": 2.83,
-      "last_est": 2.86,
-      "last_spot": 80.41,
+      "last_est": 2.95,
+      "last_spot": 80.24,
       "target": 3.08,
       "stop": 2.66,
-      "last_check": "2026-12-15T10:58:44+05:30"
+      "last_check": "2026-12-15T11:03:56+05:30"
     }
   ],
   "taken": [
@@ -36,7 +36,7 @@
       "stop": 81.21,
       "profit": 246,
       "loss": -203,
-      "last": 80.41
+      "last": 80.24
     }
   ],
   "cash_taken": [],
