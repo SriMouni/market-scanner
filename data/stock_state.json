@@ -12,11 +12,11 @@
       "lot": 4850,
       "spot": 80.61,
       "entry": 2.83,
-      "last_est": 2.76,
-      "last_spot": 80.61,
+      "last_est": 2.9,
+      "last_spot": 80.35,
       "target": 3.08,
       "stop": 2.66,
-      "last_check": "2026-12-15T09:51:29+05:30"
+      "last_check": "2026-12-15T09:56:39+05:30"
     }
   ],
   "taken": [
@@ -36,7 +36,7 @@
       "stop": 81.21,
       "profit": 246,
       "loss": -203,
-      "last": 80.61
+      "last": 80.35
     },
     {
       "time": "2026-12-15T09:46:19+05:30",
@@ -49,20 +49,7 @@
       "stop": 1242.25,
       "profit": 243,
       "loss": -202,
-      "last": 1233.2
-    },
-    {
-      "time": "2026-12-15T09:46:19+05:30",
-      "symbol": "MPHASIS",
-      "action": "BUY",
-      "qty": 8,
-      "entry": 2494.0,
-      "invest": 19952,
-      "target": 2531.41,
-      "stop": 2475.3,
-      "profit": 245,
-      "loss": -204,
-      "last": 2479.2
+      "last": 1236.1
     }
   ],
   "cash_taken": [],
@@ -70,6 +57,8 @@
     "HDFCAMC",
     "SHREECEM",
     "FORTIS",
-    "ICICIGI"
+    "ICICIGI",
+    "BANDHANBNK",
+    "AMBUJACEM"
   ]
 }
