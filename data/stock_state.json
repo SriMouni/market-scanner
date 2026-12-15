@@ -1,8 +1,87 @@
 {
   "day": "2026-12-15",
-  "open": [],
-  "taken": [],
-  "cash_open": [],
+  "open": [
+    {
+      "time": "2026-12-15T09:46:19+05:30",
+      "symbol": "VMM",
+      "side": "PE",
+      "contract": "VMM 29 Dec 81 PE",
+      "expiry": "2026-12-29",
+      "strike": 81.0,
+      "iv": 42.5,
+      "lot": 4850,
+      "spot": 80.61,
+      "entry": 2.83,
+      "last_est": 2.8,
+      "last_spot": 80.61,
+      "target": 3.08,
+      "stop": 2.66
+    },
+    {
+      "time": "2026-12-15T09:46:19+05:30",
+      "symbol": "MPHASIS",
+      "side": "CE",
+      "contract": "MPHASIS 29 Dec 2500 CE",
+      "expiry": "2026-12-29",
+      "strike": 2500.0,
+      "iv": 34.1,
+      "lot": 275,
+      "spot": 2494.0,
+      "entry": 67.73,
+      "last_est": 67.06,
+      "last_spot": 2494.0,
+      "target": 73.77,
+      "stop": 63.71
+    }
+  ],
+  "taken": [
+    "VMM",
+    "LODHA",
+    "MPHASIS"
+  ],
+  "cash_open": [
+    {
+      "time": "2026-12-15T09:46:19+05:30",
+      "symbol": "VMM",
+      "action": "SELL (short)",
+      "qty": 248,
+      "entry": 80.61,
+      "invest": 19991,
+      "target": 79.4,
+      "stop": 81.21,
+      "profit": 246,
+      "loss": -203
+    },
+    {
+      "time": "2026-12-15T09:46:19+05:30",
+      "symbol": "LODHA",
+      "action": "SELL (short)",
+      "qty": 16,
+      "entry": 1233.0,
+      "invest": 19728,
+      "target": 1214.5,
+      "stop": 1242.25,
+      "profit": 243,
+      "loss": -202
+    },
+    {
+      "time": "2026-12-15T09:46:19+05:30",
+      "symbol": "MPHASIS",
+      "action": "BUY",
+      "qty": 8,
+      "entry": 2494.0,
+      "invest": 19952,
+      "target": 2531.41,
+      "stop": 2475.3,
+      "profit": 245,
+      "loss": -204
+    }
+  ],
   "cash_taken": [],
-  "alerted": []
+  "alerted": [
+    "HDFCAMC",
+    "SHREECEM",
+    "FORTIS",
+    "ICICIGI"
+  ]
 }
