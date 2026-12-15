@@ -1,24 +1,6 @@
 {
   "day": "2026-12-15",
-  "open": [
-    {
-      "time": "2026-12-15T09:46:19+05:30",
-      "symbol": "VMM",
-      "side": "PE",
-      "contract": "VMM 29 Dec 81 PE",
-      "expiry": "2026-12-29",
-      "strike": 81.0,
-      "iv": 42.5,
-      "lot": 4850,
-      "spot": 80.61,
-      "entry": 2.83,
-      "last_est": 3.08,
-      "last_spot": 79.99,
-      "target": 3.08,
-      "stop": 2.66,
-      "last_check": "2026-12-15T11:14:16+05:30"
-    }
-  ],
+  "open": [],
   "taken": [
     "VMM",
     "LODHA",
