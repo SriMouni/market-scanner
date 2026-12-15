@@ -5,45 +5,45 @@
   "losses_today": 0,
   "last_exit": null,
   "last_scan": {
-    "time": "2026-12-15T14:35:55+05:30",
-    "spot": 25953.05,
+    "time": "2026-12-15T14:41:05+05:30",
+    "spot": 25943.05,
     "bias": "No clear direction",
     "score": 0,
-    "pcr": 1.029,
+    "pcr": 1.026,
     "support": 25500,
     "resistance": 26000,
-    "atm_iv": 13.52,
+    "atm_iv": 13.49,
     "reasons": [
-      "below day open -0.25%",
-      "momentum flat +0.00%",
-      "put writers adding +172,579 OI vs calls +79,194 (support building)"
+      "below day open -0.29%",
+      "momentum flat -0.08%",
+      "put writers adding +175,405 OI vs calls +82,887 (support building)"
     ],
     "note": "info only: NIFTY trades come from the engine (opening-range breakout)",
     "expiry": "22-Dec-2026",
     "watch": {
       "CE": {
-        "strike": 26000,
-        "ask": 197.7,
-        "delta": 0.49,
-        "theta_lot": -1067,
-        "iv": 14.31,
-        "cost_lot": 12850,
-        "target": 217.47,
-        "stop": 187.81,
-        "profit_lot": 1205,
-        "loss_lot": -719
+        "strike": 25950,
+        "ask": 221,
+        "delta": 0.52,
+        "theta_lot": -1084,
+        "iv": 14.48,
+        "cost_lot": 14365,
+        "target": 243.1,
+        "stop": 209.95,
+        "profit_lot": 1352,
+        "loss_lot": -798
       },
       "PE": {
-        "strike": 26000,
-        "ask": 185.95,
-        "delta": -0.51,
-        "theta_lot": -701,
+        "strike": 25950,
+        "ask": 166.6,
+        "delta": -0.48,
+        "theta_lot": -709,
         "iv": 12.5,
-        "cost_lot": 12087,
-        "target": 204.55,
-        "stop": 176.65,
-        "profit_lot": 1130,
-        "loss_lot": -679
+        "cost_lot": 10829,
+        "target": 183.26,
+        "stop": 158.27,
+        "profit_lot": 1008,
+        "loss_lot": -613
       }
     },
     "min_score": 2
