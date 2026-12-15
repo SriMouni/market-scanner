@@ -12,11 +12,11 @@
       "lot": 4850,
       "spot": 80.61,
       "entry": 2.83,
-      "last_est": 2.9,
-      "last_spot": 80.35,
+      "last_est": 2.97,
+      "last_spot": 80.21,
       "target": 3.08,
       "stop": 2.66,
-      "last_check": "2026-12-15T09:56:39+05:30"
+      "last_check": "2026-12-15T10:01:52+05:30"
     }
   ],
   "taken": [
@@ -36,20 +36,7 @@
       "stop": 81.21,
       "profit": 246,
       "loss": -203,
-      "last": 80.35
-    },
-    {
-      "time": "2026-12-15T09:46:19+05:30",
-      "symbol": "LODHA",
-      "action": "SELL (short)",
-      "qty": 16,
-      "entry": 1233.0,
-      "invest": 19728,
-      "target": 1214.5,
-      "stop": 1242.25,
-      "profit": 243,
-      "loss": -202,
-      "last": 1236.1
+      "last": 80.21
     }
   ],
   "cash_taken": [],
