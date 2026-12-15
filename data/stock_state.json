@@ -6,21 +6,7 @@
     "LODHA",
     "MPHASIS"
   ],
-  "cash_open": [
-    {
-      "time": "2026-12-15T09:46:19+05:30",
-      "symbol": "VMM",
-      "action": "SELL (short)",
-      "qty": 248,
-      "entry": 80.61,
-      "invest": 19991,
-      "target": 79.4,
-      "stop": 81.21,
-      "profit": 246,
-      "loss": -203,
-      "last": 79.54
-    }
-  ],
+  "cash_open": [],
   "cash_taken": [],
   "alerted": [
     "HDFCAMC",
