@@ -12,26 +12,11 @@
       "lot": 4850,
       "spot": 80.61,
       "entry": 2.83,
-      "last_est": 2.8,
+      "last_est": 2.76,
       "last_spot": 80.61,
       "target": 3.08,
-      "stop": 2.66
-    },
-    {
-      "time": "2026-12-15T09:46:19+05:30",
-      "symbol": "MPHASIS",
-      "side": "CE",
-      "contract": "MPHASIS 29 Dec 2500 CE",
-      "expiry": "2026-12-29",
-      "strike": 2500.0,
-      "iv": 34.1,
-      "lot": 275,
-      "spot": 2494.0,
-      "entry": 67.73,
-      "last_est": 67.06,
-      "last_spot": 2494.0,
-      "target": 73.77,
-      "stop": 63.71
+      "stop": 2.66,
+      "last_check": "2026-12-15T09:51:29+05:30"
     }
   ],
   "taken": [
@@ -50,7 +35,8 @@
       "target": 79.4,
       "stop": 81.21,
       "profit": 246,
-      "loss": -203
+      "loss": -203,
+      "last": 80.61
     },
     {
       "time": "2026-12-15T09:46:19+05:30",
@@ -62,7 +48,8 @@
       "target": 1214.5,
       "stop": 1242.25,
       "profit": 243,
-      "loss": -202
+      "loss": -202,
+      "last": 1233.2
     },
     {
       "time": "2026-12-15T09:46:19+05:30",
@@ -74,7 +61,8 @@
       "target": 2531.41,
       "stop": 2475.3,
       "profit": 245,
-      "loss": -204
+      "loss": -204,
+      "last": 2479.2
     }
   ],
   "cash_taken": [],
