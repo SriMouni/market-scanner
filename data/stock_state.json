@@ -18,20 +18,7 @@
       "stop": 422.14,
       "profit": 243,
       "loss": -201,
-      "last": 417.35
-    },
-    {
-      "time": "2026-12-16T09:45:59+05:30",
-      "symbol": "COROMANDEL",
-      "action": "SELL (short)",
-      "qty": 9,
-      "entry": 2079.3,
-      "invest": 18714,
-      "target": 2048.11,
-      "stop": 2094.89,
-      "profit": 230,
-      "loss": -191,
-      "last": 2058.4
+      "last": 419.1
     }
   ],
   "cash_taken": [],
