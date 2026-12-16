@@ -12,10 +12,11 @@
       "lot": 1250,
       "spot": 419.0,
       "entry": 9.85,
-      "last_est": 9.75,
-      "last_spot": 419.0,
+      "last_est": 9.87,
+      "last_spot": 418.55,
       "target": 10.73,
-      "stop": 9.26
+      "stop": 9.26,
+      "last_check": "2026-12-16T09:51:09+05:30"
     }
   ],
   "taken": [
@@ -34,7 +35,8 @@
       "target": 14640.06,
       "stop": 14974.47,
       "profit": 183,
-      "loss": -152
+      "loss": -152,
+      "last": 14868.0
     },
     {
       "time": "2026-12-16T09:45:59+05:30",
@@ -46,7 +48,8 @@
       "target": 412.71,
       "stop": 422.14,
       "profit": 243,
-      "loss": -201
+      "loss": -201,
+      "last": 418.55
     },
     {
       "time": "2026-12-16T09:45:59+05:30",
@@ -58,7 +61,8 @@
       "target": 2048.11,
       "stop": 2094.89,
       "profit": 230,
-      "loss": -191
+      "loss": -191,
+      "last": 2071.4
     }
   ],
   "cash_taken": [],
@@ -67,6 +71,7 @@
     "APLAPOLLO",
     "CONCOR",
     "TRENT",
-    "MANKIND"
+    "MANKIND",
+    "KPITTECH"
   ]
 }
