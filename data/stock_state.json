@@ -1,19 +1,8 @@
 {
-  "day": "2026-12-15",
+  "day": "2026-12-16",
   "open": [],
-  "taken": [
-    "VMM",
-    "LODHA",
-    "MPHASIS"
-  ],
+  "taken": [],
   "cash_open": [],
   "cash_taken": [],
-  "alerted": [
-    "HDFCAMC",
-    "SHREECEM",
-    "FORTIS",
-    "ICICIGI",
-    "BANDHANBNK",
-    "AMBUJACEM"
-  ]
+  "alerted": []
 }
