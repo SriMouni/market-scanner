@@ -1,28 +1,65 @@
 {
   "day": "2026-12-16",
-  "position": null,
+  "position": {
+    "trade_id": "20261216-1040CE",
+    "signal_time": "2026-12-16T10:40:17+05:30",
+    "side": "CE",
+    "strike": 25850,
+    "expiry": "22-Dec-2026",
+    "days_to_expiry": 6,
+    "lots": 1,
+    "limit": 176,
+    "signal_ask": 176,
+    "entry_delta": 0.486,
+    "entry_theta_lot": -1101.7,
+    "entry_iv": 14.02,
+    "spot_at_signal": 25806.55,
+    "or_high": 25880.4,
+    "or_low": 25791.15,
+    "hour": 10,
+    "rule": "atm",
+    "feasibility": {
+      "target_gain_lot": 1144,
+      "theta_cost_to_exit": 210,
+      "theta_share": 0.18,
+      "iv_drop_to_erase_target": 1.31,
+      "nifty_move_needed": 36.2
+    },
+    "strategy": "Support/resistance bounce",
+    "why": "NIFTY touched 25,787, near the biggest put-OI level 25,800 (support), and bounced with a strong candle",
+    "entry": 176,
+    "fill_time": "2026-12-16T10:40:53+05:30",
+    "slippage": 0,
+    "last_bid": 182.75,
+    "last_bid_time": "16-Dec-2026 10:41:38",
+    "target": 193.6,
+    "stop": 167.2,
+    "mfe_pct": 3.84,
+    "mae_pct": -0.23
+  },
   "pending": null,
-  "trades_today": 2,
+  "trades_today": 3,
   "losses_today": 1,
   "breakouts": [
     "PE"
   ],
-  "last_bar": "2026-12-16T10:30:00+05:30",
+  "last_bar": "2026-12-16T10:35:00+05:30",
   "rejects_today": 0,
   "status": {
     "or_high": 25880.4,
     "or_low": 25791.15,
-    "close": 25791.85,
-    "bar": "10:30",
-    "status": "NIFTY 25,792 is inside the opening range 25,791\u201325,880"
+    "close": 25807.75,
+    "bar": "10:35",
+    "status": "NIFTY 25,808 is inside the opening range 25,791\u201325,880"
   },
   "heartbeat": "2026-11-11T11:39:23+05:30",
-  "heartbeat_exit": "2026-12-16T10:37:29+05:30",
-  "heartbeat_signal": "2026-12-16T10:37:17+05:30",
+  "heartbeat_exit": "2026-12-16T10:42:33+05:30",
+  "heartbeat_signal": "2026-12-16T10:40:18+05:30",
   "brief_day": "2026-12-16",
   "fired": {
     "ORB:PE": 1,
-    "PULL:PE": 1
+    "PULL:PE": 1,
+    "SR:CE": 1
   },
   "last_exit": "2026-12-16T10:18:10+05:30",
   "summary_day": "2026-12-15"
