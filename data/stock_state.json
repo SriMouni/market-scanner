@@ -6,21 +6,7 @@
     "JUBLFOOD",
     "COROMANDEL"
   ],
-  "cash_open": [
-    {
-      "time": "2026-12-16T09:45:59+05:30",
-      "symbol": "JUBLFOOD",
-      "action": "SELL (short)",
-      "qty": 47,
-      "entry": 419.0,
-      "invest": 19693,
-      "target": 412.71,
-      "stop": 422.14,
-      "profit": 243,
-      "loss": -201,
-      "last": 421.9
-    }
-  ],
+  "cash_open": [],
   "cash_taken": [],
   "alerted": [
     "PNB",
