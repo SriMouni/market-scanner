@@ -1,43 +1,12 @@
 {
   "day": "2026-12-16",
-  "open": [
-    {
-      "time": "2026-12-16T09:45:59+05:30",
-      "symbol": "JUBLFOOD",
-      "side": "PE",
-      "contract": "JUBLFOOD 29 Dec 420 PE",
-      "expiry": "2026-12-29",
-      "strike": 420.0,
-      "iv": 30.6,
-      "lot": 1250,
-      "spot": 419.0,
-      "entry": 9.85,
-      "last_est": 9.87,
-      "last_spot": 418.55,
-      "target": 10.73,
-      "stop": 9.26,
-      "last_check": "2026-12-16T09:51:09+05:30"
-    }
-  ],
+  "open": [],
   "taken": [
     "APARINDS",
     "JUBLFOOD",
     "COROMANDEL"
   ],
   "cash_open": [
-    {
-      "time": "2026-12-16T09:45:59+05:30",
-      "symbol": "APARINDS",
-      "action": "SELL (short)",
-      "qty": 1,
-      "entry": 14863.0,
-      "invest": 14863,
-      "target": 14640.06,
-      "stop": 14974.47,
-      "profit": 183,
-      "loss": -152,
-      "last": 14868.0
-    },
     {
       "time": "2026-12-16T09:45:59+05:30",
       "symbol": "JUBLFOOD",
@@ -49,7 +18,7 @@
       "stop": 422.14,
       "profit": 243,
       "loss": -201,
-      "last": 418.55
+      "last": 420.85
     },
     {
       "time": "2026-12-16T09:45:59+05:30",
@@ -62,7 +31,7 @@
       "stop": 2094.89,
       "profit": 230,
       "loss": -191,
-      "last": 2071.4
+      "last": 2070.8
     }
   ],
   "cash_taken": [],
