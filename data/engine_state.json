@@ -30,8 +30,8 @@
     "entry": 176,
     "fill_time": "2026-12-16T10:40:53+05:30",
     "slippage": 0,
-    "last_bid": 182.75,
-    "last_bid_time": "16-Dec-2026 10:41:38",
+    "last_bid": 179.25,
+    "last_bid_time": "16-Dec-2026 10:47:08",
     "target": 193.6,
     "stop": 167.2,
     "mfe_pct": 3.84,
@@ -53,7 +53,7 @@
     "status": "NIFTY 25,808 is inside the opening range 25,791\u201325,880"
   },
   "heartbeat": "2026-11-11T11:39:23+05:30",
-  "heartbeat_exit": "2026-12-16T10:42:33+05:30",
+  "heartbeat_exit": "2026-12-16T10:47:43+05:30",
   "heartbeat_signal": "2026-12-16T10:40:18+05:30",
   "brief_day": "2026-12-16",
   "fired": {
