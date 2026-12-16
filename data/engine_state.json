@@ -1,24 +1,54 @@
 {
   "day": "2026-12-16",
   "position": null,
-  "pending": null,
-  "trades_today": 0,
+  "pending": {
+    "trade_id": "20261216-0940PE",
+    "signal_time": "2026-12-16T09:40:17+05:30",
+    "side": "PE",
+    "strike": 25800,
+    "expiry": "22-Dec-2026",
+    "days_to_expiry": 6,
+    "lots": 1,
+    "limit": 192.6,
+    "signal_ask": 192.6,
+    "entry_delta": -0.512,
+    "entry_theta_lot": -838.8,
+    "entry_iv": 13.81,
+    "spot_at_signal": 25758.15,
+    "or_high": 25880.4,
+    "or_low": 25791.15,
+    "hour": 9,
+    "rule": "atm",
+    "feasibility": {
+      "target_gain_lot": 1252,
+      "theta_cost_to_exit": 195,
+      "theta_share": 0.16,
+      "iv_drop_to_erase_target": 1.43,
+      "nifty_move_needed": 37.6
+    },
+    "strategy": "Opening-range breakout",
+    "why": "NIFTY closed below today's opening range 25,791\u201325,880"
+  },
+  "trades_today": 1,
   "losses_today": 0,
-  "breakouts": [],
-  "last_bar": "2026-12-16T09:30:00+05:30",
+  "breakouts": [
+    "PE"
+  ],
+  "last_bar": "2026-12-16T09:35:00+05:30",
   "rejects_today": 0,
   "status": {
     "or_high": 25880.4,
     "or_low": 25791.15,
-    "close": 25811.1,
-    "bar": "09:30",
-    "status": "NIFTY 25,811 is inside the opening range 25,791\u201325,880"
+    "close": 25751.05,
+    "bar": "09:35"
   },
   "heartbeat": "2026-11-11T11:39:23+05:30",
-  "heartbeat_exit": "2026-12-16T09:35:46+05:30",
-  "heartbeat_signal": "2026-12-16T09:35:17+05:30",
+  "heartbeat_exit": "2026-12-16T09:40:16+05:30",
+  "heartbeat_signal": "2026-12-16T09:40:18+05:30",
   "brief_day": "2026-12-16",
-  "fired": {},
+  "fired": {
+    "ORB:PE": 1
+  },
   "last_exit": null,
   "summary_day": "2026-12-15"
 }
