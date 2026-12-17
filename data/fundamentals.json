@@ -2107,5 +2107,39 @@
       ]
     ],
     "fetched": 1797007878.0419688
+  },
+  "CIPLA": {
+    "trailingPE": 42.424664,
+    "priceToBook": 3.4704075,
+    "returnOnEquity": 0.08327,
+    "returnOnAssets": 0.05456,
+    "debtToEquity": 1.969,
+    "profitMargins": 0.10351,
+    "operatingMargins": 0.13036999,
+    "revenueGrowth": -0.011,
+    "earningsGrowth": -0.35,
+    "heldPercentInsiders": 0.31221,
+    "dividendYield": 0.86,
+    "marketCap": 1228399706112,
+    "profit_cagr": 11.454373804227448,
+    "profit_history": [
+      [
+        "2026-03-31",
+        38792300000.0
+      ],
+      [
+        "2025-03-31",
+        52725200000.0
+      ],
+      [
+        "2024-03-31",
+        41215500000.0
+      ],
+      [
+        "2023-03-31",
+        28019100000.0
+      ]
+    ],
+    "fetched": 1797532471.8296423
   }
 }
