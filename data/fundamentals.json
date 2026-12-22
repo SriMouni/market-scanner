@@ -786,8 +786,8 @@
     "fetched": 1794375606.281377
   },
   "EICHERMOT": {
-    "trailingPE": 37.581055,
-    "priceToBook": 8.648479,
+    "trailingPE": 38.45712,
+    "priceToBook": 8.850086,
     "returnOnEquity": 0.24888,
     "returnOnAssets": 0.10521,
     "debtToEquity": 1.984,
@@ -796,8 +796,8 @@
     "revenueGrowth": 0.203,
     "earningsGrowth": 0.148,
     "heldPercentInsiders": 0.51465,
-    "dividendYield": 1.01,
-    "marketCap": 2243603202048,
+    "dividendYield": 0.98,
+    "marketCap": 2295904337920,
     "profit_cagr": 23.697524323492836,
     "profit_history": [
       [
@@ -817,8 +817,8 @@
         29139400000.0
       ]
     ],
-    "revenue_cagr": 17.467525148496698,
-    "fetched": 1796313632.3642542
+    "revenue_cagr": 17.464814517463022,
+    "fetched": 1797969586.0640366
   },
   "CUPID": {
     "trailingPE": 375.29663,
@@ -1053,8 +1053,8 @@
     "fetched": 1797617807.0103312
   },
   "GLAND": {
-    "trailingPE": 46.91371,
-    "priceToBook": 5.415414,
+    "trailingPE": 44.45305,
+    "priceToBook": 5.139609,
     "returnOnEquity": 0.12207,
     "returnOnAssets": 0.073979996,
     "debtToEquity": 2.351,
@@ -1063,8 +1063,8 @@
     "revenueGrowth": 0.233,
     "earningsGrowth": 0.58,
     "heldPercentInsiders": 0.45753,
-    "dividendYield": 0.58,
-    "marketCap": 578673180672,
+    "dividendYield": 0.6,
+    "marketCap": 549201543168,
     "profit_cagr": 9.566141877345924,
     "profit_history": [
       [
@@ -1084,8 +1084,8 @@
         7810430000.0
       ]
     ],
-    "revenue_cagr": 21.251147751201138,
-    "fetched": 1796147204.9938624
+    "revenue_cagr": 21.05931783196735,
+    "fetched": 1797969587.0335014
   },
   "SAILIFE": {
     "trailingPE": 121.048706,
@@ -1333,8 +1333,8 @@
     "fetched": 1794382756.193017
   },
   "AETHER": {
-    "trailingPE": 100.73027,
-    "priceToBook": 9.67009,
+    "trailingPE": 105.91684,
+    "priceToBook": 10.167999,
     "returnOnEquity": 0.10127,
     "returnOnAssets": 0.06381,
     "debtToEquity": 26.031,
@@ -1344,7 +1344,7 @@
     "earningsGrowth": 0.256,
     "heldPercentInsiders": 0.76561,
     "dividendYield": 0.0,
-    "marketCap": 250878853120,
+    "marketCap": 263796523008,
     "profit_cagr": 18.94456123677064,
     "profit_history": [
       [
@@ -1364,7 +1364,8 @@
         1304150000.0
       ]
     ],
-    "fetched": 1797332225.8130035
+    "revenue_cagr": 21.234662437981065,
+    "fetched": 1797969586.524909
   },
   "AUROPHARMA": {
     "trailingPE": 26.340332,
@@ -1717,8 +1718,8 @@
     "fetched": 1794455598.4813497
   },
   "DLF": {
-    "trailingPE": 43.939804,
-    "priceToBook": 4.4056396,
+    "trailingPE": 42.68438,
+    "priceToBook": 4.279764,
     "returnOnEquity": 0.10311,
     "returnOnAssets": 0.00708,
     "debtToEquity": 0.69,
@@ -1727,8 +1728,8 @@
     "revenueGrowth": -0.233,
     "earningsGrowth": 0.101,
     "heldPercentInsiders": 0.74142,
-    "dividendYield": 1.0,
-    "marketCap": 2005621276672,
+    "dividendYield": 0.99,
+    "marketCap": 1948317777920,
     "profit_cagr": 29.435304705700325,
     "profit_history": [
       [
@@ -1748,11 +1749,12 @@
         20358252000.0
       ]
     ],
-    "fetched": 1797332224.9724605
+    "revenue_cagr": 12.894288286616584,
+    "fetched": 1797969585.0476198
   },
   "SOLARINDS": {
-    "trailingPE": 80.55789,
-    "priceToBook": 23.702244,
+    "trailingPE": 78.26293,
+    "priceToBook": 23.313103,
     "returnOnEquity": 0.35127,
     "returnOnAssets": 0.18451999,
     "debtToEquity": 22.384,
@@ -1762,7 +1764,7 @@
     "earningsGrowth": 0.789,
     "heldPercentInsiders": 0.43919,
     "dividendYield": 0.06,
-    "marketCap": 1818850099200,
+    "marketCap": 1788988358656,
     "profit_cagr": 30.363756943282528,
     "profit_history": [
       [
@@ -1782,7 +1784,8 @@
         7571900000.0
       ]
     ],
-    "fetched": 1797332225.5495296
+    "revenue_cagr": 12.428607406396841,
+    "fetched": 1797969585.5168762
   },
   "KALYANKJIL": {
     "trailingPE": 45.668377,
