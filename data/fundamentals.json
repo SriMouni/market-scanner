@@ -1298,18 +1298,18 @@
     "fetched": 1795646415.6001313
   },
   "ACUTAAS": {
-    "trailingPE": 73.20105,
-    "priceToBook": 17.234327,
+    "trailingPE": 84.70611,
+    "priceToBook": 19.943058,
     "returnOnEquity": 0.26114,
     "returnOnAssets": 0.18569,
     "debtToEquity": 0.789,
     "profitMargins": 0.27576,
-    "operatingMargins": 0.37370998,
+    "operatingMargins": 0.36533,
     "revenueGrowth": 0.427,
     "earningsGrowth": 0.728,
     "heldPercentInsiders": 0.38497,
     "dividendYield": 0.06,
-    "marketCap": 320148832256,
+    "marketCap": 370466816000,
     "profit_cagr": 62.326719538286255,
     "profit_history": [
       [
@@ -1329,8 +1329,8 @@
         832897000.0
       ]
     ],
-    "revenue_cagr": 29.42092723103098,
-    "fetched": 1794382756.193017
+    "revenue_cagr": 29.499202936055703,
+    "fetched": 1798054840.3697147
   },
   "AETHER": {
     "trailingPE": 105.91684,
@@ -2163,5 +2163,75 @@
       ]
     ],
     "fetched": 1797532471.8296423
+  },
+  "BSE": {
+    "trailingPE": 57.632988,
+    "priceToBook": 19.235762,
+    "returnOnEquity": 0.38667,
+    "returnOnAssets": 0.236,
+    "debtToEquity": 0.0,
+    "profitMargins": 0.49754003,
+    "operatingMargins": 0.7853,
+    "revenueGrowth": 0.359,
+    "earningsGrowth": 0.448,
+    "heldPercentInsiders": 0.0,
+    "dividendYield": 0.23,
+    "marketCap": 1751269244928,
+    "profit_cagr": 124.50391712203555,
+    "profit_history": [
+      [
+        "2026-03-31",
+        24969800000.0
+      ],
+      [
+        "2025-03-31",
+        13258900000.0
+      ],
+      [
+        "2024-03-31",
+        7783900000.0
+      ],
+      [
+        "2023-03-31",
+        2206700000.0
+      ]
+    ],
+    "revenue_cagr": 71.76197746554413,
+    "fetched": 1798054839.999248
+  },
+  "PPLPHARMA": {
+    "trailingPE": null,
+    "priceToBook": 4.6445765,
+    "returnOnEquity": -0.02579,
+    "returnOnAssets": 0.01143,
+    "debtToEquity": 71.93,
+    "profitMargins": -0.02135,
+    "operatingMargins": 0.03249,
+    "revenueGrowth": 0.281,
+    "earningsGrowth": null,
+    "heldPercentInsiders": 0.55158,
+    "dividendYield": 0.0,
+    "marketCap": 359488225280,
+    "profit_cagr": null,
+    "profit_history": [
+      [
+        "2026-03-31",
+        -3259400000.0
+      ],
+      [
+        "2025-03-31",
+        911300000.0
+      ],
+      [
+        "2024-03-31",
+        178200000.0
+      ],
+      [
+        "2023-03-31",
+        -1864600000.0
+      ]
+    ],
+    "revenue_cagr": 7.791226974142473,
+    "fetched": 1798054840.7478645
   }
 }
