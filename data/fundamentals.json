@@ -590,8 +590,8 @@
     "fetched": 1795817658.871501
   },
   "SUNPHARMA": {
-    "trailingPE": 45.608315,
-    "priceToBook": 5.5931993,
+    "trailingPE": 46.83447,
+    "priceToBook": 5.7171764,
     "returnOnEquity": 0.13104,
     "returnOnAssets": 0.081999995,
     "debtToEquity": 3.619,
@@ -600,8 +600,8 @@
     "revenueGrowth": 0.119,
     "earningsGrowth": -0.362,
     "heldPercentInsiders": 0.55606997,
-    "dividendYield": 0.78,
-    "marketCap": 5000933670912,
+    "dividendYield": 0.74,
+    "marketCap": 5111782834176,
     "profit_cagr": 10.649894433841345,
     "profit_history": [
       [
@@ -621,7 +621,8 @@
         84735800000.0
       ]
     ],
-    "fetched": 1797457997.7663577
+    "revenue_cagr": 10.031502802948555,
+    "fetched": 1798141086.5190105
   },
   "APOLLOHOSP": {
     "trailingPE": 61.497192,
@@ -1857,8 +1858,8 @@
     "fetched": 1795732229.6544864
   },
   "HAL": {
-    "trailingPE": 38.260323,
-    "priceToBook": 8.338008,
+    "trailingPE": 39.606586,
+    "priceToBook": 8.631396,
     "returnOnEquity": 0.23639,
     "returnOnAssets": 0.03339,
     "debtToEquity": 0.023,
@@ -1867,8 +1868,8 @@
     "revenueGrowth": 0.149,
     "earningsGrowth": 0.159,
     "heldPercentInsiders": 0.71639,
-    "dividendYield": 0.82,
-    "marketCap": 3668230799360,
+    "dividendYield": 0.79,
+    "marketCap": 3797304213504,
     "profit_cagr": 16.081148758206698,
     "profit_history": [
       [
@@ -1888,7 +1889,8 @@
         58277400000.0
       ]
     ],
-    "fetched": 1797457997.3179548
+    "revenue_cagr": 7.109657385668622,
+    "fetched": 1798141086.2094197
   },
   "BAJAJHLDNG": {
     "trailingPE": 14.582759,
@@ -2029,8 +2031,8 @@
     "fetched": 1796699206.8353987
   },
   "NAVINFLUOR": {
-    "trailingPE": 65.9055,
-    "priceToBook": 13.438289,
+    "trailingPE": 67.68719,
+    "priceToBook": 13.801579,
     "returnOnEquity": 0.22584999,
     "returnOnAssets": 0.12457,
     "debtToEquity": 27.964,
@@ -2040,7 +2042,7 @@
     "earningsGrowth": 0.806,
     "heldPercentInsiders": 0.28581,
     "dividendYield": 0.14,
-    "marketCap": 600015241216,
+    "marketCap": 616236056576,
     "profit_cagr": 20.93295309218628,
     "profit_history": [
       [
@@ -2060,7 +2062,8 @@
         3751800000.0
       ]
     ],
-    "fetched": 1797457998.150834
+    "revenue_cagr": 16.844002116155888,
+    "fetched": 1798141086.860429
   },
   "HCLTECH": {
     "trailingPE": 23.084448,
