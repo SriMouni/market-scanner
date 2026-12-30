@@ -1021,8 +1021,8 @@
     "fetched": 1798500582.7693536
   },
   "WELSPUNLIV": {
-    "trailingPE": 63.654263,
-    "priceToBook": 5.394429,
+    "trailingPE": 59.252747,
+    "priceToBook": 4.999444,
     "returnOnEquity": 0.088479996,
     "returnOnAssets": 0.04064,
     "debtToEquity": 47.296,
@@ -1031,8 +1031,8 @@
     "revenueGrowth": 0.163,
     "earningsGrowth": 12.846,
     "heldPercentInsiders": 0.66375,
-    "dividendYield": 0.03,
-    "marketCap": 273866342400,
+    "dividendYield": 0.04,
+    "marketCap": 253813571584,
     "profit_cagr": 0.9317925946917383,
     "profit_history": [
       [
@@ -1053,7 +1053,7 @@
       ]
     ],
     "revenue_cagr": 5.110347038075869,
-    "fetched": 1797617807.0103312
+    "fetched": 1798662172.3668482
   },
   "GLAND": {
     "trailingPE": 44.45305,
@@ -2170,8 +2170,8 @@
     "fetched": 1797532471.8296423
   },
   "BSE": {
-    "trailingPE": 57.632988,
-    "priceToBook": 19.235762,
+    "trailingPE": 53.007217,
+    "priceToBook": 17.69185,
     "returnOnEquity": 0.38667,
     "returnOnAssets": 0.236,
     "debtToEquity": 0.0,
@@ -2180,8 +2180,8 @@
     "revenueGrowth": 0.359,
     "earningsGrowth": 0.448,
     "heldPercentInsiders": 0.0,
-    "dividendYield": 0.23,
-    "marketCap": 1751269244928,
+    "dividendYield": 0.24,
+    "marketCap": 1610708025344,
     "profit_cagr": 124.50391712203555,
     "profit_history": [
       [
@@ -2202,7 +2202,7 @@
       ]
     ],
     "revenue_cagr": 71.76197746554413,
-    "fetched": 1798054839.999248
+    "fetched": 1798662171.907841
   },
   "PPLPHARMA": {
     "trailingPE": null,
@@ -2273,5 +2273,40 @@
     ],
     "revenue_cagr": 9.899253161491316,
     "fetched": 1798577736.6932385
+  },
+  "INOXINDIA": {
+    "trailingPE": 91.27489,
+    "priceToBook": 19.354313,
+    "returnOnEquity": 0.23603001,
+    "returnOnAssets": 0.096020006,
+    "debtToEquity": 2.134,
+    "profitMargins": 0.1518,
+    "operatingMargins": 0.17851,
+    "revenueGrowth": 0.274,
+    "earningsGrowth": 0.094,
+    "heldPercentInsiders": 0.7486,
+    "dividendYield": 0.07,
+    "marketCap": 237713162240,
+    "profit_cagr": 18.561817781301837,
+    "profit_history": [
+      [
+        "2026-03-31",
+        2578884000.0
+      ],
+      [
+        "2025-03-31",
+        2260286000.0
+      ],
+      [
+        "2024-03-31",
+        1960013000.0
+      ],
+      [
+        "2023-03-31",
+        1547381000.0
+      ]
+    ],
+    "revenue_cagr": 18.00143249181849,
+    "fetched": 1798662172.0989578
   }
 }
