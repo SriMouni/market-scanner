@@ -314,8 +314,8 @@
     "fetched": 1798500577.3037562
   },
   "UNIONBANK": {
-    "trailingPE": 7.165163,
-    "priceToBook": 1.1047626,
+    "trailingPE": 6.8407354,
+    "priceToBook": 1.0547405,
     "returnOnEquity": 0.16291,
     "returnOnAssets": 0.0141199995,
     "debtToEquity": null,
@@ -324,8 +324,8 @@
     "revenueGrowth": 0.156,
     "earningsGrowth": 0.293,
     "heldPercentInsiders": 0.74757004,
-    "dividendYield": 2.51,
-    "marketCap": 1576339505152,
+    "dividendYield": 2.52,
+    "marketCap": 1504965296128,
     "profit_cagr": 31.670276057851645,
     "profit_history": [
       [
@@ -345,7 +345,7 @@
         85116600000.0
       ]
     ],
-    "fetched": 1797617804.301868
+    "fetched": 1798749534.8027425
   },
   "KOTAKBANK": {
     "trailingPE": 23.945784,
@@ -591,8 +591,8 @@
     "fetched": 1795817658.871501
   },
   "SUNPHARMA": {
-    "trailingPE": 46.83447,
-    "priceToBook": 5.7171764,
+    "trailingPE": 46.739605,
+    "priceToBook": 5.7319355,
     "returnOnEquity": 0.13104,
     "returnOnAssets": 0.081999995,
     "debtToEquity": 3.619,
@@ -601,8 +601,8 @@
     "revenueGrowth": 0.119,
     "earningsGrowth": -0.362,
     "heldPercentInsiders": 0.55606997,
-    "dividendYield": 0.74,
-    "marketCap": 5111782834176,
+    "dividendYield": 0.73,
+    "marketCap": 5124979163136,
     "profit_cagr": 10.649894433841345,
     "profit_history": [
       [
@@ -623,7 +623,7 @@
       ]
     ],
     "revenue_cagr": 10.031502802948555,
-    "fetched": 1798141086.5190105
+    "fetched": 1798749534.3152695
   },
   "APOLLOHOSP": {
     "trailingPE": 60.640068,
@@ -1231,8 +1231,8 @@
     "fetched": 1797617807.655095
   },
   "PVRINOX": {
-    "trailingPE": 39.17429,
-    "priceToBook": 2.2735507,
+    "trailingPE": 36.76807,
+    "priceToBook": 2.1339016,
     "returnOnEquity": 0.06,
     "returnOnAssets": 0.04524,
     "debtToEquity": 85.371,
@@ -1240,9 +1240,9 @@
     "operatingMargins": 0.15903,
     "revenueGrowth": 0.155,
     "earningsGrowth": 1.492,
-    "heldPercentInsiders": 0.28351998,
+    "heldPercentInsiders": 0.28339002,
     "dividendYield": 0.0,
-    "marketCap": 164832329728,
+    "marketCap": 154707755008,
     "profit_cagr": null,
     "profit_history": [
       [
@@ -1263,7 +1263,7 @@
       ]
     ],
     "revenue_cagr": 21.01082420673752,
-    "fetched": 1797617807.374909
+    "fetched": 1798749535.2151895
   },
   "HONASA": {
     "trailingPE": 67.4061,
@@ -1860,8 +1860,8 @@
     "fetched": 1795732229.6544864
   },
   "HAL": {
-    "trailingPE": 39.606586,
-    "priceToBook": 8.631396,
+    "trailingPE": 37.897602,
+    "priceToBook": 8.25896,
     "returnOnEquity": 0.23639,
     "returnOnAssets": 0.03339,
     "debtToEquity": 0.023,
@@ -1870,8 +1870,8 @@
     "revenueGrowth": 0.149,
     "earningsGrowth": 0.159,
     "heldPercentInsiders": 0.71639,
-    "dividendYield": 0.79,
-    "marketCap": 3797304213504,
+    "dividendYield": 0.86,
+    "marketCap": 3633454514176,
     "profit_cagr": 16.081148758206698,
     "profit_history": [
       [
@@ -1892,7 +1892,7 @@
       ]
     ],
     "revenue_cagr": 7.109657385668622,
-    "fetched": 1798141086.2094197
+    "fetched": 1798749534.6244442
   },
   "BAJAJHLDNG": {
     "trailingPE": 14.582759,
@@ -2033,8 +2033,8 @@
     "fetched": 1796699206.8353987
   },
   "NAVINFLUOR": {
-    "trailingPE": 67.68719,
-    "priceToBook": 13.801579,
+    "trailingPE": 63.108932,
+    "priceToBook": 12.868061,
     "returnOnEquity": 0.22584999,
     "returnOnAssets": 0.12457,
     "debtToEquity": 27.964,
@@ -2044,7 +2044,7 @@
     "earningsGrowth": 0.806,
     "heldPercentInsiders": 0.28581,
     "dividendYield": 0.14,
-    "marketCap": 616236056576,
+    "marketCap": 574554767360,
     "profit_cagr": 20.93295309218628,
     "profit_history": [
       [
@@ -2065,7 +2065,7 @@
       ]
     ],
     "revenue_cagr": 16.844002116155888,
-    "fetched": 1798141086.860429
+    "fetched": 1798749535.0228229
   },
   "HCLTECH": {
     "trailingPE": 23.084448,
@@ -2308,5 +2308,40 @@
     ],
     "revenue_cagr": 18.00143249181849,
     "fetched": 1798662172.0989578
+  },
+  "CRAFTSMAN": {
+    "trailingPE": 65.31535,
+    "priceToBook": 6.6446843,
+    "returnOnEquity": 0.12347,
+    "returnOnAssets": 0.059959996,
+    "debtToEquity": 70.635,
+    "profitMargins": 0.054580003,
+    "operatingMargins": 0.100389995,
+    "revenueGrowth": 0.471,
+    "earningsGrowth": 0.538,
+    "heldPercentInsiders": 0.42414,
+    "dividendYield": 0.08,
+    "marketCap": 366188199936,
+    "profit_cagr": 15.627712958486818,
+    "profit_history": [
+      [
+        "2026-03-31",
+        3839900000.0
+      ],
+      [
+        "2025-03-31",
+        1945700000.0
+      ],
+      [
+        "2024-03-31",
+        3044700000.0
+      ],
+      [
+        "2023-03-31",
+        2483900000.0
+      ]
+    ],
+    "revenue_cagr": 36.35908016686997,
+    "fetched": 1798749535.505627
   }
 }
