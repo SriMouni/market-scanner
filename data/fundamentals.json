@@ -521,8 +521,8 @@
     "fetched": 1798500581.9523292
   },
   "BAJAJ-AUTO": {
-    "trailingPE": 23.1442,
-    "priceToBook": 8.173763,
+    "trailingPE": 23.133533,
+    "priceToBook": 8.169996,
     "returnOnEquity": 0.3556,
     "returnOnAssets": 0.14616999,
     "debtToEquity": 69.647,
@@ -530,9 +530,9 @@
     "operatingMargins": 0.21034001,
     "revenueGrowth": 0.574,
     "earningsGrowth": 0.638,
-    "heldPercentInsiders": 0.61091,
+    "heldPercentInsiders": 0.60964,
     "dividendYield": 1.38,
-    "marketCap": 2979168256000,
+    "marketCap": 2977795407872,
     "profit_cagr": 21.03071664453431,
     "profit_history": [
       [
@@ -552,8 +552,8 @@
         60602100000.0
       ]
     ],
-    "revenue_cagr": 19.494168990528205,
-    "fetched": 1795732229.2236025
+    "revenue_cagr": 19.94289096993136,
+    "fetched": 1798837107.1343443
   },
   "PIDILITIND": {
     "trailingPE": 60.569695,
@@ -2343,5 +2343,40 @@
     ],
     "revenue_cagr": 36.35908016686997,
     "fetched": 1798749535.505627
+  },
+  "GLENMARK": {
+    "trailingPE": 65.64287,
+    "priceToBook": 8.494342,
+    "returnOnEquity": 0.13958,
+    "returnOnAssets": 0.08369,
+    "debtToEquity": 12.553,
+    "profitMargins": 0.09072,
+    "operatingMargins": 0.1691,
+    "revenueGrowth": -0.298,
+    "earningsGrowth": -0.568,
+    "heldPercentInsiders": 0.48788,
+    "dividendYield": 0.07,
+    "marketCap": 952423612416,
+    "profit_cagr": 66.08803438303426,
+    "profit_history": [
+      [
+        "2026-03-31",
+        13618510000.0
+      ],
+      [
+        "2025-03-31",
+        10470970000.0
+      ],
+      [
+        "2024-03-31",
+        -15016680000.0
+      ],
+      [
+        "2023-03-31",
+        2972450000.0
+      ]
+    ],
+    "revenue_cagr": 13.603229876197865,
+    "fetched": 1798837107.4633105
   }
 }
